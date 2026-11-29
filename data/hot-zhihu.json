@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-11-28T21:29:46Z",
+  "update_time": "2026-11-29T02:32:54Z",
   "count": 20,
   "list": [
     {
-      "title": "怎么看DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
-      "url": "https://www.zhihu.com/question/2110027159284863346",
+      "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+      "url": "https://www.zhihu.com/question/2109260610127009780",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "如何看待省文科状元石松称同窗年薪百万，自己月光，普通人参加文科高考的出路是什么?",
-      "url": "https://www.zhihu.com/question/2109360222162764060",
+      "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+      "url": "https://www.zhihu.com/question/2108257345096659165",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
-      "url": "https://www.zhihu.com/question/2109732540470620377",
+      "title": "广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？",
+      "url": "https://www.zhihu.com/question/2110093786025911195",
       "hot_value": "",
       "index": 3
     },
     {
-      "title": "安徽、上海等地借助 AI 抓贪官，具体是怎么抓的？有哪些优点和局限性？该如何应对不断变化的作案手法？",
-      "url": "https://www.zhihu.com/question/2109199188017635797",
+      "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+      "url": "https://www.zhihu.com/question/2109645395240431801",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "浙江一地被曝开始推行「1+5」模式，初中只读一年，就直接读高中课程，是真的吗？这种模式对学生真的好吗？",
-      "url": "https://www.zhihu.com/question/2109991849590875008",
+      "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
+      "url": "https://www.zhihu.com/question/2109975774170014529",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "2627赛季英超联赛英超第12轮曼联 0:4 布伦特福德，如何评价这场比赛？",
-      "url": "https://www.zhihu.com/question/2110146548571038362",
+      "title": "肯德基为什么总想下架吮指原味鸡？",
+      "url": "https://www.zhihu.com/question/40153529",
       "hot_value": "",
       "index": 6
+    },
+    {
+      "title": "「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？",
+      "url": "https://www.zhihu.com/question/2109971136511473499",
+      "hot_value": "",
+      "index": 7
     },
     {
       "title": "销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？",
       "url": "https://www.zhihu.com/question/2109650280723780503",
       "hot_value": "",
-      "index": 7
+      "index": 8
     },
     {
-      "title": "老版《西游记》里车迟国一战，为什么孙悟空会不认得三清雕像？",
-      "url": "https://www.zhihu.com/question/483257090",
+      "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
+      "url": "https://www.zhihu.com/question/2107896674739810680",
       "hot_value": "",
-      "index": 8
+      "index": 9
+    },
+    {
+      "title": "为什么中国人没有使用牙线的习惯？",
+      "url": "https://www.zhihu.com/question/23932999",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何评价美国一名16岁高中生使用GPT-Astra6.2推翻三位专业数学研究者提出的猜想？",
+      "url": "https://www.zhihu.com/question/2109329591844206226",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
+      "url": "https://www.zhihu.com/question/2109732540470620377",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？",
+      "url": "https://www.zhihu.com/question/2109608896067380230",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
+      "url": "https://www.zhihu.com/question/2110068220581212652",
+      "hot_value": "",
+      "index": 14
     },
     {
       "title": "厌蠢症这个词为啥让我生理不适？",
       "url": "https://www.zhihu.com/question/578797959",
       "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "极客湾预估 PC 版《GTA6》2K60 帧整机预算约 1.4 万元，你会为玩这款游戏升级整机吗？",
-      "url": "https://www.zhihu.com/question/2109080119901938864",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "董明珠直播中数次训斥员工，魏建军帮忙解围，怎样看待魏建军的处理和董明珠对员工的管理方式？",
-      "url": "https://www.zhihu.com/question/2109929626264760542",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "在《大明王朝 1566》中，赵贞吉在殿前面圣说的都是套话，为什么嘉靖却没有怪罪他？",
-      "url": "https://www.zhihu.com/question/1993281214887530763",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "中国一旦解决EUV光刻机技术，高端芯片能实现白菜价吗？",
-      "url": "https://www.zhihu.com/question/2020866489717139044",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "模特七海发博表示 「我的脸已经成 AI 短剧里的赛博恶役」，AI 融脸为什么维权难？",
-      "url": "https://www.zhihu.com/question/2109242936701478494",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "读过的书记不住内容，是不是书就白读了？读书还有何意义，如何改善？",
-      "url": "https://www.zhihu.com/question/570289639",
-      "hot_value": "",
       "index": 15
-    },
-    {
-      "title": "如何看待BBC援引据称俄统计局泄露数据估算俄军死亡超49万，克宫回应只有俄国防部有权公布损失数据？",
-      "url": "https://www.zhihu.com/question/2109562275988255187",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "如何解决近未来太阳系内战太空设定里地球太过强大的问题？",
-      "url": "https://www.zhihu.com/question/2107502101169491975",
-      "hot_value": "",
-      "index": 17
     },
     {
       "title": "两个人随便吃点就是一百多，为什么现在的烧烤这么贵？",
       "url": "https://www.zhihu.com/question/625101958",
       "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？",
+      "url": "https://www.zhihu.com/question/2110002548840949463",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "起点现在算不算没落了?",
+      "url": "https://www.zhihu.com/question/523725387",
+      "hot_value": "",
       "index": 18
     },
     {
-      "title": "你知道古代一些奇奇怪怪的冷知识吗？",
-      "url": "https://www.zhihu.com/question/2035128981389846513",
+      "title": "「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪些责任？",
+      "url": "https://www.zhihu.com/question/2109593802969019593",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "如何看待女子称因年龄超 40 岁被酒店拒绝入住？预订平台没有醒目提示，这种规定合法吗？",
-      "url": "https://www.zhihu.com/question/2109585824480236082",
+      "title": "行测平时刷题正确率不低，考试时为什么仍然做不完？",
+      "url": "https://www.zhihu.com/question/2076988518157530702",
       "hot_value": "",
       "index": 20
     }
