@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-11-29T11:25:53Z",
+  "update_time": "2026-11-29T19:28:13Z",
   "count": 20,
   "list": [
     {
@@ -11,8 +11,8 @@
       "index": 1
     },
     {
-      "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
-      "url": "https://www.zhihu.com/question/2108257345096659165",
+      "title": "如何评价刚播出的俄剧《斯大林》？",
+      "url": "https://www.zhihu.com/question/2109645263338054421",
       "hot_value": "",
       "index": 2
     },
@@ -23,62 +23,62 @@
       "index": 3
     },
     {
-      "title": "50 多人摘走果农数百斤蜜桔仅留 10 元，武汉警方已提级介入调查，这种行为要承担哪些责任？",
-      "url": "https://www.zhihu.com/question/2109434725152707392",
+      "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
+      "url": "https://www.zhihu.com/question/2107816491156517669",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
-      "url": "https://www.zhihu.com/question/2107816491156517669",
+      "title": "美国常春藤名校达特茅斯暂停数学博士招生，是 AI 发展让纯数学失去研究价值了吗？",
+      "url": "https://www.zhihu.com/question/2110298778951479472",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？",
-      "url": "https://www.zhihu.com/question/2109932790330418019",
+      "title": "你是从什么开始卸载抖音的？",
+      "url": "https://www.zhihu.com/question/2109443817707418875",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "成都七中停课 4 天邀请 12 个行业从业者进校园分享，这类生涯教育模式实际帮助有多大？",
-      "url": "https://www.zhihu.com/question/2110148288406201360",
+      "title": "如何评价乌克兰军队为孕妇设计专用作战服，并称「方便其迅速躲避无人机」？",
+      "url": "https://www.zhihu.com/question/2110347863482017020",
       "hot_value": "",
       "index": 7
-    },
-    {
-      "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
-      "url": "https://www.zhihu.com/question/2110161846539907822",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "为什么中国人没有使用牙线的习惯？",
-      "url": "https://www.zhihu.com/question/23932999",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
-      "url": "https://www.zhihu.com/question/2110111503013646948",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
-      "url": "https://www.zhihu.com/question/2109712117280593652",
-      "hot_value": "",
-      "index": 11
     },
     {
       "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
       "url": "https://www.zhihu.com/question/2107896674739810680",
       "hot_value": "",
-      "index": 12
+      "index": 8
+    },
+    {
+      "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
+      "url": "https://www.zhihu.com/question/2087908973966116312",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？",
+      "url": "https://www.zhihu.com/question/2110398274209145463",
+      "hot_value": "",
+      "index": 10
     },
     {
       "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
       "url": "https://www.zhihu.com/question/2110068220581212652",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+      "url": "https://www.zhihu.com/question/2109712117280593652",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "如何评价近期上映的电视剧《两京十五日》？",
+      "url": "https://www.zhihu.com/question/2107816725492376466",
       "hot_value": "",
       "index": 13
     },
@@ -107,20 +107,20 @@
       "index": 17
     },
     {
-      "title": "日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？",
-      "url": "https://www.zhihu.com/question/2110272615877010981",
+      "title": "现在导师和研究生之间的关系是不是普遍很紧张？自媒体上为什么这么多学生控诉压迫，老师吐槽学生的帖子？",
+      "url": "https://www.zhihu.com/question/1947415706493777577",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？",
-      "url": "https://www.zhihu.com/question/2108170849987708820",
+      "title": "央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？",
+      "url": "https://www.zhihu.com/question/2110053494895763521",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
-      "url": "https://www.zhihu.com/question/2109975774170014529",
+      "title": "为什么可复用火箭领域几乎只有中美在进取？",
+      "url": "https://www.zhihu.com/question/2107099854426187463",
       "hot_value": "",
       "index": 20
     }
