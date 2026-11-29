@@ -1,12 +1,12 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-11-29T02:32:54Z",
+  "update_time": "2026-11-29T11:25:53Z",
   "count": 20,
   "list": [
     {
-      "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
-      "url": "https://www.zhihu.com/question/2109260610127009780",
+      "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
+      "url": "https://www.zhihu.com/question/2110074920109720252",
       "hot_value": "",
       "index": 1
     },
@@ -17,110 +17,110 @@
       "index": 2
     },
     {
-      "title": "广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？",
-      "url": "https://www.zhihu.com/question/2110093786025911195",
+      "title": "肯德基为什么总想下架吮指原味鸡？",
+      "url": "https://www.zhihu.com/question/40153529",
       "hot_value": "",
       "index": 3
     },
     {
-      "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
-      "url": "https://www.zhihu.com/question/2109645395240431801",
+      "title": "50 多人摘走果农数百斤蜜桔仅留 10 元，武汉警方已提级介入调查，这种行为要承担哪些责任？",
+      "url": "https://www.zhihu.com/question/2109434725152707392",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
-      "url": "https://www.zhihu.com/question/2109975774170014529",
+      "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
+      "url": "https://www.zhihu.com/question/2107816491156517669",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "肯德基为什么总想下架吮指原味鸡？",
-      "url": "https://www.zhihu.com/question/40153529",
+      "title": "如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？",
+      "url": "https://www.zhihu.com/question/2109932790330418019",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？",
-      "url": "https://www.zhihu.com/question/2109971136511473499",
+      "title": "成都七中停课 4 天邀请 12 个行业从业者进校园分享，这类生涯教育模式实际帮助有多大？",
+      "url": "https://www.zhihu.com/question/2110148288406201360",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "销冠遭情绪疗愈师洗脑，听信「丈夫被恶灵附身」离婚，花 1400 万元买水晶，这种洗脑为何让人深信不疑？",
-      "url": "https://www.zhihu.com/question/2109650280723780503",
+      "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
+      "url": "https://www.zhihu.com/question/2110161846539907822",
       "hot_value": "",
       "index": 8
-    },
-    {
-      "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
-      "url": "https://www.zhihu.com/question/2107896674739810680",
-      "hot_value": "",
-      "index": 9
     },
     {
       "title": "为什么中国人没有使用牙线的习惯？",
       "url": "https://www.zhihu.com/question/23932999",
       "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
+      "url": "https://www.zhihu.com/question/2110111503013646948",
+      "hot_value": "",
       "index": 10
     },
     {
-      "title": "如何评价美国一名16岁高中生使用GPT-Astra6.2推翻三位专业数学研究者提出的猜想？",
-      "url": "https://www.zhihu.com/question/2109329591844206226",
+      "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+      "url": "https://www.zhihu.com/question/2109712117280593652",
       "hot_value": "",
       "index": 11
     },
     {
-      "title": "曝一大厂裁员谈判时用信号干扰器防员工录音，录音能通过技术手段恢复正常吗？碰到这种情况员工如何维权？",
-      "url": "https://www.zhihu.com/question/2109732540470620377",
+      "title": "韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？",
+      "url": "https://www.zhihu.com/question/2107896674739810680",
       "hot_value": "",
       "index": 12
-    },
-    {
-      "title": "芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？",
-      "url": "https://www.zhihu.com/question/2109608896067380230",
-      "hot_value": "",
-      "index": 13
     },
     {
       "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
       "url": "https://www.zhihu.com/question/2110068220581212652",
       "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "如何评价 2027 年度国考申论的难度？你考得怎么样？",
+      "url": "https://www.zhihu.com/question/2110364989173097651",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "厌蠢症这个词为啥让我生理不适？",
-      "url": "https://www.zhihu.com/question/578797959",
+      "title": "不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？",
+      "url": "https://www.zhihu.com/question/2109635198744909734",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "两个人随便吃点就是一百多，为什么现在的烧烤这么贵？",
-      "url": "https://www.zhihu.com/question/625101958",
+      "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？",
+      "url": "https://www.zhihu.com/question/2110002548840949463",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，对此你怎么看？",
-      "url": "https://www.zhihu.com/question/2110002548840949463",
+      "title": "如何评价 2027 年度国考行测的题型和难度？你考得怎么样？",
+      "url": "https://www.zhihu.com/question/2110286641252103961",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "起点现在算不算没落了?",
-      "url": "https://www.zhihu.com/question/523725387",
+      "title": "日本拟调整「老人」定义，将老年人年龄标准从65岁调整为70岁或75岁，背后出于哪些考量？将带来啥影响？",
+      "url": "https://www.zhihu.com/question/2110272615877010981",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪些责任？",
-      "url": "https://www.zhihu.com/question/2109593802969019593",
+      "title": "如何看待 TheShy 被曝将于 2027 年入选英雄联盟名人堂，作为首位入选的上单选手？",
+      "url": "https://www.zhihu.com/question/2108170849987708820",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "行测平时刷题正确率不低，考试时为什么仍然做不完？",
-      "url": "https://www.zhihu.com/question/2076988518157530702",
+      "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
+      "url": "https://www.zhihu.com/question/2109975774170014529",
       "hot_value": "",
       "index": 20
     }
