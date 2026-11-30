@@ -1,188 +1,128 @@
 {
   "platform": "baidu",
   "name": "百度热搜",
-  "update_time": "2026-11-30T01:31:25Z",
-  "count": 30,
+  "update_time": "2026-11-30T10:57:32Z",
+  "count": 20,
   "list": [
     {
-      "title": "展现公道正义 彰显大国担当",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%95%E7%8E%B0%E5%85%AC%E9%81%93%E6%AD%A3%E4%B9%89+%E5%BD%B0%E6%98%BE%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7904636",
+      "title": "把法律交给人民 让法治深入人心",
+      "url": "https://www.baidu.com/s?wd=%E6%8A%8A%E6%B3%95%E5%BE%8B%E4%BA%A4%E7%BB%99%E4%BA%BA%E6%B0%91%20%E8%AE%A9%E6%B3%95%E6%B2%BB%E6%B7%B1%E5%85%A5%E4%BA%BA%E5%BF%83",
+      "hot_value": "",
       "index": 1
     },
     {
-      "title": "今晚国内油价下调",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E6%99%9A%E5%9B%BD%E5%86%85%E6%B2%B9%E4%BB%B7%E4%B8%8B%E8%B0%83&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7807884",
+      "title": "A股大涨连续反弹的原因找到了",
+      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E5%A4%A7%E6%B6%A8%E8%BF%9E%E7%BB%AD%E5%8F%8D%E5%BC%B9%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%89%BE%E5%88%B0%E4%BA%86",
+      "hot_value": "",
       "index": 2
     },
     {
-      "title": "商务部：坚决反对美对中国加征关税",
-      "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BE%81%E5%85%B3%E7%A8%8E&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7713531",
+      "title": "网红梭哈哥被刑拘 曾售68万元课程",
+      "url": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E6%A2%AD%E5%93%88%E5%93%A5%E8%A2%AB%E5%88%91%E6%8B%98%20%E6%9B%BE%E5%94%AE68%E4%B8%87%E5%85%83%E8%AF%BE%E7%A8%8B",
+      "hot_value": "",
       "index": 3
     },
     {
-      "title": "外国游客为啥爱上“中国购”",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%B8%BA%E5%95%A5%E7%88%B1%E4%B8%8A%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7616743",
+      "title": "“想要一个深圳”为啥在海外火了",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%83%B3%E8%A6%81%E4%B8%80%E4%B8%AA%E6%B7%B1%E5%9C%B3%E2%80%9D%E4%B8%BA%E5%95%A5%E5%9C%A8%E6%B5%B7%E5%A4%96%E7%81%AB%E4%BA%86",
+      "hot_value": "",
       "index": 4
     },
     {
-      "title": "9岁孩子手写短文《奶奶的家》看哭全网",
-      "url": "https://www.baidu.com/s?wd=9%E5%B2%81%E5%AD%A9%E5%AD%90%E6%89%8B%E5%86%99%E7%9F%AD%E6%96%87%E3%80%8A%E5%A5%B6%E5%A5%B6%E7%9A%84%E5%AE%B6%E3%80%8B%E7%9C%8B%E5%93%AD%E5%85%A8%E7%BD%91&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7523206",
+      "title": "暖到离谱 12月全国多地首次热上30℃",
+      "url": "https://www.baidu.com/s?wd=%E6%9A%96%E5%88%B0%E7%A6%BB%E8%B0%B1%2012%E6%9C%88%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E9%A6%96%E6%AC%A1%E7%83%AD%E4%B8%8A30%E2%84%83",
+      "hot_value": "",
       "index": 5
     },
     {
-      "title": "初三男生被清华大学“预定”",
-      "url": "https://www.baidu.com/s?wd=%E5%88%9D%E4%B8%89%E7%94%B7%E7%94%9F%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E2%80%9C%E9%A2%84%E5%AE%9A%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7428117",
+      "title": "一元人民币上的贵州女子已66岁",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B266%E5%B2%81",
+      "hot_value": "",
       "index": 6
     },
     {
-      "title": "普京在深圳下榻酒店留下亲笔签名",
-      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%9C%A8%E6%B7%B1%E5%9C%B3%E4%B8%8B%E6%A6%BB%E9%85%92%E5%BA%97%E7%95%99%E4%B8%8B%E4%BA%B2%E7%AC%94%E7%AD%BE%E5%90%8D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7329977",
+      "title": "直击娃哈哈停产工厂 厂区已空空荡荡",
+      "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E4%BA%A7%E5%B7%A5%E5%8E%82%20%E5%8E%82%E5%8C%BA%E5%B7%B2%E7%A9%BA%E7%A9%BA%E8%8D%A1%E8%8D%A1",
+      "hot_value": "",
       "index": 7
     },
     {
-      "title": "980元摆件用7年被碰坏 酒店索赔3000",
-      "url": "https://www.baidu.com/s?wd=980%E5%85%83%E6%91%86%E4%BB%B6%E7%94%A87%E5%B9%B4%E8%A2%AB%E7%A2%B0%E5%9D%8F+%E9%85%92%E5%BA%97%E7%B4%A2%E8%B5%943000&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7233688",
+      "title": "歼-10CE战斗机降落太丝滑",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-10CE%E6%88%98%E6%96%97%E6%9C%BA%E9%99%8D%E8%90%BD%E5%A4%AA%E4%B8%9D%E6%BB%91",
+      "hot_value": "",
       "index": 8
     },
     {
-      "title": "杜兰特狄龙两人对喷",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%9C%E5%85%B0%E7%89%B9%E7%8B%84%E9%BE%99%E4%B8%A4%E4%BA%BA%E5%AF%B9%E5%96%B7&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7142626",
+      "title": "有人因8年前和物业矛盾被取消offer",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%BA%E5%9B%A08%E5%B9%B4%E5%89%8D%E5%92%8C%E7%89%A9%E4%B8%9A%E7%9F%9B%E7%9B%BE%E8%A2%AB%E5%8F%96%E6%B6%88offer",
+      "hot_value": "",
       "index": 9
     },
     {
-      "title": "“史密斯夫妇”庭外和解",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E5%AF%86%E6%96%AF%E5%A4%AB%E5%A6%87%E2%80%9D%E5%BA%AD%E5%A4%96%E5%92%8C%E8%A7%A3&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "7048268",
+      "title": "混团世界杯国乒vs中国香港",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92vs%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF",
+      "hot_value": "",
       "index": 10
     },
     {
-      "title": "空军33型主战装备参加中国航展",
-      "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B33%E5%9E%8B%E4%B8%BB%E6%88%98%E8%A3%85%E5%A4%87%E5%8F%82%E5%8A%A0%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6953556",
+      "title": "外交部介绍金正恩访华有关安排",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%9C%89%E5%85%B3%E5%AE%89%E6%8E%92",
+      "hot_value": "",
       "index": 11
     },
     {
-      "title": "别被冲锋衣“无氟”营销带偏",
-      "url": "https://www.baidu.com/s?wd=%E5%88%AB%E8%A2%AB%E5%86%B2%E9%94%8B%E8%A1%A3%E2%80%9C%E6%97%A0%E6%B0%9F%E2%80%9D%E8%90%A5%E9%94%80%E5%B8%A6%E5%81%8F&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6854131",
+      "title": "朝左边睡觉影响心脏系谣言",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E5%B7%A6%E8%BE%B9%E7%9D%A1%E8%A7%89%E5%BD%B1%E5%93%8D%E5%BF%83%E8%84%8F%E7%B3%BB%E8%B0%A3%E8%A8%80",
+      "hot_value": "",
       "index": 12
     },
     {
-      "title": "马天宇想把遗产分给朋友",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%83%B3%E6%8A%8A%E9%81%97%E4%BA%A7%E5%88%86%E7%BB%99%E6%9C%8B%E5%8F%8B&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6759076",
+      "title": "女子生下“带壳宝宝”",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%94%9F%E4%B8%8B%E2%80%9C%E5%B8%A6%E5%A3%B3%E5%AE%9D%E5%AE%9D%E2%80%9D",
+      "hot_value": "",
       "index": 13
     },
     {
-      "title": "U17国足冲击世界杯淘汰赛",
-      "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B3%E5%86%B2%E5%87%BB%E4%B8%96%E7%95%8C%E6%9D%AF%E6%B7%98%E6%B1%B0%E8%B5%9B&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6666897",
+      "title": "独居女子洗澡时浴室门突然卡死",
+      "url": "https://www.baidu.com/s?wd=%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%90%E6%B4%97%E6%BE%A1%E6%97%B6%E6%B5%B4%E5%AE%A4%E9%97%A8%E7%AA%81%E7%84%B6%E5%8D%A1%E6%AD%BB",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "妻子打赏男主播519万 丈夫起诉返还",
-      "url": "https://www.baidu.com/s?wd=%E5%A6%BB%E5%AD%90%E6%89%93%E8%B5%8F%E7%94%B7%E4%B8%BB%E6%92%AD519%E4%B8%87+%E4%B8%88%E5%A4%AB%E8%B5%B7%E8%AF%89%E8%BF%94%E8%BF%98&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6561081",
+      "title": "王力宏李靓蕾为离婚官司出庭",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E4%B8%BA%E7%A6%BB%E5%A9%9A%E5%AE%98%E5%8F%B8%E5%87%BA%E5%BA%AD",
+      "hot_value": "",
       "index": 15
     },
     {
-      "title": "歼16在外机头顶放干扰弹 画面曝光",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%BC16%E5%9C%A8%E5%A4%96%E6%9C%BA%E5%A4%B4%E9%A1%B6%E6%94%BE%E5%B9%B2%E6%89%B0%E5%BC%B9+%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6470137",
+      "title": "中国海空军多型参展装备陆续飞抵珠海",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B5%B7%E7%A9%BA%E5%86%9B%E5%A4%9A%E5%9E%8B%E5%8F%82%E5%B1%95%E8%A3%85%E5%A4%87%E9%99%86%E7%BB%AD%E9%A3%9E%E6%8A%B5%E7%8F%A0%E6%B5%B7",
+      "hot_value": "",
       "index": 16
     },
     {
-      "title": "买5毛钱糖果中1克黄金 厂家回应",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%B05%E6%AF%9B%E9%92%B1%E7%B3%96%E6%9E%9C%E4%B8%AD1%E5%85%8B%E9%BB%84%E9%87%91+%E5%8E%82%E5%AE%B6%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6372756",
+      "title": "王伟中当选内蒙古自治区党委书记",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E4%BC%9F%E4%B8%AD%E5%BD%93%E9%80%89%E5%86%85%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%85%9A%E5%A7%94%E4%B9%A6%E8%AE%B0",
+      "hot_value": "",
       "index": 17
     },
     {
-      "title": "外交部回应美方提高中国商品税率",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E7%BE%8E%E6%96%B9%E6%8F%90%E9%AB%98%E4%B8%AD%E5%9B%BD%E5%95%86%E5%93%81%E7%A8%8E%E7%8E%87&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6280253",
+      "title": "“2026中国企业500强”发布",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C2026%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA%E2%80%9D%E5%8F%91%E5%B8%83",
+      "hot_value": "",
       "index": 18
     },
     {
-      "title": "歼-20A、运-20B将首次亮相中国航展",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E3%80%81%E8%BF%90-20B%E5%B0%86%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6189905",
+      "title": "美国家长骑中国产三蹦子接孩子放学",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E9%95%BF%E9%AA%91%E4%B8%AD%E5%9B%BD%E4%BA%A7%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%AD%A9%E5%AD%90%E6%94%BE%E5%AD%A6",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "中方：日方应还中国人民以净土",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E6%97%A5%E6%96%B9%E5%BA%94%E8%BF%98%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A5%E5%87%80%E5%9C%9F&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6088285",
+      "title": "何洁曾说艺人赚钱并不多",
+      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E6%B4%81%E6%9B%BE%E8%AF%B4%E8%89%BA%E4%BA%BA%E8%B5%9A%E9%92%B1%E5%B9%B6%E4%B8%8D%E5%A4%9A",
+      "hot_value": "",
       "index": 20
-    },
-    {
-      "title": "立陶宛总理喊话台当局：不改名直接关",
-      "url": "https://www.baidu.com/s?wd=%E7%AB%8B%E9%99%B6%E5%AE%9B%E6%80%BB%E7%90%86%E5%96%8A%E8%AF%9D%E5%8F%B0%E5%BD%93%E5%B1%80%EF%BC%9A%E4%B8%8D%E6%94%B9%E5%90%8D%E7%9B%B4%E6%8E%A5%E5%85%B3&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "6001052",
-      "index": 21
-    },
-    {
-      "title": "向太自曝体内装有十个心脏支架",
-      "url": "https://www.baidu.com/s?wd=%E5%90%91%E5%A4%AA%E8%87%AA%E6%9B%9D%E4%BD%93%E5%86%85%E8%A3%85%E6%9C%89%E5%8D%81%E4%B8%AA%E5%BF%83%E8%84%8F%E6%94%AF%E6%9E%B6&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5889369",
-      "index": 22
-    },
-    {
-      "title": "蔡磊渐冻症终末期仍努力照顾家人",
-      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E6%B8%90%E5%86%BB%E7%97%87%E7%BB%88%E6%9C%AB%E6%9C%9F%E4%BB%8D%E5%8A%AA%E5%8A%9B%E7%85%A7%E9%A1%BE%E5%AE%B6%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5802296",
-      "index": 23
-    },
-    {
-      "title": "蔡磊回应“病情进入终末期”",
-      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E7%A3%8A%E5%9B%9E%E5%BA%94%E2%80%9C%E7%97%85%E6%83%85%E8%BF%9B%E5%85%A5%E7%BB%88%E6%9C%AB%E6%9C%9F%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5713487",
-      "index": 24
-    },
-    {
-      "title": "中方就日侵闯钓鱼岛领海提出严正交涉",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%B1%E6%97%A5%E4%BE%B5%E9%97%AF%E9%92%93%E9%B1%BC%E5%B2%9B%E9%A2%86%E6%B5%B7%E6%8F%90%E5%87%BA%E4%B8%A5%E6%AD%A3%E4%BA%A4%E6%B6%89&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5611894",
-      "index": 25
-    },
-    {
-      "title": "U17国足vs斐济前瞻",
-      "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B3vs%E6%96%90%E6%B5%8E%E5%89%8D%E7%9E%BB&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5518683",
-      "index": 26
-    },
-    {
-      "title": "为什么景区大门到景点总有一段长路",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8%E5%88%B0%E6%99%AF%E7%82%B9%E6%80%BB%E6%9C%89%E4%B8%80%E6%AE%B5%E9%95%BF%E8%B7%AF&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5410250",
-      "index": 27
-    },
-    {
-      "title": "下课都不让说方言 还何谈留住乡愁",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8B%E8%AF%BE%E9%83%BD%E4%B8%8D%E8%AE%A9%E8%AF%B4%E6%96%B9%E8%A8%80+%E8%BF%98%E4%BD%95%E8%B0%88%E7%95%99%E4%BD%8F%E4%B9%A1%E6%84%81&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5316015",
-      "index": 28
-    },
-    {
-      "title": "妻子与蔡磊见面全程没说话",
-      "url": "https://www.baidu.com/s?wd=%E5%A6%BB%E5%AD%90%E4%B8%8E%E8%94%A1%E7%A3%8A%E8%A7%81%E9%9D%A2%E5%85%A8%E7%A8%8B%E6%B2%A1%E8%AF%B4%E8%AF%9D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5237945",
-      "index": 29
-    },
-    {
-      "title": "内娱为何被吐槽“世袭制”",
-      "url": "https://www.baidu.com/s?wd=%E5%86%85%E5%A8%B1%E4%B8%BA%E4%BD%95%E8%A2%AB%E5%90%90%E6%A7%BD%E2%80%9C%E4%B8%96%E8%A2%AD%E5%88%B6%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-      "hot_value": "5129957",
-      "index": 30
     }
   ]
 }

@@ -1,188 +1,128 @@
 {
   "platform": "kuaishou",
   "name": "快手热搜",
-  "update_time": "2026-11-30T01:31:25Z",
-  "count": 30,
+  "update_time": "2026-11-30T10:57:32Z",
+  "count": 20,
   "list": [
     {
-      "title": "金正恩将访华",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
-      "hot_value": "1,205.7万",
+      "title": "总书记走进百姓家",
+      "url": "https://www.kuaishou.com/short-video/3x2ef32uytjec5c",
+      "hot_value": "",
       "index": 1
     },
     {
-      "title": "神舟二十三号返回任务圆满成功",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F",
-      "hot_value": "1,194.6万",
+      "title": "金正恩将访华",
+      "url": "https://www.kuaishou.com/short-video/3xitueyb538tpe6",
+      "hot_value": "",
       "index": 2
     },
     {
-      "title": "我国成功发射一箭四星",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
-      "hot_value": "1,160.2万",
+      "title": "神舟二十三号返回任务圆满成功",
+      "url": "https://www.kuaishou.com/short-video/3x3w83bfb86fefe",
+      "hot_value": "",
       "index": 3
     },
     {
-      "title": "中国男篮100比101惜败黎巴嫩",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE100%E6%AF%94101%E6%83%9C%E8%B4%A5%E9%BB%8E%E5%B7%B4%E5%AB%A9",
-      "hot_value": "1,140.3万",
+      "title": "十年来我国建成幸福河湖5522条",
+      "url": "https://www.kuaishou.com/short-video/3xjn8c7vx44yjxq",
+      "hot_value": "",
       "index": 4
     },
     {
-      "title": "篮协向中国男篮球迷致歉",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%AF%AE%E5%8D%8F%E5%90%91%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E7%90%83%E8%BF%B7%E8%87%B4%E6%AD%89",
-      "hot_value": "1,106.4万",
+      "title": "女子丰胸注射奥美定20年后爆裂",
+      "url": "https://www.kuaishou.com/short-video/3xh6d4getwerk59",
+      "hot_value": "",
       "index": 5
     },
     {
-      "title": "巴基斯坦航天员完成出舱",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%87%BA%E8%88%B1",
-      "hot_value": "1,102.7万",
+      "title": "上迪捡14万戒指事件双方已和解",
+      "url": "https://www.kuaishou.com/short-video/3xvdteiuzpsjafu",
+      "hot_value": "",
       "index": 6
     },
     {
-      "title": "你不要那样看着我的眼睛翻唱",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BD%A0%E4%B8%8D%E8%A6%81%E9%82%A3%E6%A0%B7%E7%9C%8B%E7%9D%80%E6%88%91%E7%9A%84%E7%9C%BC%E7%9D%9B%E7%BF%BB%E5%94%B1",
-      "hot_value": "1,093.5万",
+      "title": "杨利伟点赞巴基斯坦航天员",
+      "url": "https://www.kuaishou.com/short-video/3xn6j2gwd224uxa",
+      "hot_value": "",
       "index": 7
     },
     {
-      "title": "于谦墓前摆满止咳片和手写信",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BA%8E%E8%B0%A6%E5%A2%93%E5%89%8D%E6%91%86%E6%BB%A1%E6%AD%A2%E5%92%B3%E7%89%87%E5%92%8C%E6%89%8B%E5%86%99%E4%BF%A1",
-      "hot_value": "1,072万",
+      "title": "金正恩为何短期内再次访华",
+      "url": "https://www.kuaishou.com/short-video/3xpxbdy4pe486fc",
+      "hot_value": "",
       "index": 8
     },
     {
-      "title": "飞船返回舱和五星红旗同框",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%A3%9E%E8%88%B9%E8%BF%94%E5%9B%9E%E8%88%B1%E5%92%8C%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E5%90%8C%E6%A1%86",
-      "hot_value": "1,050.3万",
+      "title": "幼童草莓车间当质检员",
+      "url": "https://www.kuaishou.com/short-video/3xqip46cjrnun7s",
+      "hot_value": "",
       "index": 9
     },
     {
-      "title": "现货黄金涨破3700美元",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E6%B6%A8%E7%A0%B43700%E7%BE%8E%E5%85%83",
-      "hot_value": "1,030.2万",
+      "title": "美国暴发疫情世卫拉响警报",
+      "url": "https://www.kuaishou.com/short-video/3xgkk28tztmkmjw",
+      "hot_value": "",
       "index": 10
     },
     {
-      "title": "“新版九年级教材多处错误”不实",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E2%80%9C%E6%96%B0%E7%89%88%E4%B9%9D%E5%B9%B4%E7%BA%A7%E6%95%99%E6%9D%90%E5%A4%9A%E5%A4%84%E9%94%99%E8%AF%AF%E2%80%9D%E4%B8%8D%E5%AE%9E",
-      "hot_value": "1,027.8万",
+      "title": "券商称A股中期底部确立",
+      "url": "https://www.kuaishou.com/short-video/3xae534ckphigua",
+      "hot_value": "",
       "index": 11
     },
     {
-      "title": "滚轮胎挑战",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%BB%9A%E8%BD%AE%E8%83%8E%E6%8C%91%E6%88%98",
-      "hot_value": "1,008.9万",
+      "title": "朝左边睡觉影响心脏系谣言",
+      "url": "https://www.kuaishou.com/short-video/3xs9sb9cxcsxpke",
+      "hot_value": "",
       "index": 12
     },
     {
-      "title": "山东两男孩父母离世与外婆相依",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B1%B1%E4%B8%9C%E4%B8%A4%E7%94%B7%E5%AD%A9%E7%88%B6%E6%AF%8D%E7%A6%BB%E4%B8%96%E4%B8%8E%E5%A4%96%E5%A9%86%E7%9B%B8%E4%BE%9D",
-      "hot_value": "988.2万",
+      "title": "台湾是中国的一个省没有总统选举",
+      "url": "https://www.kuaishou.com/short-video/3xurspdsqpp93ks",
+      "hot_value": "",
       "index": 13
     },
     {
-      "title": "3名航天员踏上回家之旅",
-      "url": "https://www.kuaishou.com/search/video?searchKey=3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E8%B8%8F%E4%B8%8A%E5%9B%9E%E5%AE%B6%E4%B9%8B%E6%97%85",
-      "hot_value": "967.2万",
+      "title": "杜海涛已领证婚礼未办",
+      "url": "https://www.kuaishou.com/short-video/3xbicdh3fptawii",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "三角洲行动蝶cos",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E8%9D%B6cos",
-      "hot_value": "964.7万",
+      "title": "拒绝高危性行为",
+      "url": "https://www.kuaishou.com/short-video/3xaspt3kxy9f8ba",
+      "hot_value": "",
       "index": 15
     },
     {
-      "title": "谢谢不曾放弃的自己",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%B0%A2%E8%B0%A2%E4%B8%8D%E6%9B%BE%E6%94%BE%E5%BC%83%E7%9A%84%E8%87%AA%E5%B7%B1",
-      "hot_value": "964.3万",
+      "title": "东北11月迎春花绽放",
+      "url": "https://www.kuaishou.com/short-video/3xsuxxbrsrdetjs",
+      "hot_value": "",
       "index": 16
     },
     {
-      "title": "营口早高峰车流夹缝抢红灯",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%90%A5%E5%8F%A3%E6%97%A9%E9%AB%98%E5%B3%B0%E8%BD%A6%E6%B5%81%E5%A4%B9%E7%BC%9D%E6%8A%A2%E7%BA%A2%E7%81%AF",
-      "hot_value": "958万",
+      "title": "日本东京男子碰肩后被打死",
+      "url": "https://www.kuaishou.com/short-video/3x5eakub782r4fm",
+      "hot_value": "",
       "index": 17
     },
     {
-      "title": "女儿穿妈妈旧大衣港风拉满",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%84%BF%E7%A9%BF%E5%A6%88%E5%A6%88%E6%97%A7%E5%A4%A7%E8%A1%A3%E6%B8%AF%E9%A3%8E%E6%8B%89%E6%BB%A1",
-      "hot_value": "955.5万",
+      "title": "艾滋病早期几乎没有症状",
+      "url": "https://www.kuaishou.com/short-video/3xhas53suai9qvu",
+      "hot_value": "",
       "index": 18
     },
     {
-      "title": "NBA常规赛爵士轻取太阳",
-      "url": "https://www.kuaishou.com/search/video?searchKey=NBA%E5%B8%B8%E8%A7%84%E8%B5%9B%E7%88%B5%E5%A3%AB%E8%BD%BB%E5%8F%96%E5%A4%AA%E9%98%B3",
-      "hot_value": "949.9万",
+      "title": "铜价飙升日本一神社瓦片被盗",
+      "url": "https://www.kuaishou.com/short-video/3xb8cffqk3ngnv2",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "彩礼是心意不是负担",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BD%A9%E7%A4%BC%E6%98%AF%E5%BF%83%E6%84%8F%E4%B8%8D%E6%98%AF%E8%B4%9F%E6%8B%85",
-      "hot_value": "946.9万",
+      "title": "两京十五日太子的舅舅竟是内奸",
+      "url": "https://www.kuaishou.com/short-video/3xcmgjex5tpxhf4",
+      "hot_value": "",
       "index": 20
-    },
-    {
-      "title": "神舟返回舱表面黑印何来",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E8%88%B1%E8%A1%A8%E9%9D%A2%E9%BB%91%E5%8D%B0%E4%BD%95%E6%9D%A5",
-      "hot_value": "944.4万",
-      "index": 21
-    },
-    {
-      "title": "国乒混团世界杯8比1大胜印度",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF8%E6%AF%941%E5%A4%A7%E8%83%9C%E5%8D%B0%E5%BA%A6",
-      "hot_value": "942.3万",
-      "index": 22
-    },
-    {
-      "title": "主教练黄楚儒眼眶湿润致谢球迷",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%BB%E6%95%99%E7%BB%83%E9%BB%84%E6%A5%9A%E5%84%92%E7%9C%BC%E7%9C%B6%E6%B9%BF%E6%B6%A6%E8%87%B4%E8%B0%A2%E7%90%83%E8%BF%B7",
-      "hot_value": "939.5万",
-      "index": 23
-    },
-    {
-      "title": "男子花3元领走1117万大奖",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%94%B7%E5%AD%90%E8%8A%B13%E5%85%83%E9%A2%86%E8%B5%B01117%E4%B8%87%E5%A4%A7%E5%A5%96",
-      "hot_value": "937.3万",
-      "index": 24
-    },
-    {
-      "title": "52岁祖峰再谈潜伏饰演李涯",
-      "url": "https://www.kuaishou.com/search/video?searchKey=52%E5%B2%81%E7%A5%96%E5%B3%B0%E5%86%8D%E8%B0%88%E6%BD%9C%E4%BC%8F%E9%A5%B0%E6%BC%94%E6%9D%8E%E6%B6%AF",
-      "hot_value": "935.2万",
-      "index": 25
-    },
-    {
-      "title": "3名航天员全部安全顺利出舱",
-      "url": "https://www.kuaishou.com/search/video?searchKey=3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%85%A8%E9%83%A8%E5%AE%89%E5%85%A8%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1",
-      "hot_value": "932.7万",
-      "index": 26
-    },
-    {
-      "title": "长沙战胜永州晋级湘超决赛",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%B2%99%E6%88%98%E8%83%9C%E6%B0%B8%E5%B7%9E%E6%99%8B%E7%BA%A7%E6%B9%98%E8%B6%85%E5%86%B3%E8%B5%9B",
-      "hot_value": "930.2万",
-      "index": 27
-    },
-    {
-      "title": "忠犬八公大黄去世",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BF%A0%E7%8A%AC%E5%85%AB%E5%85%AC%E5%A4%A7%E9%BB%84%E5%8E%BB%E4%B8%96",
-      "hot_value": "929.7万",
-      "index": 28
-    },
-    {
-      "title": "巴基斯坦航天员中文报告感觉良好",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%AD%E6%96%87%E6%8A%A5%E5%91%8A%E6%84%9F%E8%A7%89%E8%89%AF%E5%A5%BD",
-      "hot_value": "923.5万",
-      "index": 29
-    },
-    {
-      "title": "黑河零下20℃孩子抗拒穿棉裤",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%BB%91%E6%B2%B3%E9%9B%B6%E4%B8%8B20%E2%84%83%E5%AD%A9%E5%AD%90%E6%8A%97%E6%8B%92%E7%A9%BF%E6%A3%89%E8%A3%A4",
-      "hot_value": "922.8万",
-      "index": 30
     }
   ]
 }
