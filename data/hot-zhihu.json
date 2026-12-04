@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-04T08:50:50Z",
+  "update_time": "2026-12-04T17:40:39Z",
   "count": 20,
   "list": [
     {
-      "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？",
-      "url": "https://www.zhihu.com/question/2111901218402591505",
+      "title": "俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？",
+      "url": "https://www.zhihu.com/question/2112217130133409806",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？",
-      "url": "https://www.zhihu.com/question/2111844258558890741",
+      "title": "大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？",
+      "url": "https://www.zhihu.com/question/2111215123067048395",
       "hot_value": "",
       "index": 2
+    },
+    {
+      "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？",
+      "url": "https://www.zhihu.com/question/2111901218402591505",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "如何评价巴菲特的婚姻生活？",
+      "url": "https://www.zhihu.com/question/59392396",
+      "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "山西一饭店「天价包子」单个售价 198 元，老板称有东阿驴肉、泰州蟹黄等顶级食材，撑得起这个定价吗？",
+      "url": "https://www.zhihu.com/question/2111483068796105152",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？",
+      "url": "https://www.zhihu.com/question/2112140130655942400",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "在目前手机横行的时代，出门旅游带单反相机，并挂一个70-200这样的粗大镜头，是否显得可笑呢？",
+      "url": "https://www.zhihu.com/question/2109048497232146751",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "金正恩结束访华乘专列离开天津，此次访华对朝鲜有哪些重要意义？",
+      "url": "https://www.zhihu.com/question/2112118375400988763",
+      "hot_value": "",
+      "index": 8
     },
     {
       "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
       "url": "https://www.zhihu.com/question/2112081389369806955",
       "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "人形机器兵首次亮相中国航展，这是什么？与机器狼协同执行任务，展现了哪些作战能力？背后涉及哪些突破？",
-      "url": "https://www.zhihu.com/question/2111748960641738369",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？",
-      "url": "https://www.zhihu.com/question/2111546754600657359",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "曾经被称为「纸黄金」的邮票如今转手流通困难，年轻人没兴趣是它失宠的原因吗？",
-      "url": "https://www.zhihu.com/question/2111845443449643577",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
-      "url": "https://www.zhihu.com/question/2111523632942007889",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？",
-      "url": "https://www.zhihu.com/question/2112131736037618636",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？",
-      "url": "https://www.zhihu.com/question/2109658588734026595",
-      "hot_value": "",
       "index": 9
+    },
+    {
+      "title": "如何评价原神7.3版本前瞻特别节目（看完后）？",
+      "url": "https://www.zhihu.com/question/2112288864341696836",
+      "hot_value": "",
+      "index": 10
     },
     {
       "title": "为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？",
       "url": "https://www.zhihu.com/question/2000248993305892299",
       "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "尼泊尔宣布泥石流灾害中失踪的 3915 人全部遇难，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2111769933046608316",
-      "hot_value": "",
       "index": 11
     },
     {
-      "title": "为什么老外的house是独栋，中国的别墅也建成小区的形式?",
-      "url": "https://www.zhihu.com/question/1040826990",
+      "title": "《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？",
+      "url": "https://www.zhihu.com/question/2108282758170679188",
       "hot_value": "",
       "index": 12
     },
     {
-      "title": "如何评价《星布谷地》公测？",
-      "url": "https://www.zhihu.com/question/2112098795446081520",
+      "title": "网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？",
+      "url": "https://www.zhihu.com/question/2111761832654528664",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？",
-      "url": "https://www.zhihu.com/question/2111932896898455440",
+      "title": "BLG 官宣 S16 冠军 AD 选手 Viper 正式离队，这一变动有哪些值得关注的信息？",
+      "url": "https://www.zhihu.com/question/2111965838223975223",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "演员叶璇称影视行业缺高学历创作者，「没有学数学怎么写《流浪地球》」，有道理吗？这行需要怎样的创作者？",
-      "url": "https://www.zhihu.com/question/2108926191084233430",
+      "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
+      "url": "https://www.zhihu.com/question/2111882333594968803",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "多个沉寂长达 17 年的比特币地址被激活，这意味着什么？会对加密货币市场产生什么影响？",
-      "url": "https://www.zhihu.com/question/2111895248091869328",
+      "title": "博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？",
+      "url": "https://www.zhihu.com/question/2111546754600657359",
       "hot_value": "",
       "index": 16
+    },
+    {
+      "title": "除了常见粮食作物外，还有哪些植物淀粉含量比较高？",
+      "url": "https://www.zhihu.com/question/66975852",
+      "hot_value": "",
+      "index": 17
     },
     {
       "title": "那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？",
       "url": "https://www.zhihu.com/question/2111932605226678001",
       "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "Qwen4-35B-A3B 炸裂发布，大家用起来怎么样了？",
-      "url": "https://www.zhihu.com/question/2112127802585637610",
-      "hot_value": "",
       "index": 18
     },
     {
-      "title": "《欢迎来龙餐馆》中最打动你的是什么？",
-      "url": "https://www.zhihu.com/question/2072806787129008819",
+      "title": "如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？",
+      "url": "https://www.zhihu.com/question/2112144233972999685",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "在家怎么吃火锅美味？",
-      "url": "https://www.zhihu.com/question/1923737060335924693",
+      "title": "如何评价2026年12月米哈游《原神》7.3版本前瞻直播【她所眷爱的世界】？",
+      "url": "https://www.zhihu.com/question/2111949686353424731",
       "hot_value": "",
       "index": 20
     }
