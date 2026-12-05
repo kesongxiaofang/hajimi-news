@@ -1,54 +1,54 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-05T17:42:24Z",
+  "update_time": "2026-12-05T23:46:00Z",
   "count": 20,
   "list": [
-    {
-      "title": "比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2112653176428152060",
-      "hot_value": "",
-      "index": 1
-    },
-    {
-      "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？",
-      "url": "https://www.zhihu.com/question/2111837763486218226",
-      "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？",
-      "url": "https://www.zhihu.com/question/2112271493606536661",
-      "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "钟南山不认同未来医生会失业，称AI无法替代医生沟通与共情能力，有道理吗？AI时代医生的核心价值是什么？",
-      "url": "https://www.zhihu.com/question/2112589924520290297",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "张雪宣布新厂将开工，投资超 9 亿元，年产能 50 万台，这对机车行业来说意味着什么？",
-      "url": "https://www.zhihu.com/question/2111131872831062199",
-      "hot_value": "",
-      "index": 5
-    },
     {
       "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
       "url": "https://www.zhihu.com/question/2111675083508937299",
       "hot_value": "",
+      "index": 1
+    },
+    {
+      "title": "如何评价由于不可预见的情况，曼联对阵考文垂的比赛开球将推迟？具体是咋回事？",
+      "url": "https://www.zhihu.com/question/2112668711966486574",
+      "hot_value": "",
+      "index": 2
+    },
+    {
+      "title": "娃哈哈 9 年内参保人数骤降 99%，全国至少 6 家工厂暂停生产，娃哈哈衰落的根本原因是什么？",
+      "url": "https://www.zhihu.com/question/2111139639775990725",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？",
+      "url": "https://www.zhihu.com/question/2112611460287414966",
+      "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "怎么看待AI游戏冲击之下，steam直接关闭2月新品节并推迟到6月的现象？",
+      "url": "https://www.zhihu.com/question/2111024964514195197",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "大批星二代依托父辈行业资源扎堆出道，观众真的会买账吗？",
+      "url": "https://www.zhihu.com/question/2109806720298112347",
+      "hot_value": "",
       "index": 6
     },
     {
-      "title": "22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？",
-      "url": "https://www.zhihu.com/question/2110820591582306560",
+      "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
+      "url": "https://www.zhihu.com/question/2111909321026151920",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "如何看待谷歌Antigravity（Gemini开发平台）开始支持中国香港、中国澳门地区？",
-      "url": "https://www.zhihu.com/question/2111929392238806207",
+      "title": "22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？",
+      "url": "https://www.zhihu.com/question/2110820591582306560",
       "hot_value": "",
       "index": 8
     },
@@ -59,44 +59,44 @@
       "index": 9
     },
     {
-      "title": "如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？",
-      "url": "https://www.zhihu.com/question/2112449829460824701",
+      "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？",
+      "url": "https://www.zhihu.com/question/2111837763486218226",
       "hot_value": "",
       "index": 10
     },
     {
-      "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
-      "url": "https://www.zhihu.com/question/2112275417541501345",
+      "title": "183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？",
+      "url": "https://www.zhihu.com/question/2112470424575648178",
       "hot_value": "",
       "index": 11
+    },
+    {
+      "title": "恐怖漫画怎样表现Jump Scare？",
+      "url": "https://www.zhihu.com/question/50716876",
+      "hot_value": "",
+      "index": 12
     },
     {
       "title": "短途蹭饭商务座将成历史，高铁商务座起步价100千米算，有车次30元商务座将涨至约200元，有何影响？",
       "url": "https://www.zhihu.com/question/2112157116400247163",
       "hot_value": "",
-      "index": 12
+      "index": 13
     },
     {
       "title": "如何评价珠海航展展出的最新一款五代机LDMF以及和苏75一样拥有有人无人的双形态？",
       "url": "https://www.zhihu.com/question/2111811602169193812",
       "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
-      "url": "https://www.zhihu.com/question/2112199853606434033",
-      "hot_value": "",
       "index": 14
     },
     {
-      "title": "大批星二代依托父辈行业资源扎堆出道，观众真的会买账吗？",
-      "url": "https://www.zhihu.com/question/2109806720298112347",
+      "title": "钟南山不认同未来医生会失业，称AI无法替代医生沟通与共情能力，有道理吗？AI时代医生的核心价值是什么？",
+      "url": "https://www.zhihu.com/question/2112589924520290297",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "观看《复仇者联盟5：毁灭之日》前，应该补哪些作品？",
-      "url": "https://www.zhihu.com/question/2067291206078435808",
+      "title": "如何评价21.68万起售的方程豹鲨鱼皮卡，比亚迪入局，国内皮卡市场会变天吗？",
+      "url": "https://www.zhihu.com/question/2111549160994377811",
       "hot_value": "",
       "index": 16
     },
@@ -107,20 +107,20 @@
       "index": 17
     },
     {
-      "title": "为什么机加工国标误差定的那么严格啊？",
-      "url": "https://www.zhihu.com/question/13241430560",
+      "title": "广电部署微短剧专项治理，2026年内近50万部微短剧下架，为何着重强调降低重生、甜宠、穿越短剧比例？",
+      "url": "https://www.zhihu.com/question/2111237642453111983",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "巴菲特对成功的定义是「你爱的人是否也爱你」，如何理解这句话？",
-      "url": "https://www.zhihu.com/question/2111405480731833331",
+      "title": "我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？",
+      "url": "https://www.zhihu.com/question/2106350314852967317",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "想学量子力学，线性代数需要学成什么水平？",
-      "url": "https://www.zhihu.com/question/1997816840999682519",
+      "title": "一身神装的张无忌，打个“速成班”周芷若，咋就那么费劲呢？",
+      "url": "https://www.zhihu.com/question/1992976297853462288",
       "hot_value": "",
       "index": 20
     }
