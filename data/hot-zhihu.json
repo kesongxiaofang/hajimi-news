@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-06T05:34:52Z",
+  "update_time": "2026-12-06T15:07:55Z",
   "count": 20,
   "list": [
     {
-      "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
-      "url": "https://www.zhihu.com/question/2111981991000274495",
+      "title": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿300美元旅行抵用金，这合理吗？当事人该如何维权？",
+      "url": "https://www.zhihu.com/question/2112651933676860863",
       "hot_value": "",
       "index": 1
-    },
-    {
-      "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
-      "url": "https://www.zhihu.com/question/2111909321026151920",
-      "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
-      "url": "https://www.zhihu.com/question/2111675083508937299",
-      "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
-      "url": "https://www.zhihu.com/question/2112665017787213643",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "为什么英语“black tea”会被中国人翻译为“红茶”？",
-      "url": "https://www.zhihu.com/question/2043466686905447828",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
-      "url": "https://www.zhihu.com/question/2111883353607763358",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
-      "url": "https://www.zhihu.com/question/2112344261580670145",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
-      "url": "https://www.zhihu.com/question/2112819994220422824",
-      "hot_value": "",
-      "index": 8
     },
     {
       "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
       "url": "https://www.zhihu.com/question/2112618749786329326",
       "hot_value": "",
+      "index": 2
+    },
+    {
+      "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+      "url": "https://www.zhihu.com/question/2112344261580670145",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的？",
+      "url": "https://www.zhihu.com/question/2112467866675172567",
+      "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？",
+      "url": "https://www.zhihu.com/question/2112164665505731398",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "成都混团世界杯决赛，中国队以 8:1 战胜劲敌日本队，收获四连冠，如何评价这场对决？",
+      "url": "https://www.zhihu.com/question/2112834756408767193",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练，怎么看待此事？",
+      "url": "https://www.zhihu.com/question/2112915013845382211",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "东北娃发烧对黄桃罐头有「执念」，这反映了东北地区怎样的饮食文化？",
+      "url": "https://www.zhihu.com/question/1990984882067890490",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "沈海高速吉坑隧道车祸，货车车轮起火引燃车载编织袋，造成大量浓烟，轮胎起火可能原因是啥？暴露出哪些问题？",
+      "url": "https://www.zhihu.com/question/2112573170251329924",
+      "hot_value": "",
       "index": 9
     },
     {
-      "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
-      "url": "https://www.zhihu.com/question/2111968947083948444",
+      "title": "如何反击同事微妙的恶意？",
+      "url": "https://www.zhihu.com/question/2108489524397466348",
       "hot_value": "",
       "index": 10
-    },
-    {
-      "title": "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
-      "url": "https://www.zhihu.com/question/2112321945593181625",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
-      "url": "https://www.zhihu.com/question/2111131498166183406",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？",
-      "url": "https://www.zhihu.com/question/21489218",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
-      "url": "https://www.zhihu.com/question/2112565731204375932",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
-      "url": "https://www.zhihu.com/question/4298531159",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？",
-      "url": "https://www.zhihu.com/question/1999580922870261067",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？",
-      "url": "https://www.zhihu.com/question/2108902522899515336",
-      "hot_value": "",
-      "index": 17
     },
     {
       "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
       "url": "https://www.zhihu.com/question/2105914711619397604",
       "hot_value": "",
-      "index": 18
+      "index": 11
     },
     {
-      "title": "如何看曼联切尔西争抢赵松源？",
-      "url": "https://www.zhihu.com/question/2112374903441773910",
+      "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔600元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？",
+      "url": "https://www.zhihu.com/question/2111855711206630187",
       "hot_value": "",
-      "index": 19
+      "index": 12
+    },
+    {
+      "title": "一个人的发型会影响整体颜值吗？",
+      "url": "https://www.zhihu.com/question/2074463021548806711",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "中国什么时间能迎来科幻片大爆发？",
+      "url": "https://www.zhihu.com/question/2111846080329543938",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "管理者把任务交代清楚后，执行结果为何仍会偏离预期？",
+      "url": "https://www.zhihu.com/question/2105623022421989159",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
+      "url": "https://www.zhihu.com/question/2111883353607763358",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
+      "url": "https://www.zhihu.com/question/2111799127294087483",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "为什么是“一匹马”，却不是“一头马”？",
+      "url": "https://www.zhihu.com/question/2073102729174636341",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
       "url": "https://www.zhihu.com/question/2110839680786874920",
+      "hot_value": "",
+      "index": 19
+    },
+    {
+      "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+      "url": "https://www.zhihu.com/question/2112665017787213643",
       "hot_value": "",
       "index": 20
     }
