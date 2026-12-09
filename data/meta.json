@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-08T15:14:21Z",
+  "update_time": "2026-12-09T01:22:27Z",
   "platforms": [
     {
       "type": "weibo",
@@ -44,8 +44,7 @@
     {
       "type": "thepaper",
       "name": "澎湃新闻",
-      "count": 0,
-      "error": "The read operation timed out"
+      "count": 20
     }
   ]
 }

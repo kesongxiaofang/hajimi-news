@@ -1,60 +1,60 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-08T15:14:21Z",
+  "update_time": "2026-12-09T01:22:27Z",
   "count": 20,
   "list": [
-    {
-      "title": "如何评价河南滑县一学生因多盛一碗米饭，被老师称为「重大违纪」，涉事教师已被停职并调离？",
-      "url": "https://www.zhihu.com/question/2113038762620076619",
-      "hot_value": "",
-      "index": 1
-    },
-    {
-      "title": "Key社发布麻枝准讣告，如何评价他的一生？",
-      "url": "https://www.zhihu.com/question/2113670377872422482",
-      "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2113546978433036310",
-      "hot_value": "",
-      "index": 3
-    },
     {
       "title": "如何看待小罗伯特·唐尼《复联 5》首映礼故意忽视华裔演员刘思慕？此前曾忽视关继威被批，他为何要这样做？",
       "url": "https://www.zhihu.com/question/2113630392792246201",
       "hot_value": "",
+      "index": 1
+    },
+    {
+      "title": "中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？",
+      "url": "https://www.zhihu.com/question/2113633130120794879",
+      "hot_value": "",
+      "index": 2
+    },
+    {
+      "title": "媒体称字节调整组织架构，抖音、TikTok、红果等业务整合，CEO梁汝波兼任大模型负责人，怎样解读？",
+      "url": "https://www.zhihu.com/question/2113719403187662925",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "如何看待媒体发布的文章《长期喝「无糖」饮料，更容易得糖尿病》？文章观点科学吗？",
+      "url": "https://www.zhihu.com/question/2112164288102142405",
+      "hot_value": "",
       "index": 4
     },
     {
-      "title": "超4万人请愿更换「梁杰财」案主审法官，其当庭安慰少年嫌犯，称这只是指控而已，该做法是否符合司法规范？",
-      "url": "https://www.zhihu.com/question/2113374636914364521",
+      "title": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
+      "url": "https://www.zhihu.com/question/2113292723277120243",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？",
-      "url": "https://www.zhihu.com/question/2113393233808078376",
+      "title": "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
+      "url": "https://www.zhihu.com/question/2113625920615608822",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
-      "url": "https://www.zhihu.com/question/2113584817434580588",
+      "title": "云南两名儿童被胡蜂蜇亡，养蜂人犯过失致人死亡罪一审被判四年，孩子父亲称将申请抗诉，判决结果还会改变吗？",
+      "url": "https://www.zhihu.com/question/2113280568028938804",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "老鼠闯入沙特足球场乱窜被球员踢飞，裁判将球员红牌罚下，这判罚合理吗？",
-      "url": "https://www.zhihu.com/question/2113208876904486011",
+      "title": "国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证维权？",
+      "url": "https://www.zhihu.com/question/2112820221274748169",
       "hot_value": "",
       "index": 8
     },
     {
-      "title": "在《西游记》中，为什么孙悟空可以使唤土地公，而猪八戒却不可以？",
-      "url": "https://www.zhihu.com/question/2049628949458826815",
+      "title": "歼-35A在珠海航展表演中拉出马赫环，演练实战动作，实战动作中哪些细节值得关注？其机动作战能力有多强？",
+      "url": "https://www.zhihu.com/question/2113270688517842288",
       "hot_value": "",
       "index": 9
     },
@@ -65,62 +65,62 @@
       "index": 10
     },
     {
-      "title": "华裔店主商店遭暴力袭击，袭击者大喊种族主义口号，纽约连续数天发生针对华裔暴力事件，问题出在哪？",
-      "url": "https://www.zhihu.com/question/2113625135760668266",
+      "title": "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，如何受力分析？除了全车蹦迪还有其它好办法吗？",
+      "url": "https://www.zhihu.com/question/2113331145144394041",
       "hot_value": "",
       "index": 11
     },
     {
-      "title": "11 月电影总票房 7.17 亿元，同比下降近 80%，传统电影正在失去观众吗？背后的原因是啥？",
-      "url": "https://www.zhihu.com/question/2112277447324594879",
+      "title": "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
+      "url": "https://www.zhihu.com/question/2113749979558954389",
       "hot_value": "",
       "index": 12
     },
     {
-      "title": "阿里巴巴新一代视频生成大模型 HappyWan 正式发布，该产品有哪些值得关注的技术亮点？",
-      "url": "https://www.zhihu.com/question/2113536668644947148",
+      "title": "多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？",
+      "url": "https://www.zhihu.com/question/2113393233808078376",
       "hot_value": "",
       "index": 13
-    },
-    {
-      "title": "曾经的「最快女护士」张水华，近8周8赛6冠2亚、奖金超34万元，算不算国内最强劳模跑者？",
-      "url": "https://www.zhihu.com/question/2112945099562932091",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "鹅肉是不是只能称得上“拉”？",
-      "url": "https://www.zhihu.com/question/2039479417404118819",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "怎么看Google 宣布Gemini 4引入 SSD 持久化 KV Cache，全球缓存未命中量减半？",
-      "url": "https://www.zhihu.com/question/2113539353624561171",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "四川简阳一茶楼发生持刀伤人案致2死4伤，目前具体情况如何？犯罪嫌疑人会面临哪些法律处罚？",
-      "url": "https://www.zhihu.com/question/2113654231718819546",
-      "hot_value": "",
-      "index": 17
     },
     {
       "title": "如何看待特朗普回应中国公民在美国遇害案称「不在乎凶手是12岁还是100岁，他简直是禽兽必须付出代价」？",
       "url": "https://www.zhihu.com/question/2113577648928707541",
       "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "《流浪地球3》为什么分上、下部而不是把上部叫3，下部叫4？",
+      "url": "https://www.zhihu.com/question/2112487632051749581",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "英伟达连续四个交易日收跌，特斯拉市值一夜蒸发 1.1 万亿元，科技股集体重挫，意味着什么？",
+      "url": "https://www.zhihu.com/question/2113542725828211690",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "为什么有些职场总把刻薄傲慢包装成「高审美、高标准」？职场「Mean 文化」是怎么形成的？",
+      "url": "https://www.zhihu.com/question/2113299558621110831",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "老鼠闯入沙特足球场乱窜被球员踢飞，裁判将球员红牌罚下，这判罚合理吗？",
+      "url": "https://www.zhihu.com/question/2113208876904486011",
+      "hot_value": "",
       "index": 18
     },
     {
-      "title": "云南人为什么每年都要办杀猪饭？杀猪饭最让你破防的瞬间又是什么？",
-      "url": "https://www.zhihu.com/question/2107052557382185265",
+      "title": "中国前 11 个月贸易顺差达 1.16 万亿美元，进口激增下顺差为何还在扩大？",
+      "url": "https://www.zhihu.com/question/2113584817434580588",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "马航 MH370 于 12 月 6 日重启搜寻，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2112836357244700534",
+      "title": "西门子冰箱严重质量问题，3-5年变频器海量故障，售后推诿不作为，坚称五年损坏是正常现象，如何看待？",
+      "url": "https://www.zhihu.com/question/2109561195971753855",
       "hot_value": "",
       "index": 20
     }
