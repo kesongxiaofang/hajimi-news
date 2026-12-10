@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-09T13:11:14Z",
+  "update_time": "2026-12-10T04:22:45Z",
   "count": 30,
   "list": [
     {
       "title": "沈腾·斯内普在霍格沃茨的第一堂课",
       "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-      "hot_value": "565805播放",
+      "hot_value": "3387745播放",
       "index": 1
-    },
-    {
-      "title": "去了一趟杭州。",
-      "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
-      "hot_value": "486330播放",
-      "index": 2
-    },
-    {
-      "title": "【星星不愿入睡】DS-EX-1至DS-EX-8突袭 摆完挂机 简单好抄",
-      "url": "https://www.bilibili.com/video/BV18xCizVE3f",
-      "hot_value": "360834播放",
-      "index": 3
-    },
-    {
-      "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
-      "url": "https://www.bilibili.com/video/BV16XChzJEDN",
-      "hot_value": "1286696播放",
-      "index": 4
-    },
-    {
-      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-      "hot_value": "1331902播放",
-      "index": 5
-    },
-    {
-      "title": "《原神》达妮卡角色PV——「冰锋海」",
-      "url": "https://www.bilibili.com/video/BV1sgCczqEZx",
-      "hot_value": "1130793播放",
-      "index": 6
     },
     {
       "title": "日月双轮弹指改，“扎啤”二字逐家寻",
       "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
-      "hot_value": "212422播放",
+      "hot_value": "1348024播放",
+      "index": 2
+    },
+    {
+      "title": "《异环》异能者群像丨造访格赫罗斯岛",
+      "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
+      "hot_value": "1198671播放",
+      "index": 3
+    },
+    {
+      "title": "去了一趟杭州。",
+      "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
+      "hot_value": "1655161播放",
+      "index": 4
+    },
+    {
+      "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
+      "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
+      "hot_value": "1323738播放",
+      "index": 5
+    },
+    {
+      "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
+      "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
+      "hot_value": "321319播放",
+      "index": 6
+    },
+    {
+      "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
+      "url": "https://www.bilibili.com/video/BV18pCizLE2N",
+      "hot_value": "685663播放",
       "index": 7
     },
     {
-      "title": "行吧",
-      "url": "https://www.bilibili.com/video/BV1TACczGEoD",
-      "hot_value": "2735882播放",
+      "title": "《星布谷地》沐雪季PV | 冬日得闲时",
+      "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
+      "hot_value": "108134播放",
       "index": 8
     },
     {
-      "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
-      "url": "https://www.bilibili.com/video/BV1NNkfzPEdi",
-      "hot_value": "982269播放",
+      "title": "玉米投手为什么能投出黄油?【动画】",
+      "url": "https://www.bilibili.com/video/BV1WXkfzcEH8",
+      "hot_value": "2759705播放",
       "index": 9
     },
     {
-      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
-      "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
-      "hot_value": "1113995播放",
+      "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV16ECczwEmm",
+      "hot_value": "423353播放",
       "index": 10
+    },
+    {
+      "title": "新三国up锐评老三国32：今天下英雄，唯使君与操耳！",
+      "url": "https://www.bilibili.com/video/BV1K7CzzjENu",
+      "hot_value": "102939播放",
+      "index": 11
+    },
+    {
+      "title": "十五五，中国如何把工业优势变成AI优势？",
+      "url": "https://www.bilibili.com/video/BV16NCizoEcW",
+      "hot_value": "864244播放",
+      "index": 12
+    },
+    {
+      "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+      "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
+      "hot_value": "349593播放",
+      "index": 13
+    },
+    {
+      "title": "放学路上偶遇佛耶戈学长！痛！太痛了！永失吾爱，举目破败！破败之王，从此降临！世上无人可阻拦学长！",
+      "url": "https://www.bilibili.com/video/BV1S3C8zbE1K",
+      "hot_value": "1260002播放",
+      "index": 14
+    },
+    {
+      "title": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+      "url": "https://www.bilibili.com/video/BV1BTCizxEWj",
+      "hot_value": "610769播放",
+      "index": 15
+    },
+    {
+      "title": "谁握手快谁吃肉干！",
+      "url": "https://www.bilibili.com/video/BV1vjCizJEFo",
+      "hot_value": "439491播放",
+      "index": 16
+    },
+    {
+      "title": "灭悟空三陪白骨精",
+      "url": "https://www.bilibili.com/video/BV1o7CbzvEvk",
+      "hot_value": "563678播放",
+      "index": 17
+    },
+    {
+      "title": "“东北咒语”到底是啥？",
+      "url": "https://www.bilibili.com/video/BV1MKCvzMEBb",
+      "hot_value": "579662播放",
+      "index": 18
+    },
+    {
+      "title": "全世界最擅长Excel的人出现了",
+      "url": "https://www.bilibili.com/video/BV1bGC8zZEyL",
+      "hot_value": "1585694播放",
+      "index": 19
     },
     {
       "title": "《宇宙级运动员》",
       "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
-      "hot_value": "587181播放",
-      "index": 11
-    },
-    {
-      "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
-      "url": "https://www.bilibili.com/video/BV1WGkSziEtC",
-      "hot_value": "2214330播放",
-      "index": 12
-    },
-    {
-      "title": "\"顶级的扮猪吃老虎\"",
-      "url": "https://www.bilibili.com/video/BV1KikCzdEk1",
-      "hot_value": "2679125播放",
-      "index": 13
-    },
-    {
-      "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
-      "url": "https://www.bilibili.com/video/BV11hkDzGEZG",
-      "hot_value": "1880178播放",
-      "index": 14
-    },
-    {
-      "title": "《归环》「再日谈测试」招募实机PV",
-      "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
-      "hot_value": "6082526播放",
-      "index": 15
-    },
-    {
-      "title": "大事不好",
-      "url": "https://www.bilibili.com/video/BV19jCizJEPp",
-      "hot_value": "190797播放",
-      "index": 16
-    },
-    {
-      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
-      "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
-      "hot_value": "777272播放",
-      "index": 17
-    },
-    {
-      "title": "全套皮肤免费领！土豆史诗新版本具体信息一览...",
-      "url": "https://www.bilibili.com/video/BV1KgCvzvE9b",
-      "hot_value": "30389播放",
-      "index": 18
-    },
-    {
-      "title": "热烈欢迎梁咏琪！（本栏目迎来有史以来最文艺的嘉宾～ 看看这个爱自由爱大自然女孩带了些什么来？",
-      "url": "https://www.bilibili.com/video/BV1rekZzWEw1",
-      "hot_value": "343324播放",
-      "index": 19
-    },
-    {
-      "title": "和孤独症孩子一起画画，画完后我惊呆了",
-      "url": "https://www.bilibili.com/video/BV11tkUziEuj",
-      "hot_value": "1771082播放",
+      "hot_value": "1234418播放",
       "index": 20
+    },
+    {
+      "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+      "url": "https://www.bilibili.com/video/BV1ytCazxEon",
+      "hot_value": "970783播放",
+      "index": 21
     },
     {
       "title": "又又又又又又搬家了",
       "url": "https://www.bilibili.com/video/BV1WBCizNEgk",
-      "hot_value": "147956播放",
-      "index": 21
-    },
-    {
-      "title": "《原神》特别公益行动纪录短片-「信」",
-      "url": "https://www.bilibili.com/video/BV1vjkXzhEKC",
-      "hot_value": "881666播放",
+      "hot_value": "503269播放",
       "index": 22
     },
     {
-      "title": "27肖四新思想分析题讲解",
-      "url": "https://www.bilibili.com/video/BV1GXCazuEgT",
-      "hot_value": "313784播放",
+      "title": "80后最常见的名字，却为啥是90后和00后心中的神？",
+      "url": "https://www.bilibili.com/video/BV1BTCizxEpd",
+      "hot_value": "362144播放",
       "index": 23
     },
     {
-      "title": "法官法庭安抚凶手 总统怒斥禽兽  亚裔怒火终点燃",
-      "url": "https://www.bilibili.com/video/BV1CaCFzYEbj",
-      "hot_value": "1321079播放",
+      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+      "hot_value": "2420726播放",
       "index": 24
+    },
+    {
+      "title": "《 小 时 候 以 为 的 事 》",
+      "url": "https://www.bilibili.com/video/BV1DpCizLEVv",
+      "hot_value": "455313播放",
+      "index": 25
+    },
+    {
+      "title": "《全网吃到原生家庭红利第一人》",
+      "url": "https://www.bilibili.com/video/BV13zCvz1E9S",
+      "hot_value": "424005播放",
+      "index": 26
+    },
+    {
+      "title": "《临阵突破》",
+      "url": "https://www.bilibili.com/video/BV1qSk8zzE4U",
+      "hot_value": "3708885播放",
+      "index": 27
+    },
+    {
+      "title": "大学生秸秆做猫砂拿了国家级特等奖？！【主播说三农】",
+      "url": "https://www.bilibili.com/video/BV1VJCizEEY9",
+      "hot_value": "414660播放",
+      "index": 28
     },
     {
       "title": "《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听",
       "url": "https://www.bilibili.com/video/BV1AakqzNEGy",
-      "hot_value": "401556播放",
-      "index": 25
-    },
-    {
-      "title": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
-      "url": "https://www.bilibili.com/video/BV1SqkfzgELV",
-      "hot_value": "1408451播放",
-      "index": 26
-    },
-    {
-      "title": "焰色反应是物理变化吗？",
-      "url": "https://www.bilibili.com/video/BV1g6kSz7Ecj",
-      "hot_value": "282422播放",
-      "index": 27
-    },
-    {
-      "title": "懂王称梁案凶手是畜生：亲妈也被抢差点没命",
-      "url": "https://www.bilibili.com/video/BV1WiCiziEcf",
-      "hot_value": "205674播放",
-      "index": 28
-    },
-    {
-      "title": "当浮两大白！请苑举正和苏恒吃湛江菜",
-      "url": "https://www.bilibili.com/video/BV1gWCiz1EH5",
-      "hot_value": "182531播放",
+      "hot_value": "790171播放",
       "index": 29
     },
     {
-      "title": "审计九连败，后勤全烂账，五角大楼审计难度迎来史诗级？ | 花生AI",
-      "url": "https://www.bilibili.com/video/BV1PZCvzYEM1",
-      "hot_value": "112861播放",
+      "title": "26下 瑞斯拜四六级必考词汇预测   考前50分",
+      "url": "https://www.bilibili.com/video/BV172CizfEbL",
+      "hot_value": "209139播放",
       "index": 30
     }
   ]
