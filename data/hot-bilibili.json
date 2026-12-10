@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-10T04:22:45Z",
+  "update_time": "2026-12-10T19:58:30Z",
   "count": 30,
   "list": [
     {
-      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-      "hot_value": "3387745播放",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "hot_value": "2235849播放",
       "index": 1
     },
     {
-      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
-      "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
-      "hot_value": "1348024播放",
+      "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
+      "url": "https://www.bilibili.com/video/BV1QDCEzAEfJ",
+      "hot_value": "701518播放",
       "index": 2
-    },
-    {
-      "title": "《异环》异能者群像丨造访格赫罗斯岛",
-      "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
-      "hot_value": "1198671播放",
-      "index": 3
-    },
-    {
-      "title": "去了一趟杭州。",
-      "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
-      "hot_value": "1655161播放",
-      "index": 4
-    },
-    {
-      "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
-      "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
-      "hot_value": "1323738播放",
-      "index": 5
-    },
-    {
-      "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
-      "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
-      "hot_value": "321319播放",
-      "index": 6
-    },
-    {
-      "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
-      "url": "https://www.bilibili.com/video/BV18pCizLE2N",
-      "hot_value": "685663播放",
-      "index": 7
-    },
-    {
-      "title": "《星布谷地》沐雪季PV | 冬日得闲时",
-      "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
-      "hot_value": "108134播放",
-      "index": 8
-    },
-    {
-      "title": "玉米投手为什么能投出黄油?【动画】",
-      "url": "https://www.bilibili.com/video/BV1WXkfzcEH8",
-      "hot_value": "2759705播放",
-      "index": 9
-    },
-    {
-      "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV16ECczwEmm",
-      "hot_value": "423353播放",
-      "index": 10
-    },
-    {
-      "title": "新三国up锐评老三国32：今天下英雄，唯使君与操耳！",
-      "url": "https://www.bilibili.com/video/BV1K7CzzjENu",
-      "hot_value": "102939播放",
-      "index": 11
-    },
-    {
-      "title": "十五五，中国如何把工业优势变成AI优势？",
-      "url": "https://www.bilibili.com/video/BV16NCizoEcW",
-      "hot_value": "864244播放",
-      "index": 12
-    },
-    {
-      "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
-      "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
-      "hot_value": "349593播放",
-      "index": 13
-    },
-    {
-      "title": "放学路上偶遇佛耶戈学长！痛！太痛了！永失吾爱，举目破败！破败之王，从此降临！世上无人可阻拦学长！",
-      "url": "https://www.bilibili.com/video/BV1S3C8zbE1K",
-      "hot_value": "1260002播放",
-      "index": 14
-    },
-    {
-      "title": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
-      "url": "https://www.bilibili.com/video/BV1BTCizxEWj",
-      "hot_value": "610769播放",
-      "index": 15
-    },
-    {
-      "title": "谁握手快谁吃肉干！",
-      "url": "https://www.bilibili.com/video/BV1vjCizJEFo",
-      "hot_value": "439491播放",
-      "index": 16
-    },
-    {
-      "title": "灭悟空三陪白骨精",
-      "url": "https://www.bilibili.com/video/BV1o7CbzvEvk",
-      "hot_value": "563678播放",
-      "index": 17
-    },
-    {
-      "title": "“东北咒语”到底是啥？",
-      "url": "https://www.bilibili.com/video/BV1MKCvzMEBb",
-      "hot_value": "579662播放",
-      "index": 18
-    },
-    {
-      "title": "全世界最擅长Excel的人出现了",
-      "url": "https://www.bilibili.com/video/BV1bGC8zZEyL",
-      "hot_value": "1585694播放",
-      "index": 19
     },
     {
       "title": "《宇宙级运动员》",
       "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
-      "hot_value": "1234418播放",
-      "index": 20
+      "hot_value": "1984643播放",
+      "index": 3
     },
     {
-      "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
-      "url": "https://www.bilibili.com/video/BV1ytCazxEon",
-      "hot_value": "970783播放",
-      "index": 21
+      "title": "【纪录片】人生一串 第四季 06 相契相忘",
+      "url": "https://www.bilibili.com/video/BV1hLCezGEdb",
+      "hot_value": "825894播放",
+      "index": 4
     },
     {
-      "title": "又又又又又又搬家了",
-      "url": "https://www.bilibili.com/video/BV1WBCizNEgk",
-      "hot_value": "503269播放",
-      "index": 22
+      "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV16ECczwEmm",
+      "hot_value": "931487播放",
+      "index": 5
     },
     {
-      "title": "80后最常见的名字，却为啥是90后和00后心中的神？",
-      "url": "https://www.bilibili.com/video/BV1BTCizxEpd",
-      "hot_value": "362144播放",
-      "index": 23
+      "title": "被爱意包围的家！31岁的幸福长这样！【roomtour2.0】",
+      "url": "https://www.bilibili.com/video/BV1qMCizRE3U",
+      "hot_value": "547121播放",
+      "index": 6
     },
     {
-      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-      "hot_value": "2420726播放",
-      "index": 24
+      "title": "这一刻太震撼！珠海航展现场演奏《当那一天来临》，观众合唱声氛围感拉满！",
+      "url": "https://www.bilibili.com/video/BV1fMCLzNEHQ",
+      "hot_value": "378708播放",
+      "index": 7
     },
     {
-      "title": "《 小 时 候 以 为 的 事 》",
-      "url": "https://www.bilibili.com/video/BV1DpCizLEVv",
-      "hot_value": "455313播放",
-      "index": 25
+      "title": "【罗翔】纽约华人厨师遇害案：未成年之恶，惩罚还是矫正？",
+      "url": "https://www.bilibili.com/video/BV192CrzPEoK",
+      "hot_value": "781180播放",
+      "index": 8
     },
     {
-      "title": "《全网吃到原生家庭红利第一人》",
-      "url": "https://www.bilibili.com/video/BV13zCvz1E9S",
-      "hot_value": "424005播放",
-      "index": 26
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+      "hot_value": "5905748播放",
+      "index": 9
     },
     {
-      "title": "《临阵突破》",
-      "url": "https://www.bilibili.com/video/BV1qSk8zzE4U",
-      "hot_value": "3708885播放",
-      "index": 27
+      "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+      "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
+      "hot_value": "851191播放",
+      "index": 10
     },
     {
-      "title": "大学生秸秆做猫砂拿了国家级特等奖？！【主播说三农】",
-      "url": "https://www.bilibili.com/video/BV1VJCizEEY9",
-      "hot_value": "414660播放",
-      "index": 28
+      "title": "全网首发《心似烟火》活司凤版⚡全都是借口！司凤音乐就由我来终结⚡【乙骨忧太の小曲】",
+      "url": "https://www.bilibili.com/video/BV1kFCizcEEJ",
+      "hot_value": "536718播放",
+      "index": 11
+    },
+    {
+      "title": "复联暴雨末日1-16爽看版（坐好小板凳看电影啦！）",
+      "url": "https://www.bilibili.com/video/BV1xbC3zNEqQ",
+      "hot_value": "1355730播放",
+      "index": 12
+    },
+    {
+      "title": "低 智 商 王 子",
+      "url": "https://www.bilibili.com/video/BV1ESCizoEAp",
+      "hot_value": "807604播放",
+      "index": 13
+    },
+    {
+      "title": "操控文具做的飞机和战车？童年幻想成真！我做了一款以文具为主角的射击游戏！《桌面前线》",
+      "url": "https://www.bilibili.com/video/BV1mZkdzFEQc",
+      "hot_value": "1157224播放",
+      "index": 14
+    },
+    {
+      "title": "挑战不让店员吃外卖第四期：葱烧肥牛饭！#谢谢侬传承家宴",
+      "url": "https://www.bilibili.com/video/BV1HkCizaEb3",
+      "hot_value": "735985播放",
+      "index": 15
+    },
+    {
+      "title": "鸣潮的全新机甲！你到底藏着什么底牌！【水无月菌】",
+      "url": "https://www.bilibili.com/video/BV1tgCqzVEuo",
+      "hot_value": "743725播放",
+      "index": 16
+    },
+    {
+      "title": "依旧灯下黑！原神大纲发力！命运的织机关乎于双子的未来！？",
+      "url": "https://www.bilibili.com/video/BV1MmCvzgEJp",
+      "hot_value": "532174播放",
+      "index": 17
     },
     {
       "title": "《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听",
       "url": "https://www.bilibili.com/video/BV1AakqzNEGy",
-      "hot_value": "790171播放",
+      "hot_value": "1329127播放",
+      "index": 18
+    },
+    {
+      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
+      "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
+      "hot_value": "2872782播放",
+      "index": 19
+    },
+    {
+      "title": "万税爷开始为家族谋出路？准备做点“老钱”生意了",
+      "url": "https://www.bilibili.com/video/BV17aCjzBEQe",
+      "hot_value": "488502播放",
+      "index": 20
+    },
+    {
+      "title": "大肥鱼喝大了",
+      "url": "https://www.bilibili.com/video/BV1NvCLz2EnJ",
+      "hot_value": "431004播放",
+      "index": 21
+    },
+    {
+      "title": "【原神】女皇安娜丝塔夏 0~6命详细评测：等了六年的冰神她终于来了！来自创作体验服。",
+      "url": "https://www.bilibili.com/video/BV1vcC8zKEYF",
+      "hot_value": "553206播放",
+      "index": 22
+    },
+    {
+      "title": "“东北咒语”到底是啥？",
+      "url": "https://www.bilibili.com/video/BV1MKCvzMEBb",
+      "hot_value": "962379播放",
+      "index": 23
+    },
+    {
+      "title": "我竟然在和病娇酒鬼比谁的酒量好！",
+      "url": "https://www.bilibili.com/video/BV16ZCYz9EXN",
+      "hot_value": "1034105播放",
+      "index": 24
+    },
+    {
+      "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！",
+      "url": "https://www.bilibili.com/video/BV13DCEzPEi7",
+      "hot_value": "121077播放",
+      "index": 25
+    },
+    {
+      "title": "“当我把年轻人的大集搬进村里，不卖东西，只卖快乐”",
+      "url": "https://www.bilibili.com/video/BV1cPkXzzENw",
+      "hot_value": "884357播放",
+      "index": 26
+    },
+    {
+      "title": "【原神】冰之女皇安娜丝塔夏综合测评：至冬女皇！冰神降临！武器对比+技能解读+圣遗物选择+命座提升！",
+      "url": "https://www.bilibili.com/video/BV1J2CBzqEo8",
+      "hot_value": "655811播放",
+      "index": 27
+    },
+    {
+      "title": "全年无休还送外卖，塔菲是二游最惨看板娘？",
+      "url": "https://www.bilibili.com/video/BV1qUCiztE3J",
+      "hot_value": "594145播放",
+      "index": 28
+    },
+    {
+      "title": "我的世界！受到伤害背包就会封禁空间？？！",
+      "url": "https://www.bilibili.com/video/BV1wvkxzeECR",
+      "hot_value": "267269播放",
       "index": 29
     },
     {
-      "title": "26下 瑞斯拜四六级必考词汇预测   考前50分",
-      "url": "https://www.bilibili.com/video/BV172CizfEbL",
-      "hot_value": "209139播放",
+      "title": "我实力这么强了吗现在",
+      "url": "https://www.bilibili.com/video/BV1zhCjzME4y",
+      "hot_value": "392703播放",
       "index": 30
     }
   ]
