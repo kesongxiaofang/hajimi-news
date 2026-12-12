@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-12T03:33:37Z",
+  "update_time": "2026-12-12T19:13:25Z",
   "count": 20,
   "list": [
     {
-      "title": "波司登旗舰店下架、撤掉谷爱凌宣传封面，官方回应称已关注到相关情况，将反馈给相关部门，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2114792077087265429",
+      "title": "如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？",
+      "url": "https://www.zhihu.com/question/2115084253331583247",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "B站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？",
-      "url": "https://www.zhihu.com/question/2114786999534215368",
+      "title": "如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?",
+      "url": "https://www.zhihu.com/question/2115033746873247321",
       "hot_value": "",
       "index": 2
+    },
+    {
+      "title": "塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2115113467040617268",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？",
+      "url": "https://www.zhihu.com/question/2114126540820715229",
+      "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "日本 25 岁自卫队员参加模拟被俘拷打私训后死亡，暴露出自卫队哪些监管漏洞？",
+      "url": "https://www.zhihu.com/question/2114514849917056605",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？",
+      "url": "https://www.zhihu.com/question/2086966898676314879",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "最近为什么很多博主开始考古《还珠格格》和《情深深雨蒙蒙》了？",
+      "url": "https://www.zhihu.com/question/2113298382139700492",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "女子吃「苹果糖」上的装饰，咬不烂发现是塑料，但无任何「不可食用」提示，这样的安全隐患该由消费者买单吗？",
+      "url": "https://www.zhihu.com/question/2114360444794229861",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2114861969903769230",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "蔚来交出史上最好看的季报反而遭遇股价暴跌，背后原因是什么？",
+      "url": "https://www.zhihu.com/question/2112337823734960976",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？",
+      "url": "https://www.zhihu.com/question/2111778680821358829",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？",
+      "url": "https://www.zhihu.com/question/2114682158409447398",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？",
+      "url": "https://www.zhihu.com/question/2113271043569874190",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想？",
+      "url": "https://www.zhihu.com/question/2114728640000832816",
+      "hot_value": "",
+      "index": 14
     },
     {
       "title": "网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？",
       "url": "https://www.zhihu.com/question/2114125055009485037",
       "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？",
-      "url": "https://www.zhihu.com/question/2114745933741168027",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "鲁比奥被曝 2027 年初可能为参选总统卸任国务卿，如何看待他的选择？",
-      "url": "https://www.zhihu.com/question/2114736280449970937",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "瑞幸前员工反映被开除后因工时未满 600 小时，自费买的工服无法报销，这一规定合理吗？",
-      "url": "https://www.zhihu.com/question/2114798773910229572",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "娄底南站一乘客衣服被夹遭高铁拖行，广铁称其系上错车后强行下车所致，为何车门夹住异物后列车仍能启动？",
-      "url": "https://www.zhihu.com/question/2114851970754406134",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "MiniMax 因 M4 模型密码学能力出众而限制其公开使用，如何理解这一做法？",
-      "url": "https://www.zhihu.com/question/2114759018904303444",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "体制内，为什么领导老是反复强调节假日注意事项？",
-      "url": "https://www.zhihu.com/question/2089005791168808616",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "高速上遇到障碍物时，正确的处理方式是什么？我和岳父因此争执，应该怎么判断谁的做法更合理？",
-      "url": "https://www.zhihu.com/question/2112215297834983872",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "学号不吉利、没及时回消息等成为举报理由，有老师为自证清白含泪写下三万字材料，为何投诉老师现象越来越多？",
-      "url": "https://www.zhihu.com/question/2114730157055407408",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？",
-      "url": "https://www.zhihu.com/question/2114655610922914531",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "如何评价游戏《三角洲行动》于2026年12月11日上线的纵横巅峰赛模式?",
-      "url": "https://www.zhihu.com/question/2114709007818553153",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "为什么哈登明明每次转会都是打算当辅助的，却总是莫名其妙变成老大，然后队友变菜，球队战绩突然血崩？",
-      "url": "https://www.zhihu.com/question/2114674643848259098",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "有什么可以坚持一生的好习惯?",
-      "url": "https://www.zhihu.com/question/1886722630339520510",
-      "hot_value": "",
       "index": 15
     },
     {
-      "title": "俞敏洪官宣成立新东方电商学堂，曾表示不是为了挣钱、而是为了让中国主播整体水平提高，对此你怎么看？",
-      "url": "https://www.zhihu.com/question/2114038387959141862",
+      "title": "各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？",
+      "url": "https://www.zhihu.com/question/2113215075091857805",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "大厂新年礼盒被员工低价转卖，为什么公司和员工对「好福利」的理解不同？",
-      "url": "https://www.zhihu.com/question/2114724748320171998",
+      "title": "人到中年，最好的锻炼是什么？",
+      "url": "https://www.zhihu.com/question/2113510029441634719",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？",
-      "url": "https://www.zhihu.com/question/12978613928",
+      "title": "为何旱灾发生时，农户不能通过购买水来解决田地干旱的问题？难道一亩田想要达成所需水量是一个天文数字吗?",
+      "url": "https://www.zhihu.com/question/1903912770816172765",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "同一个医院同一个医生，挂他的专家号要300，普通号只要30。二者有什么区别？",
-      "url": "https://www.zhihu.com/question/2110488010412265769",
+      "title": "怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？",
+      "url": "https://www.zhihu.com/question/1984993217171723140",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "梁杰财遇害案13岁嫌犯首次托人道歉，律师称若审理超期应释放嫌犯，有何法律依据？道歉会影响量刑吗？",
-      "url": "https://www.zhihu.com/question/2114848894563771783",
+      "title": "如何评价 2026 年 12 月英语六级考试？你考得怎么样？",
+      "url": "https://www.zhihu.com/question/2115098671079617738",
       "hot_value": "",
       "index": 20
     }
