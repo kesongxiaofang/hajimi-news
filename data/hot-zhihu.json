@@ -1,18 +1,18 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-16T04:55:38Z",
+  "update_time": "2026-12-16T15:46:45Z",
   "count": 20,
   "list": [
     {
-      "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
-      "url": "https://www.zhihu.com/question/2115872306731946888",
+      "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2116436456860395057",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
-      "url": "https://www.zhihu.com/question/2116298525655033367",
+      "title": "G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？",
+      "url": "https://www.zhihu.com/question/2116267446273438189",
       "hot_value": "",
       "index": 2
     },
@@ -23,104 +23,104 @@
       "index": 3
     },
     {
-      "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
-      "url": "https://www.zhihu.com/question/2116136901677692748",
+      "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？",
+      "url": "https://www.zhihu.com/question/2116511518892356897",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？",
-      "url": "https://www.zhihu.com/question/2113292158740572090",
+      "title": "武汉这轮暴雪为什么下得又急又大？",
+      "url": "https://www.zhihu.com/question/2116110195482943765",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
-      "url": "https://www.zhihu.com/question/2116212930073191320",
+      "title": "马斯克旗下Grok被指生成儿童性虐待及深度伪造色情内容，SpaceX被起诉，股价跳水，具体情况如何？",
+      "url": "https://www.zhihu.com/question/2108924074198033851",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "如何评价电影《复仇者联盟5：毁灭之日》（Avengers: Doomsday）？",
-      "url": "https://www.zhihu.com/question/2115435359433769225",
+      "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
+      "url": "https://www.zhihu.com/question/2116243809835152317",
       "hot_value": "",
       "index": 7
-    },
-    {
-      "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？",
-      "url": "https://www.zhihu.com/question/2116220169064390694",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "湖北一企业拟用AI降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？",
-      "url": "https://www.zhihu.com/question/2115849021113775607",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？",
-      "url": "https://www.zhihu.com/question/2116175132351910211",
-      "hot_value": "",
-      "index": 10
     },
     {
       "title": "马丽艾伦魏翔都是好演员，为何离了沈腾票房就是不行？",
       "url": "https://www.zhihu.com/question/2022350806599434830",
       "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？",
+      "url": "https://www.zhihu.com/question/2116459641458668892",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "澳大利亚央行抛售 36 吨黄金，接近该行黄金持仓总量的一半，释放了什么信号？",
+      "url": "https://www.zhihu.com/question/2116188993637332476",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何评价电影《复仇者联盟5：毁灭之日》里的美队史蒂夫·罗杰斯？",
+      "url": "https://www.zhihu.com/question/2116516253250631574",
+      "hot_value": "",
       "index": 11
     },
     {
-      "title": "GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？",
-      "url": "https://www.zhihu.com/question/2115833257485001571",
+      "title": "问界新 M7 上市 1 小时大定突破 5800 台，该车型热销的核心原因是什么？",
+      "url": "https://www.zhihu.com/question/2116284249565294788",
       "hot_value": "",
       "index": 12
+    },
+    {
+      "title": "如何评价原神7.3版本中，天空岛命令生之执政用深渊给至冬降下惩罚？",
+      "url": "https://www.zhihu.com/question/2116525615050385232",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "罗永浩怒批索尼 3 万元随身听和砖头一样，宣称有「镀金螺丝」的这类高端随身听实际使用体验如何？",
+      "url": "https://www.zhihu.com/question/2106164975773430827",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "中国足协回应中青赛男子 U13 组冠军无人入选精英训练营，该选拔规则合理吗？",
+      "url": "https://www.zhihu.com/question/2115827436587963495",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "如果让你用 AI 为家乡的风土文化做一个交互作品，你会选择哪一段记忆？设计什么玩法？",
+      "url": "https://www.zhihu.com/question/2110782009974813081",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "腾讯NBA新签女主播在NBA官方直播中穿短裙高跟疯狂抽象尬舞，对此你怎么看，现在专业直播间也这么扯吗？",
+      "url": "https://www.zhihu.com/question/2115424644710912701",
+      "hot_value": "",
+      "index": 17
     },
     {
       "title": "意大利乒乓球教练撰文分析国乒，里面提到中国队的技术落后，和无法享受比赛背后的心理问题，对此你怎么看？",
       "url": "https://www.zhihu.com/question/2116134059453837721",
       "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？",
-      "url": "https://www.zhihu.com/question/2115750307623985986",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "如何看待反霸凌被羁押336天无罪释放的当事人，拒绝检察院「先表态接受」的迟到道歉？",
-      "url": "https://www.zhihu.com/question/2116082185757316699",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "5090 显卡从 4 万多跌至 2 万 8，中端显卡普遍降价 2000 元，现在适合入手显卡吗？",
-      "url": "https://www.zhihu.com/question/2108245176665760611",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "算术张量几何到底是什么？",
-      "url": "https://www.zhihu.com/question/2115989795662984809",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "美国黑人男子种族歧视亚裔老兵，遭其现场回击回旋踢赶走，在美国遇种族歧视，当场反击是最好的自卫方式吗？",
-      "url": "https://www.zhihu.com/question/2116127913791844904",
-      "hot_value": "",
       "index": 18
     },
     {
-      "title": "孙悟空为何愿意接受弼马温一职？",
-      "url": "https://www.zhihu.com/question/2097646819278845783",
+      "title": "工作能力强具体是哪些能力？",
+      "url": "https://www.zhihu.com/question/330607536",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "为什么中国电影至今没能打造出「漫威电影宇宙」那样的系列电影？",
-      "url": "https://www.zhihu.com/question/2114993406007165963",
+      "title": "领导挑选心腹，一般看重什么样的人？同批入职年轻人，该怎么获得领导认可？",
+      "url": "https://www.zhihu.com/question/2088182268690953405",
       "hot_value": "",
       "index": 20
     }
