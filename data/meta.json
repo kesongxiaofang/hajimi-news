@@ -1,11 +1,10 @@
 {
-  "update_time": "2026-12-17T09:25:31Z",
+  "update_time": "2026-12-17T15:57:13Z",
   "platforms": [
     {
       "type": "weibo",
       "name": "weibo热搜",
-      "count": 0,
-      "error": "The read operation timed out"
+      "count": 20
     },
     {
       "type": "zhihu",
