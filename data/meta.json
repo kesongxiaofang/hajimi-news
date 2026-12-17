@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17T15:57:13Z",
+  "update_time": "2026-12-17T20:20:18Z",
   "platforms": [
     {
       "type": "weibo",
@@ -39,7 +39,8 @@
     {
       "type": "toutiao",
       "name": "今日头条",
-      "count": 20
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "type": "thepaper",
