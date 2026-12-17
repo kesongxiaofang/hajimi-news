@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-17T02:58:02Z",
+  "update_time": "2026-12-17T09:25:31Z",
   "count": 20,
   "list": [
     {
@@ -11,116 +11,116 @@
       "index": 1
     },
     {
-      "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
-      "url": "https://www.zhihu.com/question/2116576005494137742",
+      "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2116652239800629161",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？",
-      "url": "https://www.zhihu.com/question/2116285932609594302",
+      "title": "保时捷明确 911 永远不会电动化，为什么很多人宁愿「死守油车」也不换电车？",
+      "url": "https://www.zhihu.com/question/2116629751930659541",
       "hot_value": "",
       "index": 3
-    },
-    {
-      "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
-      "url": "https://www.zhihu.com/question/2116707029028958220",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "如何看待《复仇者联盟5》开分6.3，系列最低，高了还是低了？实至名归吗？",
-      "url": "https://www.zhihu.com/question/2116605824663556729",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2116464003002152082",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？",
-      "url": "https://www.zhihu.com/question/2116304763230876242",
-      "hot_value": "",
-      "index": 7
     },
     {
       "title": "百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？",
       "url": "https://www.zhihu.com/question/2116551503343382643",
       "hot_value": "",
-      "index": 8
+      "index": 4
     },
     {
-      "title": "张无忌身怀两大神功都无法打败少林三位神僧，为什么阳顶天可以？",
-      "url": "https://www.zhihu.com/question/533556864",
+      "title": "2027 总台春晚主题定为「绵绵吉祥 喜气洋洋」，主标识是绵绵吉祥纹，这套设计藏了哪些传统文化巧思？",
+      "url": "https://www.zhihu.com/question/2116840044145139771",
       "hot_value": "",
-      "index": 9
+      "index": 5
+    },
+    {
+      "title": "为什么罗非鱼在中国被嫌弃，在国外却很流行？",
+      "url": "https://www.zhihu.com/question/1927066672256229407",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2116464003002152082",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "如何评价复旦大学代谢与整合学院李某明带公式造假，随后复旦大学回应举报属实将严肃处理?",
+      "url": "https://www.zhihu.com/question/2116166038517830632",
+      "hot_value": "",
+      "index": 8
     },
     {
       "title": "全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？",
       "url": "https://www.zhihu.com/question/2116446911280501135",
       "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "张无忌身怀两大神功都无法打败少林三位神僧，为什么阳顶天可以？",
+      "url": "https://www.zhihu.com/question/533556864",
+      "hot_value": "",
       "index": 10
     },
     {
-      "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
-      "url": "https://www.zhihu.com/question/2116243809835152317",
+      "title": "如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？",
+      "url": "https://www.zhihu.com/question/2116304763230876242",
       "hot_value": "",
       "index": 11
     },
     {
-      "title": "GPT-6.3 Astra 已经能破解打码内容，那以后我们发截图打码还管用吗？",
-      "url": "https://www.zhihu.com/question/2116637998494381671",
+      "title": "高市早苗被35分钟日美会谈泼冷水，无联合声明与新成果，为何她此次赴美屡遭冷遇？",
+      "url": "https://www.zhihu.com/question/2116796175462557409",
       "hot_value": "",
       "index": 12
-    },
-    {
-      "title": "马斯克旗下Grok被指生成儿童性虐待及深度伪造色情内容，SpaceX被起诉，股价跳水，具体情况如何？",
-      "url": "https://www.zhihu.com/question/2108924074198033851",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求？",
-      "url": "https://www.zhihu.com/question/2116254490034697878",
-      "hot_value": "",
-      "index": 14
     },
     {
       "title": "14岁少年反抗霸凌被羁押336天，无罪释放后不接受检方道歉，司法道歉有何标准？道歉之外还应如何纠错？",
       "url": "https://www.zhihu.com/question/2115145808836289870",
       "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "如何看待Anna's Archive（安娜的档案）可能终止运营？",
+      "url": "https://www.zhihu.com/question/2116825025974105496",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "为什么杜姆认为美队穿越害死了自己的妻儿，他的复仇方式却是要让所有的地球陪葬？",
+      "url": "https://www.zhihu.com/question/2116593694757359953",
+      "hot_value": "",
       "index": 15
     },
     {
-      "title": "为什么有的说法认为黄瓜和花生是相克的呢？吃了会肚子疼吗？",
-      "url": "https://www.zhihu.com/question/2115021025348002254",
+      "title": "水均益坦言后悔把孩子送加拿大读书，这类亲子常年分离的困境该如何应对？",
+      "url": "https://www.zhihu.com/question/2116153487671162861",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "腾讯旗下阅文宣布汇报不超三层，干部深入一线， CEO 称「 AI 越强大越需善用 AI 」，你怎么看？",
-      "url": "https://www.zhihu.com/question/2116191906434753897",
+      "title": "黄仁勋对企业 5% 末等淘汰的看法有道理吗？",
+      "url": "https://www.zhihu.com/question/2114411266437665322",
       "hot_value": "",
       "index": 17
-    },
-    {
-      "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2116652239800629161",
-      "hot_value": "",
-      "index": 18
     },
     {
       "title": "宗馥莉拟布局新品牌「哈兜兜」「呦yo快线」，明年销售目标 300 多亿元，如何解读？",
       "url": "https://www.zhihu.com/question/2115590042341077095",
       "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "媒体称追觅因拖欠合作款，将被停用飞书账号，发生了什么？追觅目前的经营状况如何？",
+      "url": "https://www.zhihu.com/question/2116277779859894732",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "如何评价复旦大学代谢与整合学院李某明带公式造假，随后复旦大学回应举报属实将严肃处理?",
-      "url": "https://www.zhihu.com/question/2116166038517830632",
+      "title": "为何拉丁美洲很少听说有种族问题？",
+      "url": "https://www.zhihu.com/question/275511192",
       "hot_value": "",
       "index": 20
     }
