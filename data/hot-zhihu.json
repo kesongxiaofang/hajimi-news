@@ -1,18 +1,18 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-17T23:44:57Z",
+  "update_time": "2026-12-18T03:45:42Z",
   "count": 20,
   "list": [
     {
-      "title": "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
-      "url": "https://www.zhihu.com/question/2116973431816189895",
+      "title": "00后交大「本质哥」全网求见梁文锋，声称让周受资当CFO，如何看待其创业构想？为何引发创投圈热议？",
+      "url": "https://www.zhihu.com/question/2116658830516016963",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？",
-      "url": "https://www.zhihu.com/question/2116829571647664587",
+      "title": "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
+      "url": "https://www.zhihu.com/question/2116973431816189895",
       "hot_value": "",
       "index": 2
     },
@@ -23,104 +23,104 @@
       "index": 3
     },
     {
-      "title": "如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？",
-      "url": "https://www.zhihu.com/question/2116860774421369286",
+      "title": "如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？",
+      "url": "https://www.zhihu.com/question/2116132578923233785",
       "hot_value": "",
       "index": 4
-    },
-    {
-      "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办，有哪些疑点值得关注？调查可能有哪些难点？",
-      "url": "https://www.zhihu.com/question/2116992876605468845",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "菲律宾副总统莎拉被弹劾，菲律宾政坛将迎来怎样的改变？",
-      "url": "https://www.zhihu.com/question/2116942918296658305",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？",
-      "url": "https://www.zhihu.com/question/2116651805094437071",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "网坛名将李娜称「对回报率 3%以上的项目都会提高警惕」，如何看待这种投资观？",
-      "url": "https://www.zhihu.com/question/2116899227108501352",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？",
-      "url": "https://www.zhihu.com/question/2116695820749874163",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？",
-      "url": "https://www.zhihu.com/question/2116588866421445398",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "以军误击致联合国4名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？",
-      "url": "https://www.zhihu.com/question/2116821228145205366",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "ai时代普通人何去何从？",
-      "url": "https://www.zhihu.com/question/9583592844",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "如何看待人民日报发文《倘若加班常态化，可能需反思》？你身边有表演式加班吗？",
-      "url": "https://www.zhihu.com/question/2116813624744461271",
-      "hot_value": "",
-      "index": 13
     },
     {
       "title": "如何评价9.69万起售的比亚迪第三代秦PLUS EV，没有二代刀片电池能卖得动吗？",
       "url": "https://www.zhihu.com/question/2116465742245782097",
       "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "雷军发文称小米汽车全系低温高速续航达成率超 60%，这一表现属于什么行业水平？",
+      "url": "https://www.zhihu.com/question/2116186213304615856",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？",
+      "url": "https://www.zhihu.com/question/2087857267311895439",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "程序员1年迟到2852分钟被辞退，迟到时长折算为旷工有何依据？零散的加班时间能否累计计算加班费？",
+      "url": "https://www.zhihu.com/question/2116489762567743242",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？",
+      "url": "https://www.zhihu.com/question/2116651805094437071",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "北方人是怎样判断陌生地方的东南西北方位的？（不许掏手机，古代也没手机，不是人人都带着指南针在身上）？",
+      "url": "https://www.zhihu.com/question/2115994173757247581",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？",
+      "url": "https://www.zhihu.com/question/2116588866421445398",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？",
+      "url": "https://www.zhihu.com/question/2116695820749874163",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "水谷隼投资失败称「8000万奖金一瞬间就没了，速度和孙颖莎拉球一样快」，亏钱真能和孙颖莎拉球一样快吗？",
+      "url": "https://www.zhihu.com/question/2116208452532039956",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "女子雨夜在高速逆行近五十公里，车速飙至 136km/h，获刑三年，未造成伤亡为啥要判刑？判决依据是啥？",
+      "url": "https://www.zhihu.com/question/2114722385740014582",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "我国科研团队刷新氢基超导转变温度纪录，该突破对室温超导研究有哪些推动？",
-      "url": "https://www.zhihu.com/question/2116828092526244359",
+      "title": "鱼类一生都在水中，为什么它们的皮肤不会泡胀腐烂？",
+      "url": "https://www.zhihu.com/question/444389644",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "为什么 iPhone 使用的是最顶尖的屏幕，但一直没有高频 PWM 调光或 DC 调光？",
-      "url": "https://www.zhihu.com/question/621848297",
+      "title": "实测结果来看，Deepseek v4.1flash1214究竟怎么样？",
+      "url": "https://www.zhihu.com/question/2116700550863627710",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "黄仁勋对企业 5% 末等淘汰的看法有道理吗？",
-      "url": "https://www.zhihu.com/question/2114411266437665322",
+      "title": "美通过法案禁止中国汽车输美直至2042年，外交部敦促美方停止将经贸问题政治化，若该法案落地影响有多大？",
+      "url": "https://www.zhihu.com/question/2116926558569100932",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "花人生20年的时间养一个孩子值么？",
-      "url": "https://www.zhihu.com/question/1999172536177549732",
+      "title": "如果世界上的热武器全部消失，只能用冷兵器对抗，中国会是第一能打的吗？",
+      "url": "https://www.zhihu.com/question/2025282188862605170",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "电影《血观音》中，棠真恨棠夫人杀了她母亲吗？",
-      "url": "https://www.zhihu.com/question/395178006",
+      "title": "年内已有 27 家 A 股公司摘牌，财务类退市成主流，A 股退市逻辑正在发生哪些转变？释放了哪些信号？",
+      "url": "https://www.zhihu.com/question/2113206870697572315",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "如果世界上的热武器全部消失，只能用冷兵器对抗，中国会是第一能打的吗？",
-      "url": "https://www.zhihu.com/question/2025282188862605170",
+      "title": "扬子鳄的战斗力真的只能和成年大鹅打成平手么？",
+      "url": "https://www.zhihu.com/question/542760928",
       "hot_value": "",
       "index": 20
     }
