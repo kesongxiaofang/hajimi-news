@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-18T16:25:37Z",
+  "update_time": "2026-12-18T20:42:13Z",
   "count": 30,
   "list": [
     {
+      "title": "《你看我像啥》",
+      "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+      "hot_value": "1005632播放",
+      "index": 1
+    },
+    {
       "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
       "url": "https://www.bilibili.com/video/BV1oxmZz4EPL",
-      "hot_value": "1472629播放",
-      "index": 1
+      "hot_value": "1858916播放",
+      "index": 2
     },
     {
       "title": "《我家闹人了》",
       "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
-      "hot_value": "2498278播放",
-      "index": 2
-    },
-    {
-      "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
-      "url": "https://www.bilibili.com/video/BV1K6Utz8ECj",
-      "hot_value": "577112播放",
+      "hot_value": "2903085播放",
       "index": 3
     },
     {
       "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
       "url": "https://www.bilibili.com/video/BV1xNCdzbEz8",
-      "hot_value": "1384000播放",
+      "hot_value": "1424494播放",
       "index": 4
     },
     {
-      "title": "《鸣潮》共鸣者战斗演示 | 安娜",
-      "url": "https://www.bilibili.com/video/BV1hLUhzVEgE",
-      "hot_value": "1072353播放",
+      "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+      "url": "https://www.bilibili.com/video/BV1K6Utz8ECj",
+      "hot_value": "866411播放",
       "index": 5
-    },
-    {
-      "title": "《你看我像啥》",
-      "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
-      "hot_value": "439261播放",
-      "index": 6
     },
     {
       "title": "【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”",
       "url": "https://www.bilibili.com/video/BV1D6UezXEco",
-      "hot_value": "1121710播放",
-      "index": 7
-    },
-    {
-      "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
-      "url": "https://www.bilibili.com/video/BV19iC2zjEKZ",
-      "hot_value": "197217播放",
-      "index": 8
-    },
-    {
-      "title": "伪人能不能上电梯得看我心情",
-      "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
-      "hot_value": "3518952播放",
-      "index": 9
-    },
-    {
-      "title": "考研政治抄材料（2小时速成大题）",
-      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
-      "hot_value": "6277248播放",
-      "index": 10
-    },
-    {
-      "title": "欧洲为何迷恋暗黑童话?原著隐藏了哪些历史真相",
-      "url": "https://www.bilibili.com/video/BV16omZzKERN",
-      "hot_value": "796452播放",
-      "index": 11
-    },
-    {
-      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
-      "url": "https://www.bilibili.com/video/BV1q4U3zPEfL",
-      "hot_value": "4223473播放",
-      "index": 12
-    },
-    {
-      "title": "2026年的3D打印，进化成什么样了？",
-      "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
-      "hot_value": "460798播放",
-      "index": 13
-    },
-    {
-      "title": "我的角色【原神旅途正长 × bilibilionly】",
-      "url": "https://www.bilibili.com/video/BV1aDCXzcE9K",
-      "hot_value": "212927播放",
-      "index": 14
-    },
-    {
-      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
-      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
-      "hot_value": "964182播放",
-      "index": 15
-    },
-    {
-      "title": "聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？",
-      "url": "https://www.bilibili.com/video/BV1yUmZzrEgh",
-      "hot_value": "1159388播放",
-      "index": 16
+      "hot_value": "1481589播放",
+      "index": 6
     },
     {
       "title": "接下来便是众神的反攻时间!",
       "url": "https://www.bilibili.com/video/BV1QVUhzyEVs",
-      "hot_value": "340627播放",
-      "index": 17
+      "hot_value": "481806播放",
+      "index": 7
     },
     {
-      "title": "这一次，不留遗憾// 瓦哩师徒杯S4主宣片",
-      "url": "https://www.bilibili.com/video/BV1SimZzSErd",
-      "hot_value": "616287播放",
-      "index": 18
+      "title": "“雨爱，但是冻雨”",
+      "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
+      "hot_value": "469122播放",
+      "index": 8
     },
     {
-      "title": "代驾迎来最憋屈的一集",
-      "url": "https://www.bilibili.com/video/BV1fzmozfEYt",
-      "hot_value": "1692649播放",
-      "index": 19
+      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+      "hot_value": "1143869播放",
+      "index": 9
     },
     {
-      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
-      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
-      "hot_value": "2514605播放",
-      "index": 20
+      "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+      "url": "https://www.bilibili.com/video/BV19iC2zjEKZ",
+      "hot_value": "290420播放",
+      "index": 10
     },
     {
       "title": "一口气跳完2026年热门舞蹈！",
       "url": "https://www.bilibili.com/video/BV1sFUtzoErg",
-      "hot_value": "757503播放",
+      "hot_value": "1007467播放",
+      "index": 11
+    },
+    {
+      "title": "2026年的3D打印，进化成什么样了？",
+      "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
+      "hot_value": "689357播放",
+      "index": 12
+    },
+    {
+      "title": "伪人能不能上电梯得看我心情",
+      "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
+      "hot_value": "3834364播放",
+      "index": 13
+    },
+    {
+      "title": "聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？",
+      "url": "https://www.bilibili.com/video/BV1yUmZzrEgh",
+      "hot_value": "1305236播放",
+      "index": 14
+    },
+    {
+      "title": "“愿我的仁慈胜过怒火”",
+      "url": "https://www.bilibili.com/video/BV15DmfzFE1D",
+      "hot_value": "1301922播放",
+      "index": 15
+    },
+    {
+      "title": "我的角色【原神旅途正长 × bilibilionly】",
+      "url": "https://www.bilibili.com/video/BV1aDCXzcE9K",
+      "hot_value": "252947播放",
+      "index": 16
+    },
+    {
+      "title": "【微电影】星河外卖员：智械危机",
+      "url": "https://www.bilibili.com/video/BV11CU8zNEWD",
+      "hot_value": "510696播放",
+      "index": 17
+    },
+    {
+      "title": "博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）",
+      "url": "https://www.bilibili.com/video/BV1SvU8z6E9g",
+      "hot_value": "803381播放",
+      "index": 18
+    },
+    {
+      "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
+      "url": "https://www.bilibili.com/video/BV11RUezVEKJ",
+      "hot_value": "360210播放",
+      "index": 19
+    },
+    {
+      "title": "以色列新总理何许人也",
+      "url": "https://www.bilibili.com/video/BV1bjUhzkEJ9",
+      "hot_value": "1100286播放",
+      "index": 20
+    },
+    {
+      "title": "死亡是时间幻觉的并发症｜赛博鸭子《回家的路》深度解析 EP.01",
+      "url": "https://www.bilibili.com/video/BV1x7mRzKE2g",
+      "hot_value": "514811播放",
       "index": 21
     },
     {
       "title": "当我们迷恋“港风”，到底在迷恋什么？",
       "url": "https://www.bilibili.com/video/BV1xuUazTEKA",
-      "hot_value": "337638播放",
+      "hot_value": "431354播放",
       "index": 22
+    },
+    {
+      "title": "互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林",
+      "url": "https://www.bilibili.com/video/BV1m2UezUED9",
+      "hot_value": "490377播放",
+      "index": 23
+    },
+    {
+      "title": "《今天有神仙来视察》",
+      "url": "https://www.bilibili.com/video/BV18umRzrEBX",
+      "hot_value": "345376播放",
+      "index": 24
     },
     {
       "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
       "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
-      "hot_value": "230320播放",
-      "index": 23
+      "hot_value": "324090播放",
+      "index": 25
+    },
+    {
+      "title": "哈尔滨管这叫一根冰糖葫芦？？？",
+      "url": "https://www.bilibili.com/video/BV1DhmdzLEKK",
+      "hot_value": "1628443播放",
+      "index": 26
+    },
+    {
+      "title": "代驾迎来最憋屈的一集",
+      "url": "https://www.bilibili.com/video/BV1fzmozfEYt",
+      "hot_value": "1854442播放",
+      "index": 27
+    },
+    {
+      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
+      "hot_value": "2744607播放",
+      "index": 28
     },
     {
       "title": "Gut Genug⚡《你已足够废》废废已废废⚡【AI 音乐】",
       "url": "https://www.bilibili.com/video/BV1ymmdzeEcu",
-      "hot_value": "534569播放",
-      "index": 24
-    },
-    {
-      "title": "【微电影】星河外卖员：智械危机",
-      "url": "https://www.bilibili.com/video/BV11CU8zNEWD",
-      "hot_value": "386065播放",
-      "index": 25
-    },
-    {
-      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-      "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-      "hot_value": "73062播放",
-      "index": 26
-    },
-    {
-      "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
-      "url": "https://www.bilibili.com/video/BV1oEmdzWEJS",
-      "hot_value": "1338927播放",
-      "index": 27
-    },
-    {
-      "title": "岩心恒明【原神旅途正长 × bilibilionly】",
-      "url": "https://www.bilibili.com/video/BV1bZCXzxEnU",
-      "hot_value": "116869播放",
-      "index": 28
-    },
-    {
-      "title": "以色列新总理何许人也",
-      "url": "https://www.bilibili.com/video/BV1bjUhzkEJ9",
-      "hot_value": "996982播放",
+      "hot_value": "638924播放",
       "index": 29
     },
     {
-      "title": "[MV] ABM - 鬼帰・羌羌水越来 (feat. 音街鳗, 重音Teto, GUMI)",
-      "url": "https://www.bilibili.com/video/BV19skoz6EAK",
-      "hot_value": "121325播放",
+      "title": "我是不是要嫁给你啦！",
+      "url": "https://www.bilibili.com/video/BV1hGmoz7Ewa",
+      "hot_value": "1381102播放",
       "index": 30
     }
   ]

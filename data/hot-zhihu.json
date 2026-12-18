@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-18T16:25:37Z",
+  "update_time": "2026-12-18T20:42:13Z",
   "count": 20,
   "list": [
-    {
-      "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
-      "url": "https://www.zhihu.com/question/2116569673982657921",
-      "hot_value": "",
-      "index": 1
-    },
     {
       "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
       "url": "https://www.zhihu.com/question/2117254855265993985",
       "hot_value": "",
+      "index": 1
+    },
+    {
+      "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
+      "url": "https://www.zhihu.com/question/2116569673982657921",
+      "hot_value": "",
       "index": 2
     },
     {
-      "title": "为什么同样是煎牛排，西餐馆能做出焦香外壳，我在家却总是出水？",
-      "url": "https://www.zhihu.com/question/2086697841842467466",
+      "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
+      "url": "https://www.zhihu.com/question/2117404159565620833",
       "hot_value": "",
       "index": 3
-    },
-    {
-      "title": "中央气象台发布今冬首个暴雪橙色预警，湖北、湖南、江西、浙江将有暴雪，目前情况如何？你那里雪大吗？",
-      "url": "https://www.zhihu.com/question/2117215231445427970",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？",
-      "url": "https://www.zhihu.com/question/2117004599957767852",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？",
-      "url": "https://www.zhihu.com/question/2117197249088452464",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "武汉迎来 65 年来同期最大降雪，为何这场雪下得如此之大？你那里雪有多厚？出行还顺利吗？",
-      "url": "https://www.zhihu.com/question/2116085636402902820",
-      "hot_value": "",
-      "index": 7
     },
     {
       "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
       "url": "https://www.zhihu.com/question/2116571611755198152",
       "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "同事坐顺路车上班，该不该收钱？",
-      "url": "https://www.zhihu.com/question/2048365150541976010",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
-      "url": "https://www.zhihu.com/question/2117209904180207647",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "《红楼梦》中，作者设定林黛玉姓林，有什么暗喻吗？",
-      "url": "https://www.zhihu.com/question/2115902741289627859",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？",
-      "url": "https://www.zhihu.com/question/2116132578923233785",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "女子雨夜在高速逆行近五十公里，车速飙至 136km/h，获刑三年，未造成伤亡为啥要判刑？判决依据是啥？",
-      "url": "https://www.zhihu.com/question/2114722385740014582",
-      "hot_value": "",
-      "index": 13
+      "index": 4
     },
     {
       "title": "星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？",
       "url": "https://www.zhihu.com/question/2116991731673720515",
       "hot_value": "",
-      "index": 14
+      "index": 5
     },
     {
-      "title": "如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？",
-      "url": "https://www.zhihu.com/question/2117200850212935454",
+      "title": "如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？",
+      "url": "https://www.zhihu.com/question/2117004599957767852",
       "hot_value": "",
-      "index": 15
+      "index": 6
     },
     {
       "title": "日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？",
       "url": "https://www.zhihu.com/question/2117365101670036516",
       "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "如何评价《原神》7.3至冬篇收官剧情？",
-      "url": "https://www.zhihu.com/question/2116884883658351173",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "我们是否高估了部分千禧年数学问题的难度分类，以至于被ai解决时难以接受？",
-      "url": "https://www.zhihu.com/question/2108944054037780316",
-      "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "你如何看恩德里克公开打脸穆里尼奥，称想离开皇马，争取更多出场时间，这是彻底决裂的意思吗？",
-      "url": "https://www.zhihu.com/question/2117194768321078062",
-      "hot_value": "",
-      "index": 19
+      "index": 7
     },
     {
       "title": "中国历史五大民族英雄，霍去病、李靖、岳飞、戚继光、左宗棠，谁的军事指挥能力最强？",
       "url": "https://www.zhihu.com/question/2112549575814860832",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "为什么同样是煎牛排，西餐馆能做出焦香外壳，我在家却总是出水？",
+      "url": "https://www.zhihu.com/question/2086697841842467466",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "同事坐顺路车上班，该不该收钱？",
+      "url": "https://www.zhihu.com/question/2048365150541976010",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+      "url": "https://www.zhihu.com/question/2117209904180207647",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？",
+      "url": "https://www.zhihu.com/question/2117197249088452464",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "女生喝水很少，长期缺水会怎样？",
+      "url": "https://www.zhihu.com/question/343488565",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "女子雨夜在高速逆行近五十公里，车速飙至 136km/h，获刑三年，未造成伤亡为啥要判刑？判决依据是啥？",
+      "url": "https://www.zhihu.com/question/2114722385740014582",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "古希腊和古罗马的奴隶阶层过着什么样的生活？",
+      "url": "https://www.zhihu.com/question/585007458",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？",
+      "url": "https://www.zhihu.com/question/2117200850212935454",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
+      "url": "https://www.zhihu.com/question/2106869627393401539",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "水浒传安排李逵母亲被虎吃的含义在哪？",
+      "url": "https://www.zhihu.com/question/606386889",
+      "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "年轻人25岁就养生有必要吗？",
+      "url": "https://www.zhihu.com/question/2092708103850562775",
+      "hot_value": "",
+      "index": 19
+    },
+    {
+      "title": "你如何看恩德里克公开打脸穆里尼奥，称想离开皇马，争取更多出场时间，这是彻底决裂的意思吗？",
+      "url": "https://www.zhihu.com/question/2117194768321078062",
       "hot_value": "",
       "index": 20
     }
