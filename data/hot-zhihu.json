@@ -1,18 +1,18 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-19T05:33:48Z",
+  "update_time": "2026-12-19T11:25:27Z",
   "count": 20,
   "list": [
     {
-      "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2117545128818765993",
+      "title": "路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？",
+      "url": "https://www.zhihu.com/question/2117518434930128048",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？",
-      "url": "https://www.zhihu.com/question/2117518434930128048",
+      "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+      "url": "https://www.zhihu.com/question/2117224982627591986",
       "hot_value": "",
       "index": 2
     },
@@ -23,62 +23,62 @@
       "index": 3
     },
     {
-      "title": "江淮汽车因制动踏板设计问题召回25321辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？",
-      "url": "https://www.zhihu.com/question/2117551533487415671",
+      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+      "url": "https://www.zhihu.com/question/2117004512871446450",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
-      "url": "https://www.zhihu.com/question/2116174022149009535",
+      "title": "正常城市通勤，一个月400-500的油费，有必要换电车吗？",
+      "url": "https://www.zhihu.com/question/2116853954965522362",
       "hot_value": "",
       "index": 5
-    },
-    {
-      "title": "西南交大女生与店员起争执称「我情绪不稳定」，用热咖啡泼店员致其被烫，「情绪不稳定」能成为泼人理由吗？",
-      "url": "https://www.zhihu.com/question/2117286898104325528",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
-      "url": "https://www.zhihu.com/question/2117224982627591986",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "如何评价Gemini Helium(氦)？",
-      "url": "https://www.zhihu.com/question/2117404292034343238",
-      "hot_value": "",
-      "index": 8
     },
     {
       "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
       "url": "https://www.zhihu.com/question/2117358192044926339",
       "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "宗馥莉旗下新品牌「哈兜兜 」已投产，你看好吗？",
+      "url": "https://www.zhihu.com/question/2117381841929889363",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
+      "url": "https://www.zhihu.com/question/2115244752308270598",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+      "url": "https://www.zhihu.com/question/2095250067158463978",
+      "hot_value": "",
       "index": 9
     },
     {
-      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
-      "url": "https://www.zhihu.com/question/2117419187467559323",
+      "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
+      "url": "https://www.zhihu.com/question/2116174022149009535",
       "hot_value": "",
       "index": 10
     },
     {
-      "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
-      "url": "https://www.zhihu.com/question/2117404159565620833",
+      "title": "如何评价Gemini Helium(氦)？",
+      "url": "https://www.zhihu.com/question/2117404292034343238",
       "hot_value": "",
       "index": 11
     },
     {
-      "title": "明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？",
-      "url": "https://www.zhihu.com/question/2100326815646667684",
+      "title": "如何评价2027考研英语一、英语二难度？你认为哪个部分最难？",
+      "url": "https://www.zhihu.com/question/2117653478730490865",
       "hot_value": "",
       "index": 12
     },
     {
-      "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
-      "url": "https://www.zhihu.com/question/2117254855265993985",
+      "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+      "url": "https://www.zhihu.com/question/2113663642373837377",
       "hot_value": "",
       "index": 13
     },
@@ -89,38 +89,38 @@
       "index": 14
     },
     {
-      "title": "羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
-      "url": "https://www.zhihu.com/question/2109900100289947315",
+      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
+      "url": "https://www.zhihu.com/question/2117419187467559323",
       "hot_value": "",
       "index": 15
+    },
+    {
+      "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+      "url": "https://www.zhihu.com/question/2116642261735949983",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？",
+      "url": "https://www.zhihu.com/question/2116960411773882659",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "为什么聊天时「反复追问细节」会让人不舒服？",
+      "url": "https://www.zhihu.com/question/2115052613112813529",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
       "url": "https://www.zhihu.com/question/2116897274458661401",
       "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
-      "url": "https://www.zhihu.com/question/2117209904180207647",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "理性讨论，遇到伦纳德这种理论上上限极高的脆皮，球队最合理的处理方式是什么？",
-      "url": "https://www.zhihu.com/question/2117279302945464567",
-      "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "如何评价2027考研政治难度？今年有哪些题目让你印象深刻？",
-      "url": "https://www.zhihu.com/question/2117575288150419240",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
-      "url": "https://www.zhihu.com/question/2116571611755198152",
+      "title": "为什么寄生生物普遍都很丑？",
+      "url": "https://www.zhihu.com/question/2046140028510852985",
       "hot_value": "",
       "index": 20
     }

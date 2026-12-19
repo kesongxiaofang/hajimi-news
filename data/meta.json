@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-19T05:33:48Z",
+  "update_time": "2026-12-19T11:25:27Z",
   "platforms": [
     {
       "type": "weibo",
@@ -34,8 +34,7 @@
     {
       "type": "baidu",
       "name": "百度热搜",
-      "count": 0,
-      "error": "The read operation timed out"
+      "count": 20
     },
     {
       "type": "toutiao",
