@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-19T15:59:09Z",
+  "update_time": "2026-12-19T19:40:12Z",
   "count": 20,
   "list": [
     {
@@ -11,14 +11,14 @@
       "index": 1
     },
     {
-      "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
-      "url": "https://www.zhihu.com/question/2115244752308270598",
+      "title": "“004型航母”会成为全球史上最大战舰吗？",
+      "url": "https://www.zhihu.com/question/2007777533496677142",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
-      "url": "https://www.zhihu.com/question/2117224982627591986",
+      "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+      "url": "https://www.zhihu.com/question/2117742550350160135",
       "hot_value": "",
       "index": 3
     },
@@ -35,26 +35,26 @@
       "index": 5
     },
     {
-      "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
-      "url": "https://www.zhihu.com/question/2116993718838416263",
+      "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+      "url": "https://www.zhihu.com/question/2095250067158463978",
       "hot_value": "",
       "index": 6
-    },
-    {
-      "title": "“004型航母”会成为全球史上最大战舰吗？",
-      "url": "https://www.zhihu.com/question/2007777533496677142",
-      "hot_value": "",
-      "index": 7
     },
     {
       "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
       "url": "https://www.zhihu.com/question/2116522469888747220",
       "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+      "url": "https://www.zhihu.com/question/2116295283046999441",
+      "hot_value": "",
       "index": 8
     },
     {
-      "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
-      "url": "https://www.zhihu.com/question/2095250067158463978",
+      "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2117654940298638639",
       "hot_value": "",
       "index": 9
     },
@@ -65,14 +65,14 @@
       "index": 10
     },
     {
-      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
-      "url": "https://www.zhihu.com/question/2116295283046999441",
+      "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
+      "url": "https://www.zhihu.com/question/2117704458897584565",
       "hot_value": "",
       "index": 11
     },
     {
-      "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
-      "url": "https://www.zhihu.com/question/2113663642373837377",
+      "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
+      "url": "https://www.zhihu.com/question/2116993718838416263",
       "hot_value": "",
       "index": 12
     },
@@ -83,14 +83,14 @@
       "index": 13
     },
     {
-      "title": "如何评价《潜伏》里的戴笠？",
-      "url": "https://www.zhihu.com/question/732583940",
+      "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
+      "url": "https://www.zhihu.com/question/2115244752308270598",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
-      "url": "https://www.zhihu.com/question/2117419187467559323",
+      "title": "为什么聊天时「反复追问细节」会让人不舒服？",
+      "url": "https://www.zhihu.com/question/2115052613112813529",
       "hot_value": "",
       "index": 15
     },
@@ -107,14 +107,14 @@
       "index": 17
     },
     {
-      "title": "为什么聊天时「反复追问细节」会让人不舒服？",
-      "url": "https://www.zhihu.com/question/2115052613112813529",
+      "title": "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
+      "url": "https://www.zhihu.com/question/2117571799584133320",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
-      "url": "https://www.zhihu.com/question/2117704458897584565",
+      "title": "如何评价《复仇者联盟 5》中由佩德罗·帕斯卡饰演的神奇先生？",
+      "url": "https://www.zhihu.com/question/2116524725417669838",
       "hot_value": "",
       "index": 19
     },
