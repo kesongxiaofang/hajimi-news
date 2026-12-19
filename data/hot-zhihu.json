@@ -1,36 +1,36 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-19T00:03:38Z",
+  "update_time": "2026-12-19T05:33:48Z",
   "count": 20,
   "list": [
     {
-      "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
-      "url": "https://www.zhihu.com/question/2117254855265993985",
+      "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2117545128818765993",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
-      "url": "https://www.zhihu.com/question/2117404159565620833",
+      "title": "路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？",
+      "url": "https://www.zhihu.com/question/2117518434930128048",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？",
-      "url": "https://www.zhihu.com/question/2117004599957767852",
+      "title": "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
+      "url": "https://www.zhihu.com/question/2117255931318891964",
       "hot_value": "",
       "index": 3
     },
     {
-      "title": "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？",
-      "url": "https://www.zhihu.com/question/2116569673982657921",
+      "title": "江淮汽车因制动踏板设计问题召回25321辆尊界，尊界发布召回补偿方案，能保护尊界车主的权益吗？",
+      "url": "https://www.zhihu.com/question/2117551533487415671",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "如果《复联5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对MCU影响有多大？",
-      "url": "https://www.zhihu.com/question/2116531966413758546",
+      "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
+      "url": "https://www.zhihu.com/question/2116174022149009535",
       "hot_value": "",
       "index": 5
     },
@@ -41,86 +41,86 @@
       "index": 6
     },
     {
-      "title": "自二十世纪以来，物理学最大的失误是什么？",
-      "url": "https://www.zhihu.com/question/2097268626101482209",
+      "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
+      "url": "https://www.zhihu.com/question/2117224982627591986",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
-      "url": "https://www.zhihu.com/question/2106869627393401539",
+      "title": "如何评价Gemini Helium(氦)？",
+      "url": "https://www.zhihu.com/question/2117404292034343238",
       "hot_value": "",
       "index": 8
     },
     {
-      "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
-      "url": "https://www.zhihu.com/question/2116571611755198152",
+      "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+      "url": "https://www.zhihu.com/question/2117358192044926339",
       "hot_value": "",
       "index": 9
     },
     {
-      "title": "同事坐顺路车上班，该不该收钱？",
-      "url": "https://www.zhihu.com/question/2048365150541976010",
+      "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
+      "url": "https://www.zhihu.com/question/2117419187467559323",
       "hot_value": "",
       "index": 10
     },
     {
-      "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
-      "url": "https://www.zhihu.com/question/2117209904180207647",
+      "title": "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？",
+      "url": "https://www.zhihu.com/question/2117404159565620833",
       "hot_value": "",
       "index": 11
-    },
-    {
-      "title": "日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？",
-      "url": "https://www.zhihu.com/question/2117365101670036516",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "川渝小孩吃席可单独坐一桌，这种民俗的实际体验怎么样？",
-      "url": "https://www.zhihu.com/question/2113079451835750224",
-      "hot_value": "",
-      "index": 13
     },
     {
       "title": "明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？",
       "url": "https://www.zhihu.com/question/2100326815646667684",
       "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？",
+      "url": "https://www.zhihu.com/question/2117254855265993985",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？",
+      "url": "https://www.zhihu.com/question/2116337123406123530",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "中国历史五大民族英雄，霍去病、李靖、岳飞、戚继光、左宗棠，谁的军事指挥能力最强？",
-      "url": "https://www.zhihu.com/question/2112549575814860832",
+      "title": "羽毛球沿用近20年的21分制将取消，2027年换成15分制，你看好这次改革吗？将给羽毛球带来哪些变化？",
+      "url": "https://www.zhihu.com/question/2109900100289947315",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？",
-      "url": "https://www.zhihu.com/question/2117200850212935454",
+      "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
+      "url": "https://www.zhihu.com/question/2116897274458661401",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？",
-      "url": "https://www.zhihu.com/question/2116991731673720515",
+      "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+      "url": "https://www.zhihu.com/question/2117209904180207647",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？",
-      "url": "https://www.zhihu.com/question/2117197249088452464",
+      "title": "理性讨论，遇到伦纳德这种理论上上限极高的脆皮，球队最合理的处理方式是什么？",
+      "url": "https://www.zhihu.com/question/2117279302945464567",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "如果凡人修仙传动画选择停更，从177集开始完全贴合原著来重做，甚至放弃之前动画原创的内容，会更好吗？",
-      "url": "https://www.zhihu.com/question/2080681287749314257",
+      "title": "如何评价2027考研政治难度？今年有哪些题目让你印象深刻？",
+      "url": "https://www.zhihu.com/question/2117575288150419240",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？",
-      "url": "https://www.zhihu.com/question/2116829571647664587",
+      "title": "小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？",
+      "url": "https://www.zhihu.com/question/2116571611755198152",
       "hot_value": "",
       "index": 20
     }
