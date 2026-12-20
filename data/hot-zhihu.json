@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-20T18:41:27Z",
+  "update_time": "2026-12-20T22:05:29Z",
   "count": 20,
   "list": [
     {
@@ -11,86 +11,86 @@
       "index": 1
     },
     {
-      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
-      "url": "https://www.zhihu.com/question/2117593105037893837",
-      "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
-      "url": "https://www.zhihu.com/question/2117401071240990943",
-      "hot_value": "",
-      "index": 3
-    },
-    {
       "title": "现在怎么没有C919的消息了？",
       "url": "https://www.zhihu.com/question/2116273621509337573",
       "hot_value": "",
-      "index": 4
+      "index": 2
     },
     {
       "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
       "url": "https://www.zhihu.com/question/2117440171943663079",
       "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "如何评价托比版蜘蛛侠在《复仇者联盟5》中的谢幕？是否有复活的可能？",
-      "url": "https://www.zhihu.com/question/2116950676517413877",
-      "hot_value": "",
-      "index": 6
+      "index": 3
     },
     {
       "title": "有没有大佬能预测一下3年后的AI？",
       "url": "https://www.zhihu.com/question/2103450588117726759",
       "hot_value": "",
-      "index": 7
+      "index": 4
+    },
+    {
+      "title": "如何评价 2027 考研计算机 408 的试题难度？真的像大家说的「史上最难」吗？",
+      "url": "https://www.zhihu.com/question/2118036115684979768",
+      "hot_value": "",
+      "index": 5
     },
     {
       "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？",
       "url": "https://www.zhihu.com/question/2117885096623727917",
       "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？",
-      "url": "https://www.zhihu.com/question/2108247722511943426",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？",
-      "url": "https://www.zhihu.com/question/2117340632666657137",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "卢特尼克在国会接受质询后英伟达股价大涨，后续还将面临哪些监管与调查约束？",
-      "url": "https://www.zhihu.com/question/2117507541655610897",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？",
-      "url": "https://www.zhihu.com/question/2117712232524014122",
-      "hot_value": "",
-      "index": 12
+      "index": 6
     },
     {
       "title": "歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？",
       "url": "https://www.zhihu.com/question/2116598015242913551",
       "hot_value": "",
-      "index": 13
+      "index": 7
     },
     {
       "title": "AI视频对日本动漫的冲击到底有多大？",
       "url": "https://www.zhihu.com/question/2117269577369391381",
       "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "如何评价托比版蜘蛛侠在《复仇者联盟5》中的谢幕？是否有复活的可能？",
+      "url": "https://www.zhihu.com/question/2116950676517413877",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "2627赛季英超联赛英超第16轮阿森纳 3:2 曼联，如何评价这场比赛？",
+      "url": "https://www.zhihu.com/question/2118142172251828489",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
+      "url": "https://www.zhihu.com/question/2117593105037893837",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？",
+      "url": "https://www.zhihu.com/question/2117887954857358672",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+      "url": "https://www.zhihu.com/question/2117401071240990943",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？",
+      "url": "https://www.zhihu.com/question/2117340632666657137",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？",
-      "url": "https://www.zhihu.com/question/2116914100223604266",
+      "title": "古代杀死一名重甲兵有多难？",
+      "url": "https://www.zhihu.com/question/2089053210657006761",
       "hot_value": "",
       "index": 15
     },
@@ -101,26 +101,26 @@
       "index": 16
     },
     {
-      "title": "你觉得青稚和白小纯应该和好吗？",
-      "url": "https://www.zhihu.com/question/2102546875958170654",
+      "title": "国内电影圈是不是已经迎来它的“雅达利大崩溃”了？",
+      "url": "https://www.zhihu.com/question/2105570906672308470",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "国内电影圈是不是已经迎来它的“雅达利大崩溃”了？",
-      "url": "https://www.zhihu.com/question/2105570906672308470",
+      "title": "男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？",
+      "url": "https://www.zhihu.com/question/2116222293143720796",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "古代杀死一名重甲兵有多难？",
-      "url": "https://www.zhihu.com/question/2089053210657006761",
+      "title": "如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？",
+      "url": "https://www.zhihu.com/question/2108247722511943426",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？",
-      "url": "https://www.zhihu.com/question/2116222293143720796",
+      "title": "ddr4内存条大概还能用多久？",
+      "url": "https://www.zhihu.com/question/307309443",
       "hot_value": "",
       "index": 20
     }

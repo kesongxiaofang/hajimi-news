@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20T18:41:27Z",
+  "update_time": "2026-12-20T22:05:29Z",
   "platforms": [
     {
       "type": "weibo",
@@ -19,8 +19,7 @@
     {
       "type": "bilibili",
       "name": "B站热搜",
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "count": 30
     },
     {
       "type": "xiaohongshu",
