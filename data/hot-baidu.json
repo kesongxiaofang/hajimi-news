@@ -1,7 +1,7 @@
 {
   "platform": "baidu",
   "name": "百度热搜",
-  "update_time": "2026-12-19T22:43:47Z",
+  "update_time": "2026-12-20T01:39:18Z",
   "count": 20,
   "list": [
     {
@@ -11,14 +11,14 @@
       "index": 1
     },
     {
-      "title": "天气转折要出现了",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%8A%98%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BA%86",
+      "title": "朋友圈只敢晒“二级快乐”",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "正常咖啡杯到姚明手里秒变mini杯",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%A3%E5%B8%B8%E5%92%96%E5%95%A1%E6%9D%AF%E5%88%B0%E5%A7%9A%E6%98%8E%E6%89%8B%E9%87%8C%E7%A7%92%E5%8F%98mini%E6%9D%AF",
+      "title": "章莹颖遇害10年男友至今未成家",
+      "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B310%E5%B9%B4%E7%94%B7%E5%8F%8B%E8%87%B3%E4%BB%8A%E6%9C%AA%E6%88%90%E5%AE%B6",
       "hot_value": "",
       "index": 3
     },
@@ -29,44 +29,44 @@
       "index": 4
     },
     {
+      "title": "又一位《中国好声音》歌手去世年仅40岁",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81",
+      "hot_value": "",
+      "index": 5
+    },
+    {
       "title": "取这种微信名称将被封号",
       "url": "https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7",
       "hot_value": "",
-      "index": 5
+      "index": 6
     },
     {
       "title": "导演魏东去世 享年58岁",
       "url": "https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96%20%E4%BA%AB%E5%B9%B458%E5%B2%81",
       "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "注意！手机出现这行字马上拔卡",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
-      "hot_value": "",
       "index": 7
     },
     {
-      "title": "澳门回归27周年",
-      "url": "https://www.baidu.com/s?wd=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4",
+      "title": "《沙丘3》发行商道歉",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%99%E4%B8%983%E3%80%8B%E5%8F%91%E8%A1%8C%E5%95%86%E9%81%93%E6%AD%89",
       "hot_value": "",
       "index": 8
     },
     {
-      "title": "日本发生8级或以上大地震概率提高",
-      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98",
+      "title": "“特朗普并非是口误”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D",
       "hot_value": "",
       "index": 9
     },
     {
-      "title": "日本约80人代表团明起访华",
-      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E",
+      "title": "中央巡查组反馈情况 山西省省长表态",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5%20%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81",
       "hot_value": "",
       "index": 10
     },
     {
-      "title": "日本防卫省盯上了硫磺岛",
-      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B",
+      "title": "注意！手机出现这行字马上拔卡",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
       "hot_value": "",
       "index": 11
     },
@@ -77,50 +77,50 @@
       "index": 12
     },
     {
-      "title": "又一位《中国好声音》歌手去世年仅40岁",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81",
+      "title": "“泽连斯基最忌惮的那个人杀回来了”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%9C%80%E5%BF%8C%E6%83%AE%E7%9A%84%E9%82%A3%E4%B8%AA%E4%BA%BA%E6%9D%80%E5%9B%9E%E6%9D%A5%E4%BA%86%E2%80%9D",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "小伙撞脸少年张雪直播卖机车销量大涨",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E6%92%9E%E8%84%B8%E5%B0%91%E5%B9%B4%E5%BC%A0%E9%9B%AA%E7%9B%B4%E6%92%AD%E5%8D%96%E6%9C%BA%E8%BD%A6%E9%94%80%E9%87%8F%E5%A4%A7%E6%B6%A8",
+      "title": "这几种慢性炎症要格外警惕",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%87%A0%E7%A7%8D%E6%85%A2%E6%80%A7%E7%82%8E%E7%97%87%E8%A6%81%E6%A0%BC%E5%A4%96%E8%AD%A6%E6%83%95",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "一张身份证竟有“两张脸”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%BA%AB%E4%BB%BD%E8%AF%81%E7%AB%9F%E6%9C%89%E2%80%9C%E4%B8%A4%E5%BC%A0%E8%84%B8%E2%80%9D",
+      "title": "澳门回归27周年",
+      "url": "https://www.baidu.com/s?wd=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "考研英语",
-      "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD",
+      "title": "巡查组检查被告知领导不在 当地通报",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%A3%80%E6%9F%A5%E8%A2%AB%E5%91%8A%E7%9F%A5%E9%A2%86%E5%AF%BC%E4%B8%8D%E5%9C%A8%20%E5%BD%93%E5%9C%B0%E9%80%9A%E6%8A%A5",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "不咳嗽也可能查出肺癌",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E5%92%B3%E5%97%BD%E4%B9%9F%E5%8F%AF%E8%83%BD%E6%9F%A5%E5%87%BA%E8%82%BA%E7%99%8C",
+      "title": "美的已经不是原来的美的了",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86",
       "hot_value": "",
       "index": 17
+    },
+    {
+      "title": "史泰龙称成名后母亲希望他立即死去",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%B2%E6%B3%B0%E9%BE%99%E7%A7%B0%E6%88%90%E5%90%8D%E5%90%8E%E6%AF%8D%E4%BA%B2%E5%B8%8C%E6%9C%9B%E4%BB%96%E7%AB%8B%E5%8D%B3%E6%AD%BB%E5%8E%BB",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "免费的HPV疫苗靠谱吗 专家回应",
       "url": "https://www.baidu.com/s?wd=%E5%85%8D%E8%B4%B9%E7%9A%84HPV%E7%96%AB%E8%8B%97%E9%9D%A0%E8%B0%B1%E5%90%97%20%E4%B8%93%E5%AE%B6%E5%9B%9E%E5%BA%94",
       "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "东北姑娘在杭州被冷哭",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%A7%91%E5%A8%98%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%A2%AB%E5%86%B7%E5%93%AD",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "男子花10余万闪婚 两晚后新娘跑了",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%8A%B110%E4%BD%99%E4%B8%87%E9%97%AA%E5%A9%9A%20%E4%B8%A4%E6%99%9A%E5%90%8E%E6%96%B0%E5%A8%98%E8%B7%91%E4%BA%86",
+      "title": "武汉暴雪外卖骑手摔跟头也舍不得歇",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%A4%96%E5%8D%96%E9%AA%91%E6%89%8B%E6%91%94%E8%B7%9F%E5%A4%B4%E4%B9%9F%E8%88%8D%E4%B8%8D%E5%BE%97%E6%AD%87",
       "hot_value": "",
       "index": 20
     }
