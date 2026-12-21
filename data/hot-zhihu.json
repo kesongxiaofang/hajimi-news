@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-21T17:30:20Z",
+  "update_time": "2026-12-21T23:59:05Z",
   "count": 20,
   "list": [
     {
-      "title": "DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
-      "url": "https://www.zhihu.com/question/2118435357071091566",
+      "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+      "url": "https://www.zhihu.com/question/2118448410164516079",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "如何看待12.21日重置后gpt6.3astra的严重降智现象？",
-      "url": "https://www.zhihu.com/question/2118291734060872808",
+      "title": "DeepSeek将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+      "url": "https://www.zhihu.com/question/2118435357071091566",
       "hot_value": "",
       "index": 2
-    },
-    {
-      "title": "如何理解付鹏提出的「新生产力时代，你的肉身是你最大的资产」？",
-      "url": "https://www.zhihu.com/question/2118294675819979957",
-      "hot_value": "",
-      "index": 3
     },
     {
       "title": "如何评价塞尔维亚前总理武切维奇被捕？",
       "url": "https://www.zhihu.com/question/2118401789406073269",
       "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "怎么看美国参议院通过新一轮对华 AI 管制法案，除了限制芯片、光刻机和海外算力，连大模型蒸馏也要管了？",
-      "url": "https://www.zhihu.com/question/2118289364606363113",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "14 岁中国小将李昊炎在巴萨梯队 9 场 9 球替补 3 分钟双响，这一表现含金量有多高？",
-      "url": "https://www.zhihu.com/question/2117935729041065657",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "为什么在公司里，大家宁愿工资少一点，也不愿意做部门负责人呢？",
-      "url": "https://www.zhihu.com/question/2101030521149067423",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "如何看待微软前副总裁，沈向洋院士忠告：AI时代中国孩子们最该学语文与数学，而非英语与编程？",
-      "url": "https://www.zhihu.com/question/2117536488628004251",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
-      "url": "https://www.zhihu.com/question/2118257803668218506",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了？",
-      "url": "https://www.zhihu.com/question/2117938032284397924",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何看待重庆邮电大学开源镜像站因「大家都在用清华、中科大源」而面临停摆？",
-      "url": "https://www.zhihu.com/question/2118054183261754555",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
-      "url": "https://www.zhihu.com/question/2118448410164516079",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？",
-      "url": "https://www.zhihu.com/question/2118277468314531009",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "一直给别人提供情绪价值，内耗自己会不会很累?",
-      "url": "https://www.zhihu.com/question/1948023638876988563",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "女子在出租房做饭时离开厨房，返回后不到2分钟发生燃气爆炸，法院认定其全责，爆炸原因可能是啥？如何解读？",
-      "url": "https://www.zhihu.com/question/2118084558931484875",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗？",
-      "url": "https://www.zhihu.com/question/2116066045672870236",
-      "hot_value": "",
-      "index": 16
+      "index": 3
     },
     {
       "title": "如何看待央视辟谣“80后死亡过千万”？",
       "url": "https://www.zhihu.com/question/2118259964330374751",
       "hot_value": "",
-      "index": 17
+      "index": 4
     },
     {
-      "title": "做了五年独立游戏被嘲“AI20分钟搞定、浪费生命”，作者宣布退出行业，对此你怎么看？",
-      "url": "https://www.zhihu.com/question/2118265509506564240",
+      "title": "高中生迟到被罚一千个深蹲，做三百个后受伤住院，教务处称是正常批评教育并非体罚，这个说法站得住脚吗？",
+      "url": "https://www.zhihu.com/question/2118373846210306494",
       "hot_value": "",
-      "index": 18
+      "index": 5
+    },
+    {
+      "title": "如何看待12.21日重置后gpt6.3astra的严重降智现象？",
+      "url": "https://www.zhihu.com/question/2118291734060872808",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "中国篮球协会技术部副部长张密等 2 人被查，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2118394172751343826",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "在相声和小品中，什么样的包袱才能称为高级包袱？",
+      "url": "https://www.zhihu.com/question/65594015",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "甲亢哥在国内直播时频频收获热烈回应，在日本直播却鲜有人围观，为啥会出现截然不同的反应？",
+      "url": "https://www.zhihu.com/question/2118373877701272679",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？",
+      "url": "https://www.zhihu.com/question/2118409794600166242",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？",
+      "url": "https://www.zhihu.com/question/2118310835131111358",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "怎么看 Anthropic 刚开源的Rattle ，被 Gemini 发现连底层也在限制 AI 研发？",
+      "url": "https://www.zhihu.com/question/2118356993484375380",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "如何评价Anthropic 12.21 发布的Opus/Sonnet 5.6？",
+      "url": "https://www.zhihu.com/question/2118554858080954231",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "日本开发者称正版游戏装汉化补丁等于盗版，这一观点合理吗？",
+      "url": "https://www.zhihu.com/question/2117934798568216012",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "屈臣氏被指员工为完成考核自掏腰包冲业绩，还面临持续的业绩施压，员工自费完成任务是否合理？你怎么看？",
+      "url": "https://www.zhihu.com/question/2118346477416326819",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "为什么《复联 5》中毁灭博士用「第三人称」称呼自己？",
+      "url": "https://www.zhihu.com/question/2117304226896405233",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "如何理解付鹏提出的「新生产力时代，你的肉身是你最大的资产」？",
+      "url": "https://www.zhihu.com/question/2118294675819979957",
+      "hot_value": "",
+      "index": 17
     },
     {
       "title": "真正的AGI如果实现了，对于人类意味着什么？",
       "url": "https://www.zhihu.com/question/12454784212",
       "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "《潜伏》中余则成最后学鸡叫为什么不怕被发现？",
+      "url": "https://www.zhihu.com/question/2108896329112069204",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "安卓厂商开始治理 App 内存占用，荣耀、OPPO「公平运存机制」获中国信通院认证，能解决内存痛点吗？",
-      "url": "https://www.zhihu.com/question/2116896762359308320",
+      "title": "媒体谈发朋友圈幸福者退让，称「幸福何须退让，攀比心才该退场」，反映了怎样的心态？你发圈前会反复掂量吗？",
+      "url": "https://www.zhihu.com/question/2118030984511873884",
       "hot_value": "",
       "index": 20
     }
