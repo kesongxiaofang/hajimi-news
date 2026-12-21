@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-20T22:05:29Z",
+  "update_time": "2026-12-21T01:25:55Z",
   "count": 20,
   "list": [
     {
-      "title": "哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？",
-      "url": "https://www.zhihu.com/question/2118024555562399668",
+      "title": "尊界「刹车门」水落石出，懂车帝仅回复「唉」，这声叹息背后有哪些未尽之意？",
+      "url": "https://www.zhihu.com/question/2117746885779903489",
       "hot_value": "",
       "index": 1
+    },
+    {
+      "title": "上海将巡游出租车和网约车纳入统一监管，并清退不合规运力，将带来哪些影响？新规能改善乘客的坐车体验吗？",
+      "url": "https://www.zhihu.com/question/2118049542813905783",
+      "hot_value": "",
+      "index": 2
     },
     {
       "title": "现在怎么没有C919的消息了？",
       "url": "https://www.zhihu.com/question/2116273621509337573",
       "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
-      "url": "https://www.zhihu.com/question/2117440171943663079",
-      "hot_value": "",
       "index": 3
     },
     {
-      "title": "有没有大佬能预测一下3年后的AI？",
-      "url": "https://www.zhihu.com/question/2103450588117726759",
+      "title": "宫百万饲主被指撒谎，曝负责抓捕的系基辅警方，该案已刑事立案，到底啥情况？在乌克兰私养白虎到底合不合法？",
+      "url": "https://www.zhihu.com/question/2117949977167259077",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "如何评价 2027 考研计算机 408 的试题难度？真的像大家说的「史上最难」吗？",
-      "url": "https://www.zhihu.com/question/2118036115684979768",
+      "title": "地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？",
+      "url": "https://www.zhihu.com/question/2118034802062521789",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？",
-      "url": "https://www.zhihu.com/question/2117885096623727917",
+      "title": "高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？",
+      "url": "https://www.zhihu.com/question/2117299722855699923",
       "hot_value": "",
       "index": 6
-    },
-    {
-      "title": "歼-20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？",
-      "url": "https://www.zhihu.com/question/2116598015242913551",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "AI视频对日本动漫的冲击到底有多大？",
-      "url": "https://www.zhihu.com/question/2117269577369391381",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "如何评价托比版蜘蛛侠在《复仇者联盟5》中的谢幕？是否有复活的可能？",
-      "url": "https://www.zhihu.com/question/2116950676517413877",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "2627赛季英超联赛英超第16轮阿森纳 3:2 曼联，如何评价这场比赛？",
-      "url": "https://www.zhihu.com/question/2118142172251828489",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
-      "url": "https://www.zhihu.com/question/2117593105037893837",
-      "hot_value": "",
-      "index": 11
     },
     {
       "title": "笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？",
       "url": "https://www.zhihu.com/question/2117887954857358672",
       "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "如何看待中科大本科生曾之豪举报北大数院院长刘若川？",
+      "url": "https://www.zhihu.com/question/2117389975654290768",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "孙悟空既然能大闹天宫，为什么在高老庄和天蓬元帅的猪八戒打了半夜还不分胜负？",
+      "url": "https://www.zhihu.com/question/356302539",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "有没有大佬能预测一下3年后的AI？",
+      "url": "https://www.zhihu.com/question/2103450588117726759",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？",
+      "url": "https://www.zhihu.com/question/2116793710335878443",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+      "url": "https://www.zhihu.com/question/2117440171943663079",
+      "hot_value": "",
       "index": 12
     },
     {
-      "title": "DeepSeek 3FS 出来了，大伙咋评价？",
-      "url": "https://www.zhihu.com/question/2117401071240990943",
+      "title": "说方言真的影响面相吗？有什么依据？",
+      "url": "https://www.zhihu.com/question/2104607925050107394",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "即将年满42岁的詹姆斯在76人还能高效砍下21+7+6，他靠什么保持这种竞技状态？",
-      "url": "https://www.zhihu.com/question/2117340632666657137",
+      "title": "如何看待媒体最新重大发现称「中文是可以编程的」？",
+      "url": "https://www.zhihu.com/question/2117061170200851746",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "古代杀死一名重甲兵有多难？",
-      "url": "https://www.zhihu.com/question/2089053210657006761",
+      "title": "AI视频对日本动漫的冲击到底有多大？",
+      "url": "https://www.zhihu.com/question/2117269577369391381",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "《三十而已》第二十九集中小镇上的小张主任和王漫妮在现实相亲界中谁更吃香？",
-      "url": "https://www.zhihu.com/question/411277374",
+      "title": "如何看待某央企高管为给女儿准备「体面嫁妆」，把上市公司重组内幕消息告诉准女婿，最终翁婿双双获刑？",
+      "url": "https://www.zhihu.com/question/2117300186967978693",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "国内电影圈是不是已经迎来它的“雅达利大崩溃”了？",
-      "url": "https://www.zhihu.com/question/2105570906672308470",
+      "title": "2027 考研初试结束，这一路你有什么经历和感受想与大家分享？现在最想做的一件事是什么？",
+      "url": "https://www.zhihu.com/question/2118027890495452793",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？",
-      "url": "https://www.zhihu.com/question/2116222293143720796",
+      "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
+      "url": "https://www.zhihu.com/question/2082119602633552920",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "如何评价智谱预计将在12月推出约3万亿参数的GLM-5.5？",
-      "url": "https://www.zhihu.com/question/2108247722511943426",
+      "title": "周瑜真的是被诸葛亮气死的吗？为什么正史里说他“性度恢廓”，演义里却成了小气鬼？",
+      "url": "https://www.zhihu.com/question/2102725347347378860",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "ddr4内存条大概还能用多久？",
-      "url": "https://www.zhihu.com/question/307309443",
+      "title": "六位领导突然视察，只有五把椅子，该怎么办？",
+      "url": "https://www.zhihu.com/question/653790473",
       "hot_value": "",
       "index": 20
     }
