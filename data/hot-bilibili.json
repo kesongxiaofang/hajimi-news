@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-21T07:38:03Z",
+  "update_time": "2026-12-21T17:30:20Z",
   "count": 30,
   "list": [
     {
-      "title": "超人嘘嘘模拟器",
-      "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
-      "hot_value": "2056049播放",
+      "title": "STN 收钱办事游戏大奖",
+      "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
+      "hot_value": "136881播放",
       "index": 1
     },
     {
-      "title": "“再来一次”",
-      "url": "https://www.bilibili.com/video/BV1ogUxz3Eoi",
-      "hot_value": "323636播放",
+      "title": "【萌黄一槽】自来也[妖怪奇谭]全技能爆料！这集“水很深”？！",
+      "url": "https://www.bilibili.com/video/BV1awUfzdEJt",
+      "hot_value": "745659播放",
       "index": 2
-    },
-    {
-      "title": "2026最“荒诞”的网红城市，去了一趟我不烧心了",
-      "url": "https://www.bilibili.com/video/BV1tKUpz7ETa",
-      "hot_value": "906321播放",
-      "index": 3
     },
     {
       "title": "根本没有这样的联动方式！！！！！",
       "url": "https://www.bilibili.com/video/BV1QWUxzaEam",
-      "hot_value": "643399播放",
-      "index": 4
-    },
-    {
-      "title": "【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！",
-      "url": "https://www.bilibili.com/video/BV1P6xL6HErJ",
-      "hot_value": "291222播放",
-      "index": 5
-    },
-    {
-      "title": "捡的石头，雕刻完，希望能助我激活系统",
-      "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
-      "hot_value": "432017播放",
-      "index": 6
-    },
-    {
-      "title": "《子弹般の拳头》",
-      "url": "https://www.bilibili.com/video/BV1TwUnzVESh",
-      "hot_value": "1712324播放",
-      "index": 7
-    },
-    {
-      "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
-      "url": "https://www.bilibili.com/video/BV1EyUYzwEtm",
-      "hot_value": "1745668播放",
-      "index": 8
-    },
-    {
-      "title": "天理看好了，打个响指你不炸了么？",
-      "url": "https://www.bilibili.com/video/BV11bUHzkEn4",
-      "hot_value": "596190播放",
-      "index": 9
-    },
-    {
-      "title": "独居",
-      "url": "https://www.bilibili.com/video/BV1GiUpzoE5U",
-      "hot_value": "630643播放",
-      "index": 10
-    },
-    {
-      "title": "军人吃太甜的不好? 应该开发无糖低脂? 为啥末日硬通货都不太健康?【鉴定网络军事言论】",
-      "url": "https://www.bilibili.com/video/BV1AkU5zDEx2",
-      "hot_value": "696872播放",
-      "index": 11
-    },
-    {
-      "title": "当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1zymSzGEaZ",
-      "hot_value": "868425播放",
-      "index": 12
-    },
-    {
-      "title": "鸣潮× 联想拯救者丨心月共鸣，为战而生",
-      "url": "https://www.bilibili.com/video/BV11QUezLETj",
-      "hot_value": "305775播放",
-      "index": 13
-    },
-    {
-      "title": "毁灭大专转学第一天，就把钢铁侠气哭了",
-      "url": "https://www.bilibili.com/video/BV1k8U7zxEMu",
-      "hot_value": "1100893播放",
-      "index": 14
-    },
-    {
-      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
-      "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
-      "hot_value": "1465922播放",
-      "index": 15
-    },
-    {
-      "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
-      "url": "https://www.bilibili.com/video/BV1ckUWzkEEP",
-      "hot_value": "286754播放",
-      "index": 16
-    },
-    {
-      "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
-      "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
-      "hot_value": "1115965播放",
-      "index": 17
-    },
-    {
-      "title": "鳌太线模拟器百人联机模式现已上线！带上你的好友一起来征服赛博鳌太线吧！【B站AI创造公开赛】",
-      "url": "https://www.bilibili.com/video/BV1xhUvzUEX5",
-      "hot_value": "1272236播放",
-      "index": 18
-    },
-    {
-      "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
-      "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
-      "hot_value": "428235播放",
-      "index": 19
+      "hot_value": "1195353播放",
+      "index": 3
     },
     {
       "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
       "url": "https://www.bilibili.com/video/BV1JpUpziE3v",
-      "hot_value": "1386417播放",
-      "index": 20
+      "hot_value": "1883635播放",
+      "index": 4
     },
     {
-      "title": "这个视频一点都好笑",
-      "url": "https://www.bilibili.com/video/BV13YUEzVEwt",
-      "hot_value": "740615播放",
-      "index": 21
+      "title": "超人嘘嘘模拟器",
+      "url": "https://www.bilibili.com/video/BV1LnUjzCEvf",
+      "hot_value": "4129521播放",
+      "index": 5
     },
     {
-      "title": "12月18日，宜相聚丨各位干员，暖冬快乐！",
-      "url": "https://www.bilibili.com/video/BV1CZUez3EFL",
-      "hot_value": "795308播放",
-      "index": 22
+      "title": "《万家一巷》第一回｜一根面，三百里",
+      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+      "hot_value": "172620播放",
+      "index": 6
     },
     {
-      "title": "粉色小蛋糕制作中...",
-      "url": "https://www.bilibili.com/video/BV1DnUWzdEL1",
-      "hot_value": "989118播放",
-      "index": 23
+      "title": "《复联6》泄露！《复联5》真该出个导剪版！",
+      "url": "https://www.bilibili.com/video/BV1s7Ufz1EVF",
+      "hot_value": "476018播放",
+      "index": 7
     },
     {
-      "title": "现场给松伦秀操作，竟只能不完全通关？不完全燃烧上手体验究竟如何？",
-      "url": "https://www.bilibili.com/video/BV1P9UpzLErx",
-      "hot_value": "474364播放",
-      "index": 24
+      "title": "低配导师碰上低配学生",
+      "url": "https://www.bilibili.com/video/BV1KmUpzJEfV",
+      "hot_value": "955703播放",
+      "index": 8
+    },
+    {
+      "title": "《叙世沙》首曝概念PV｜沙中世界",
+      "url": "https://www.bilibili.com/video/BV1YmUKzLEyc",
+      "hot_value": "5154828播放",
+      "index": 9
+    },
+    {
+      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+      "hot_value": "300526播放",
+      "index": 10
+    },
+    {
+      "title": "阿Q式取暖法，全靠精神胜利，表上够数，人就暖和",
+      "url": "https://www.bilibili.com/video/BV13nUWzoEPX",
+      "hot_value": "872476播放",
+      "index": 11
+    },
+    {
+      "title": "这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1gpUWzxEb4",
+      "hot_value": "784352播放",
+      "index": 12
+    },
+    {
+      "title": "「原神全角色手书」能与你们相遇真的太好了【原神旅途正长 × bilibilionly】",
+      "url": "https://www.bilibili.com/video/BV12LCDzjEYy",
+      "hot_value": "446410播放",
+      "index": 13
+    },
+    {
+      "title": "一杆大枪，练的是周身整劲，￼守的是心底定力",
+      "url": "https://www.bilibili.com/video/BV1ccUWzrELR",
+      "hot_value": "586557播放",
+      "index": 14
+    },
+    {
+      "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+      "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
+      "hot_value": "675844播放",
+      "index": 15
+    },
+    {
+      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+      "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
+      "hot_value": "2660652播放",
+      "index": 16
+    },
+    {
+      "title": "当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1zymSzGEaZ",
+      "hot_value": "1715680播放",
+      "index": 17
     },
     {
       "title": "我在一个县城环球旅行！被狂加微信",
       "url": "https://www.bilibili.com/video/BV16qUJzbEb2",
-      "hot_value": "1656896播放",
+      "hot_value": "2296328播放",
+      "index": 18
+    },
+    {
+      "title": "【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至",
+      "url": "https://www.bilibili.com/video/BV1NwSwzWEFd",
+      "hot_value": "156454播放",
+      "index": 19
+    },
+    {
+      "title": "当我准备睡前听个野史",
+      "url": "https://www.bilibili.com/video/BV1fQU5zCE3n",
+      "hot_value": "1143946播放",
+      "index": 20
+    },
+    {
+      "title": "捡的石头，雕刻完，希望能助我激活系统",
+      "url": "https://www.bilibili.com/video/BV1TmUpzJEQC",
+      "hot_value": "1287948播放",
+      "index": 21
+    },
+    {
+      "title": "再次证明了自己",
+      "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
+      "hot_value": "336473播放",
+      "index": 22
+    },
+    {
+      "title": "复联校园末日求生之旅大全集（备好饮料零食一起看电影！）【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1VJU5ziEed",
+      "hot_value": "1317750播放",
+      "index": 23
+    },
+    {
+      "title": "什么电脑最适合跑AI？Win还是Mac？",
+      "url": "https://www.bilibili.com/video/BV1c3Swz7Ewc",
+      "hot_value": "93680播放",
+      "index": 24
+    },
+    {
+      "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+      "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
+      "hot_value": "1649355播放",
       "index": 25
     },
     {
-      "title": "我们拍到了蓝鲸！",
-      "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
-      "hot_value": "1718192播放",
+      "title": "独居",
+      "url": "https://www.bilibili.com/video/BV1GiUpzoE5U",
+      "hot_value": "1244842播放",
       "index": 26
     },
     {
-      "title": "执意独自登顶结果酿成悲剧，926川西贡嘎金银山登山事故",
-      "url": "https://www.bilibili.com/video/BV1q2UHzcETD",
-      "hot_value": "736123播放",
+      "title": "《锻刀大赛》4次断刀！献祭流杀疯了 卡丁车锻造成吉思汗之剑",
+      "url": "https://www.bilibili.com/video/BV12nSczHEFQ",
+      "hot_value": "191080播放",
       "index": 27
-    },
-    {
-      "title": "小时候我就这样打架",
-      "url": "https://www.bilibili.com/video/BV168U7zxEkC",
-      "hot_value": "1766202播放",
-      "index": 28
-    },
-    {
-      "title": "“谁的蓝牙耳机掉这了？”",
-      "url": "https://www.bilibili.com/video/BV1oBUBz6EgJ",
-      "hot_value": "2923823播放",
-      "index": 29
     },
     {
       "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
       "url": "https://www.bilibili.com/video/BV1MPUpzSEiU",
-      "hot_value": "638687播放",
+      "hot_value": "897957播放",
+      "index": 28
+    },
+    {
+      "title": "⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》",
+      "url": "https://www.bilibili.com/video/BV117ULzdEpU",
+      "hot_value": "855070播放",
+      "index": 29
+    },
+    {
+      "title": "【明日方舟】我让AI指挥AI指挥AI打卫戍……",
+      "url": "https://www.bilibili.com/video/BV1ckUWzkEEP",
+      "hot_value": "547148播放",
       "index": 30
     }
   ]
