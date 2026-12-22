@@ -1,30 +1,30 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-22T14:27:37Z",
+  "update_time": "2026-12-22T20:29:05Z",
   "count": 20,
   "list": [
-    {
-      "title": "中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？",
-      "url": "https://www.zhihu.com/question/2118650321845219351",
-      "hot_value": "",
-      "index": 1
-    },
-    {
-      "title": "京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？",
-      "url": "https://www.zhihu.com/question/2118691188056384048",
-      "hot_value": "",
-      "index": 2
-    },
     {
       "title": "沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？",
       "url": "https://www.zhihu.com/question/2118725537506124944",
       "hot_value": "",
-      "index": 3
+      "index": 1
+    },
+    {
+      "title": "中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？",
+      "url": "https://www.zhihu.com/question/2118650321845219351",
+      "hot_value": "",
+      "index": 2
     },
     {
       "title": "浏阳一烟花厂爆炸致38人死事故调查报告公布，事故直接原因系作业人员违章操作，哪些信息值得关注？",
       "url": "https://www.zhihu.com/question/2118754013613253505",
+      "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？",
+      "url": "https://www.zhihu.com/question/2118691188056384048",
       "hot_value": "",
       "index": 4
     },
@@ -35,92 +35,92 @@
       "index": 5
     },
     {
-      "title": "西安庞大乐欣集团41名员工替公司贷款5000万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
-      "url": "https://www.zhihu.com/question/2118660103784158077",
+      "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
+      "url": "https://www.zhihu.com/question/2060535612919363451",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "曝一汽车品牌方向盘加热功能仅提供两次试用机会，永久使用需要额外付费，是真的吗？这合理吗？",
-      "url": "https://www.zhihu.com/question/2118421792759079598",
+      "title": "西安庞大乐欣集团41名员工替公司贷款5000万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
+      "url": "https://www.zhihu.com/question/2118660103784158077",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？",
-      "url": "https://www.zhihu.com/question/2118675376893456434",
+      "title": "美国MATCH法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
+      "url": "https://www.zhihu.com/question/2115228937928307967",
       "hot_value": "",
       "index": 8
-    },
-    {
-      "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
-      "url": "https://www.zhihu.com/question/2060535612919363451",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "女子租房要求必须安静，入住第二天被鸟吵醒，起诉中介要求赔偿被法院驳回，如何从法律角度解读？",
-      "url": "https://www.zhihu.com/question/2118403106509738491",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？",
-      "url": "https://www.zhihu.com/question/2118284675613587222",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "发现没，今年的车企越来越少提智驾问题了，是什么原因呢？",
-      "url": "https://www.zhihu.com/question/2076444880646289204",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "鸣潮4.0版本开启，如何评价本次更新？",
-      "url": "https://www.zhihu.com/question/2118638205251670193",
-      "hot_value": "",
-      "index": 13
     },
     {
       "title": "周雨在全锦赛中多次摔拍，被乒协以违反赛风赛纪处罚禁赛一年，对此你怎么看，量刑是否过于严厉？",
       "url": "https://www.zhihu.com/question/2118759437334795502",
       "hot_value": "",
-      "index": 14
+      "index": 9
+    },
+    {
+      "title": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?",
+      "url": "https://www.zhihu.com/question/339405615",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？",
+      "url": "https://www.zhihu.com/question/2118675376893456434",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
+      "url": "https://www.zhihu.com/question/2118478785238648681",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？",
+      "url": "https://www.zhihu.com/question/2118284675613587222",
+      "hot_value": "",
+      "index": 13
     },
     {
       "title": "深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将通报，如何平衡校方管理与教师权益？",
       "url": "https://www.zhihu.com/question/2118637055458678140",
       "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "如何评价：“随便一个医学本科生穿越到古代都能封个医圣当当”？",
-      "url": "https://www.zhihu.com/question/2063035417230849256",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "在 2026年 12 月底，选codex+ds flash 还是 dsh + ds flash？",
-      "url": "https://www.zhihu.com/question/2117668594603578600",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "苹果Vision Pro多个门店几个月卖不出一台，美国99%门店已无法到店取货，如何评价这一战略收缩？",
-      "url": "https://www.zhihu.com/question/2116839731929665614",
-      "hot_value": "",
-      "index": 18
+      "index": 14
     },
     {
       "title": "博客园因滥发 170 万篇 AI 生成 GEO 软文被罚 100 万，这类信息污染该如何治理？",
       "url": "https://www.zhihu.com/question/2117893601418125503",
       "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "女子租房要求必须安静，入住第二天被鸟吵醒，起诉中介要求赔偿被法院驳回，如何从法律角度解读？",
+      "url": "https://www.zhihu.com/question/2118403106509738491",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
+      "url": "https://www.zhihu.com/question/2118649329435141534",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "国宴为什么不能吃汤面？",
+      "url": "https://www.zhihu.com/question/2039258144304583331",
+      "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "装机确定要 32GB 内存，为以后升级到 64GB 留余地，该选单条 32GB 还是两条 16GB？",
+      "url": "https://www.zhihu.com/question/2117783084733153530",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "怎么看 Meta 开源Glimmer 1.5， 30B 超越 Qwen4-35B，拿下40B以下第一？",
-      "url": "https://www.zhihu.com/question/2117568463594176732",
+      "title": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？",
+      "url": "https://www.zhihu.com/question/2118465902039545688",
       "hot_value": "",
       "index": 20
     }

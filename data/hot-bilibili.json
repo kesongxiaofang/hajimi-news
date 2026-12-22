@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-22T14:27:37Z",
+  "update_time": "2026-12-22T20:29:05Z",
   "count": 30,
   "list": [
     {
       "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
       "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
-      "hot_value": "3707672播放",
+      "hot_value": "4358061播放",
       "index": 1
-    },
-    {
-      "title": "《全自动考试》",
-      "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
-      "hot_value": "1065848播放",
-      "index": 2
-    },
-    {
-      "title": "【BLG】Diable，菠萝来啦！",
-      "url": "https://www.bilibili.com/video/BV1UnUkzzEPA",
-      "hot_value": "332760播放",
-      "index": 3
-    },
-    {
-      "title": "认真、努力生活的人，永远闪闪发光！",
-      "url": "https://www.bilibili.com/video/BV1LySAzCEd8",
-      "hot_value": "141132播放",
-      "index": 4
-    },
-    {
-      "title": "“我想守护他们，仅此而已！”",
-      "url": "https://www.bilibili.com/video/BV1FqUkzZECP",
-      "hot_value": "287806播放",
-      "index": 5
-    },
-    {
-      "title": "妈妈，只求你平安喜乐：",
-      "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
-      "hot_value": "2256894播放",
-      "index": 6
-    },
-    {
-      "title": "“\"男生不回消息的时候都在干嘛\"”",
-      "url": "https://www.bilibili.com/video/BV1aEUvzoERb",
-      "hot_value": "1458803播放",
-      "index": 7
-    },
-    {
-      "title": "《万家一巷》第一回｜一根面，三百里",
-      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
-      "hot_value": "2588654播放",
-      "index": 8
-    },
-    {
-      "title": "2026年，灭霸被车裂",
-      "url": "https://www.bilibili.com/video/BV1NFSwzREnr",
-      "hot_value": "724866播放",
-      "index": 9
-    },
-    {
-      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1AKSwzDEug",
-      "hot_value": "1056477播放",
-      "index": 10
-    },
-    {
-      "title": "《赴雪除寒》 “按键（暗箭）”伤人，也配称侠？",
-      "url": "https://www.bilibili.com/video/BV12yUazGE1q",
-      "hot_value": "255023播放",
-      "index": 11
-    },
-    {
-      "title": "追不上风的男人",
-      "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
-      "hot_value": "382682播放",
-      "index": 12
-    },
-    {
-      "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
-      "url": "https://www.bilibili.com/video/BV11RUezVEKJ",
-      "hot_value": "3380622播放",
-      "index": 13
-    },
-    {
-      "title": "再次证明了自己",
-      "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
-      "hot_value": "1085889播放",
-      "index": 14
-    },
-    {
-      "title": "日族人和夜族人（续集）【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1umUoz7EnH",
-      "hot_value": "517495播放",
-      "index": 15
-    },
-    {
-      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
-      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-      "hot_value": "720543播放",
-      "index": 16
     },
     {
       "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
       "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
-      "hot_value": "415765播放",
-      "index": 17
+      "hot_value": "824470播放",
+      "index": 2
     },
     {
-      "title": "【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至",
-      "url": "https://www.bilibili.com/video/BV1NwSwzWEFd",
-      "hot_value": "652065播放",
-      "index": 18
+      "title": "《万家一巷》第一回｜一根面，三百里",
+      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+      "hot_value": "2857641播放",
+      "index": 3
     },
     {
-      "title": "印尼“刘”浪记｜03｜白天四处逛，晚上水里浪～",
-      "url": "https://www.bilibili.com/video/BV1e4Urz1EeX",
-      "hot_value": "154939播放",
-      "index": 19
+      "title": "根本没有这样的复联😭【复联5平行宇宙】",
+      "url": "https://www.bilibili.com/video/BV1pgUrztETz",
+      "hot_value": "196394播放",
+      "index": 4
     },
     {
-      "title": "【2026·12月下电脑配置推荐】爆肝一个月！教你装机不花冤枉钱！学生党直接抄作业，从2千-5万预算，共计28套台式电脑配置，小白必看攻略！电脑装机！建议收藏！",
-      "url": "https://www.bilibili.com/video/BV1TJU6zaEmK",
-      "hot_value": "244482播放",
-      "index": 20
+      "title": "【BLG】Diable，菠萝来啦！",
+      "url": "https://www.bilibili.com/video/BV1UnUkzzEPA",
+      "hot_value": "869972播放",
+      "index": 5
+    },
+    {
+      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+      "hot_value": "822976播放",
+      "index": 6
+    },
+    {
+      "title": "妈妈，只求你平安喜乐：",
+      "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
+      "hot_value": "2716109播放",
+      "index": 7
+    },
+    {
+      "title": "追不上风的男人",
+      "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
+      "hot_value": "655003播放",
+      "index": 8
     },
     {
       "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
       "url": "https://www.bilibili.com/video/BV1JxUozaExV",
-      "hot_value": "1006661播放",
-      "index": 21
+      "hot_value": "1165839播放",
+      "index": 9
+    },
+    {
+      "title": "“我想守护他们，仅此而已！”",
+      "url": "https://www.bilibili.com/video/BV1FqUkzZECP",
+      "hot_value": "531410播放",
+      "index": 10
+    },
+    {
+      "title": "《全自动考试》",
+      "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
+      "hot_value": "1682196播放",
+      "index": 11
+    },
+    {
+      "title": "这谁看了不迷糊？！爆肝1000+张原画 古法手搓",
+      "url": "https://www.bilibili.com/video/BV13gU6zzE7K",
+      "hot_value": "185741播放",
+      "index": 12
+    },
+    {
+      "title": "“\"男生不回消息的时候都在干嘛\"”",
+      "url": "https://www.bilibili.com/video/BV1aEUvzoERb",
+      "hot_value": "1730415播放",
+      "index": 13
+    },
+    {
+      "title": "假如大狗每叫一次体型翻倍",
+      "url": "https://www.bilibili.com/video/BV1PLSKzwEcx",
+      "hot_value": "339607播放",
+      "index": 14
+    },
+    {
+      "title": "【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至",
+      "url": "https://www.bilibili.com/video/BV1NwSwzWEFd",
+      "hot_value": "767797播放",
+      "index": 15
+    },
+    {
+      "title": "2026年，灭霸被车裂",
+      "url": "https://www.bilibili.com/video/BV1NFSwzREnr",
+      "hot_value": "948470播放",
+      "index": 16
     },
     {
       "title": "STN 收钱办事游戏大奖",
       "url": "https://www.bilibili.com/video/BV1EQSFzGEZS",
-      "hot_value": "880392播放",
-      "index": 22
+      "hot_value": "989961播放",
+      "index": 17
     },
     {
-      "title": "我妈结婚那天【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
-      "hot_value": "136856播放",
-      "index": 23
+      "title": "老中，你终于觉醒系统了！",
+      "url": "https://www.bilibili.com/video/BV1ErSNzWEgU",
+      "hot_value": "324956播放",
+      "index": 18
     },
     {
-      "title": "恒山手推车",
-      "url": "https://www.bilibili.com/video/BV1mYSFzWEdr",
-      "hot_value": "784911播放",
-      "index": 24
+      "title": "春晚小品“机器人包饺子”",
+      "url": "https://www.bilibili.com/video/BV1hNUfz9Ewz",
+      "hot_value": "710738播放",
+      "index": 19
+    },
+    {
+      "title": "[女友皆反派]与我的邪恶boss女友们同居!其实只是我单纯的喜欢公主切！",
+      "url": "https://www.bilibili.com/video/BV152SAzGEsB",
+      "hot_value": "250785播放",
+      "index": 20
+    },
+    {
+      "title": "【大鸣王潮1566】4.0更新了？真的假的",
+      "url": "https://www.bilibili.com/video/BV1dDUyzdELn",
+      "hot_value": "171016播放",
+      "index": 21
     },
     {
       "title": "一杆大枪，练的是周身整劲，￼守的是心底定力",
       "url": "https://www.bilibili.com/video/BV1ccUWzrELR",
-      "hot_value": "1260423播放",
-      "index": 25
-    },
-    {
-      "title": "【撒谎合集1】盘点厉娜的谎言，发现她的内核是日本人！",
-      "url": "https://www.bilibili.com/video/BV1gGU6zTEFs",
-      "hot_value": "110427播放",
-      "index": 26
-    },
-    {
-      "title": "🐧上车前的饺子好吃但不好咽，再多说几句就会露馅🐧",
-      "url": "https://www.bilibili.com/video/BV1rJUoziEnW",
-      "hot_value": "1246441播放",
-      "index": 27
-    },
-    {
-      "title": "毁灭大专转学第一天，就把钢铁侠气哭了",
-      "url": "https://www.bilibili.com/video/BV1k8U7zxEMu",
-      "hot_value": "2040225播放",
-      "index": 28
+      "hot_value": "1407129播放",
+      "index": 22
     },
     {
       "title": "为什么水渍干了总会留个圈？水：我画地为牢啊毕导",
       "url": "https://www.bilibili.com/video/BV1XsSFzfEWo",
-      "hot_value": "640559播放",
+      "hot_value": "748331播放",
+      "index": 23
+    },
+    {
+      "title": "离开中国100年，他们过得好吗？",
+      "url": "https://www.bilibili.com/video/BV1ctSczmECz",
+      "hot_value": "348164播放",
+      "index": 24
+    },
+    {
+      "title": "再次证明了自己",
+      "url": "https://www.bilibili.com/video/BV1y7Ufz1ESt",
+      "hot_value": "1217589播放",
+      "index": 25
+    },
+    {
+      "title": "挑战把自己P进复联5不被发现",
+      "url": "https://www.bilibili.com/video/BV1haUrzGE97",
+      "hot_value": "1014495播放",
+      "index": 26
+    },
+    {
+      "title": "毁灭大专转学第一天，就把钢铁侠气哭了",
+      "url": "https://www.bilibili.com/video/BV1k8U7zxEMu",
+      "hot_value": "2180416播放",
+      "index": 27
+    },
+    {
+      "title": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+      "url": "https://www.bilibili.com/video/BV1TFSPzYEBb",
+      "hot_value": "267002播放",
+      "index": 28
+    },
+    {
+      "title": "不愧是牢玩家，玩蒙犽这种破烂都可以乱杀",
+      "url": "https://www.bilibili.com/video/BV1kCUxzUERc",
+      "hot_value": "523118播放",
       "index": 29
     },
     {
-      "title": "逆天小游戏2438",
-      "url": "https://www.bilibili.com/video/BV1HxUfzgEE9",
-      "hot_value": "1992953播放",
+      "title": "鹰角做游戏没有工时限制的吗？？😨😨😨",
+      "url": "https://www.bilibili.com/video/BV1HvSNztEEg",
+      "hot_value": "313705播放",
       "index": 30
     }
   ]
