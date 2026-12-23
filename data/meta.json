@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23T00:40:00Z",
+  "update_time": "2026-12-23T06:50:48Z",
   "platforms": [
     {
       "type": "weibo",
@@ -29,7 +29,8 @@
     {
       "type": "kuaishou",
       "name": "快手热搜",
-      "count": 20
+      "count": 0,
+      "error": "The read operation timed out"
     },
     {
       "type": "baidu",
