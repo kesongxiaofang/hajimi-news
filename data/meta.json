@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23T14:37:04Z",
+  "update_time": "2026-12-23T20:24:42Z",
   "platforms": [
     {
       "type": "weibo",
@@ -44,8 +44,7 @@
     {
       "type": "thepaper",
       "name": "澎湃新闻",
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "count": 20
     }
   ]
 }
