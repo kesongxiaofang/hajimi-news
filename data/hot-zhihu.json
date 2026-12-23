@@ -1,66 +1,66 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-22T20:29:05Z",
+  "update_time": "2026-12-23T00:40:00Z",
   "count": 20,
   "list": [
+    {
+      "title": "美国 MATCH 法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
+      "url": "https://www.zhihu.com/question/2115228937928307967",
+      "hot_value": "",
+      "index": 1
+    },
+    {
+      "title": "为什么中国人能占据着世界最好的一块土地？",
+      "url": "https://www.zhihu.com/question/623567368",
+      "hot_value": "",
+      "index": 2
+    },
     {
       "title": "沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？",
       "url": "https://www.zhihu.com/question/2118725537506124944",
       "hot_value": "",
-      "index": 1
+      "index": 3
     },
     {
       "title": "中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？",
       "url": "https://www.zhihu.com/question/2118650321845219351",
       "hot_value": "",
-      "index": 2
-    },
-    {
-      "title": "浏阳一烟花厂爆炸致38人死事故调查报告公布，事故直接原因系作业人员违章操作，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2118754013613253505",
-      "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？",
-      "url": "https://www.zhihu.com/question/2118691188056384048",
-      "hot_value": "",
       "index": 4
     },
     {
-      "title": "如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？",
-      "url": "https://www.zhihu.com/question/2118424947232093620",
+      "title": "现在不少团队开会就是互丢 AI 生成的万字文档，这种「看起来很提效」的伪努力该怎么治？",
+      "url": "https://www.zhihu.com/question/2113717825412112986",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "为什么印度小吃摊的卫生看起来那么糟，很多国人去吃了闹肚子，可是印度人却不受影响？",
-      "url": "https://www.zhihu.com/question/2060535612919363451",
+      "title": "星舰第16次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？",
+      "url": "https://www.zhihu.com/question/2118918211919991607",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "西安庞大乐欣集团41名员工替公司贷款5000万，公司负责人失联后，员工被银行追债，这些债务该如何处理？",
-      "url": "https://www.zhihu.com/question/2118660103784158077",
+      "title": "为啥小孩会被叫做\"吞金巨兽\"，\"行走的碎钞机\"?",
+      "url": "https://www.zhihu.com/question/495647821",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "美国MATCH法案对中芯国际的国内市场与产线稳定运行会构成什么实际影响？",
-      "url": "https://www.zhihu.com/question/2115228937928307967",
+      "title": "一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？",
+      "url": "https://www.zhihu.com/question/2118015290172891290",
       "hot_value": "",
       "index": 8
     },
     {
-      "title": "周雨在全锦赛中多次摔拍，被乒协以违反赛风赛纪处罚禁赛一年，对此你怎么看，量刑是否过于严厉？",
-      "url": "https://www.zhihu.com/question/2118759437334795502",
+      "title": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
+      "url": "https://www.zhihu.com/question/2118478785238648681",
       "hot_value": "",
       "index": 9
     },
     {
-      "title": "你为什么喜欢一代蜘蛛侠（托比马奎尔）?",
-      "url": "https://www.zhihu.com/question/339405615",
+      "title": "浏阳一烟花厂爆炸致38人死事故调查报告公布，事故直接原因系作业人员违章操作，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2118754013613253505",
       "hot_value": "",
       "index": 10
     },
@@ -71,20 +71,20 @@
       "index": 11
     },
     {
-      "title": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
-      "url": "https://www.zhihu.com/question/2118478785238648681",
+      "title": "一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？",
+      "url": "https://www.zhihu.com/question/2115585707481764618",
       "hot_value": "",
       "index": 12
     },
     {
-      "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？",
-      "url": "https://www.zhihu.com/question/2118284675613587222",
+      "title": "深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将通报，如何平衡校方管理与教师权益？",
+      "url": "https://www.zhihu.com/question/2118637055458678140",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将通报，如何平衡校方管理与教师权益？",
-      "url": "https://www.zhihu.com/question/2118637055458678140",
+      "title": "京东集团决定向追觅科技注资，如何看待双方的合作？京东入局能解决追觅面临的问题吗？",
+      "url": "https://www.zhihu.com/question/2118691188056384048",
       "hot_value": "",
       "index": 14
     },
@@ -95,32 +95,32 @@
       "index": 15
     },
     {
-      "title": "女子租房要求必须安静，入住第二天被鸟吵醒，起诉中介要求赔偿被法院驳回，如何从法律角度解读？",
-      "url": "https://www.zhihu.com/question/2118403106509738491",
+      "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
+      "url": "https://www.zhihu.com/question/2118649329435141534",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？",
-      "url": "https://www.zhihu.com/question/2118649329435141534",
+      "title": "如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？",
+      "url": "https://www.zhihu.com/question/2118424947232093620",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "国宴为什么不能吃汤面？",
-      "url": "https://www.zhihu.com/question/2039258144304583331",
+      "title": "苹果Vision Pro多个门店几个月卖不出一台，美国99%门店已无法到店取货，如何评价这一战略收缩？",
+      "url": "https://www.zhihu.com/question/2116839731929665614",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "装机确定要 32GB 内存，为以后升级到 64GB 留余地，该选单条 32GB 还是两条 16GB？",
-      "url": "https://www.zhihu.com/question/2117783084733153530",
+      "title": "曝一汽车品牌方向盘加热功能仅提供两次试用机会，永久使用需要额外付费，是真的吗？这合理吗？",
+      "url": "https://www.zhihu.com/question/2118421792759079598",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "流感季又到了，家里有老人和孩子，应该如何制定不同人群的防护策略？",
-      "url": "https://www.zhihu.com/question/2118465902039545688",
+      "title": "董路称中国足球所有难题中最容易解决的是赢球问题，这一观点有道理吗？",
+      "url": "https://www.zhihu.com/question/2118432608208020931",
       "hot_value": "",
       "index": 20
     }
