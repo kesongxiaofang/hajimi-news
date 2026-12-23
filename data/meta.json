@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23T06:50:48Z",
+  "update_time": "2026-12-23T14:37:04Z",
   "platforms": [
     {
       "type": "weibo",
@@ -29,8 +29,7 @@
     {
       "type": "kuaishou",
       "name": "快手热搜",
-      "count": 0,
-      "error": "The read operation timed out"
+      "count": 20
     },
     {
       "type": "baidu",
@@ -45,7 +44,8 @@
     {
       "type": "thepaper",
       "name": "澎湃新闻",
-      "count": 20
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
