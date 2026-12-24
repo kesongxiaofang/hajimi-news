@@ -1,54 +1,54 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-23T20:24:42Z",
+  "update_time": "2026-12-24T00:36:58Z",
   "count": 20,
   "list": [
     {
-      "title": "山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？",
+      "title": "山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？",
       "url": "https://www.zhihu.com/question/2119213703216227419",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？",
-      "url": "https://www.zhihu.com/question/2118728539071570388",
+      "title": "为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？",
+      "url": "https://www.zhihu.com/question/2119188461471256601",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？",
-      "url": "https://www.zhihu.com/question/2111396490602201748",
+      "title": "为什么古人名字可以叫夫差、勾践、庆忌、要离，和现在名字完全不一样？",
+      "url": "https://www.zhihu.com/question/28484391",
       "hot_value": "",
       "index": 3
-    },
-    {
-      "title": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？",
-      "url": "https://www.zhihu.com/question/2118878249480632084",
-      "hot_value": "",
-      "index": 4
-    },
-    {
-      "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
-      "url": "https://www.zhihu.com/question/2118671348075713768",
-      "hot_value": "",
-      "index": 5
     },
     {
       "title": "31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？",
       "url": "https://www.zhihu.com/question/2119111765422367334",
       "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "武汉多所学校用AI改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？",
+      "url": "https://www.zhihu.com/question/2119033158502986916",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "刘国梁16岁女儿刘宇婕获女子欧巡全卡，她的高尔夫实力大概是什么水平，未来可能打职业吗？",
+      "url": "https://www.zhihu.com/question/2118715350120526329",
+      "hot_value": "",
       "index": 6
     },
     {
-      "title": "中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？",
-      "url": "https://www.zhihu.com/question/2119010909972719116",
+      "title": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？",
+      "url": "https://www.zhihu.com/question/2118878249480632084",
       "hot_value": "",
       "index": 7
     },
     {
-      "title": "董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？",
-      "url": "https://www.zhihu.com/question/2040848980054111703",
+      "title": "郑州两孩子确诊肾衰竭，医生称其饮食不健康经常熬夜，饮食生活习惯是肾衰的直接原因吗？家长该如何引导？",
+      "url": "https://www.zhihu.com/question/2111396490602201748",
       "hot_value": "",
       "index": 8
     },
@@ -59,68 +59,68 @@
       "index": 9
     },
     {
-      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
-      "url": "https://www.zhihu.com/question/2118760250358621812",
+      "title": "如何看待复旦大学「高悦」和「李福明」被指出分别利用随机数生成和公式造假《Nature》系列论文？",
+      "url": "https://www.zhihu.com/question/2117071962992271562",
       "hot_value": "",
       "index": 10
-    },
-    {
-      "title": "明年或有超5000万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
-      "url": "https://www.zhihu.com/question/2117207175315579434",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？",
-      "url": "https://www.zhihu.com/question/2118721138108916437",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "武汉多所学校用AI改作业，十几分钟就能改完全班，准确率高达 90%，这种模式靠谱吗？能给老师减负吗？",
-      "url": "https://www.zhihu.com/question/2119033158502986916",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "尊界调查结果发布，对中国汽车行业造成了多大损失？",
-      "url": "https://www.zhihu.com/question/2118284852596417809",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？",
-      "url": "https://www.zhihu.com/question/2118742464123107147",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
-      "url": "https://www.zhihu.com/question/2117770325261919954",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "如何评价2027广州零模语文作文题目：「马车制造专业」毕业那天，汽车已经发明出来了？",
-      "url": "https://www.zhihu.com/question/2118336418917438345",
-      "hot_value": "",
-      "index": 17
     },
     {
       "title": "河南景区、加油站等纷纷尝试「胖东来化」，这股风潮为何集中出现在河南？是行业竞争倒逼出的经营转型吗？",
       "url": "https://www.zhihu.com/question/2118972799956152757",
       "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
+      "url": "https://www.zhihu.com/question/2118671348075713768",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？",
+      "url": "https://www.zhihu.com/question/2119010909972719116",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "杭州一女子冬天不开地暖，靠邻居家的热量也能维持17度室温，住在中间楼层真的能「蹭」到邻居家的地暖吗？",
+      "url": "https://www.zhihu.com/question/2118990289109115006",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "如何评价2027广州零模语文作文题目：「马车制造专业」毕业那天，汽车已经发明出来了？",
+      "url": "https://www.zhihu.com/question/2118336418917438345",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？",
+      "url": "https://www.zhihu.com/question/2118582122642401017",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "林高远杀入乒乓球全锦赛决赛，这是否证明国乒的老将的油箱还有油，依然在高水平比赛尚可一战？",
+      "url": "https://www.zhihu.com/question/2119034585581483183",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？",
+      "url": "https://www.zhihu.com/question/2118728539071570388",
+      "hot_value": "",
       "index": 18
     },
     {
-      "title": "如何看待长城汽车魏建军称国产车企在海外打价格战，有的成了「孤儿车」，而欧、日车企坐等国产车把品牌做烂？",
-      "url": "https://www.zhihu.com/question/2117536458546340841",
+      "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
+      "url": "https://www.zhihu.com/question/2117770325261919954",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "如何评价《鸣潮》4.0版本及最新剧情？",
-      "url": "https://www.zhihu.com/question/2118667092769649325",
+      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "url": "https://www.zhihu.com/question/2118760250358621812",
       "hot_value": "",
       "index": 20
     }
