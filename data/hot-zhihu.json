@@ -1,42 +1,42 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-25T14:58:57Z",
+  "update_time": "2026-12-25T20:27:53Z",
   "count": 20,
   "list": [
     {
-      "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
-      "url": "https://www.zhihu.com/question/2119751514507964566",
+      "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2119907334008992310",
       "hot_value": "",
       "index": 1
-    },
-    {
-      "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
-      "url": "https://www.zhihu.com/question/2119451837795455154",
-      "hot_value": "",
-      "index": 2
     },
     {
       "title": "如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》？",
       "url": "https://www.zhihu.com/question/2119825755693650295",
       "hot_value": "",
-      "index": 3
+      "index": 2
     },
     {
       "title": "Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？",
       "url": "https://www.zhihu.com/question/2119802131851101542",
       "hot_value": "",
-      "index": 4
+      "index": 3
     },
     {
-      "title": "如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？",
-      "url": "https://www.zhihu.com/question/2118712764080320922",
+      "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
+      "url": "https://www.zhihu.com/question/2119751514507964566",
       "hot_value": "",
-      "index": 5
+      "index": 4
     },
     {
       "title": "女子体检发现肺结节未在意，两年后确诊肺癌且已失去手术机会，发现肺结节要注意什么？怎样避免转移扩散？",
       "url": "https://www.zhihu.com/question/2119719802243768685",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "《后会友期》大结局马天宇张萌没和好，如何看待他们的选择？",
+      "url": "https://www.zhihu.com/question/2119774451172762511",
       "hot_value": "",
       "index": 6
     },
@@ -53,8 +53,8 @@
       "index": 8
     },
     {
-      "title": "《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择？",
-      "url": "https://www.zhihu.com/question/2119772894649775036",
+      "title": "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？",
+      "url": "https://www.zhihu.com/question/2117032628033413345",
       "hot_value": "",
       "index": 9
     },
@@ -65,8 +65,8 @@
       "index": 10
     },
     {
-      "title": "江西一村支书被情人举报婚内出轨生育三胞胎，当地通报已开展联合调查，具体情况如何？其面临怎样的处罚？",
-      "url": "https://www.zhihu.com/question/2119696585475094216",
+      "title": "假如能带着无限额度的 GPT 6.3 Astra穿越回 2013 年，普通人能实现财富自由吗？",
+      "url": "https://www.zhihu.com/question/2118108867225834407",
       "hot_value": "",
       "index": 11
     },
@@ -77,44 +77,44 @@
       "index": 12
     },
     {
-      "title": "假如能带着无限额度的 GPT 6.3 Astra穿越回 2013 年，普通人能实现财富自由吗？",
-      "url": "https://www.zhihu.com/question/2118108867225834407",
+      "title": "如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？",
+      "url": "https://www.zhihu.com/question/2118712764080320922",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？",
-      "url": "https://www.zhihu.com/question/2117032628033413345",
+      "title": "为什么充电宝标称10000mAh，却连一台4500mAh的手机都充不满两次？",
+      "url": "https://www.zhihu.com/question/2027084210247147995",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "《后会友期》大结局马天宇张萌没和好，如何看待他们的选择？",
-      "url": "https://www.zhihu.com/question/2119774451172762511",
+      "title": "《后会友期》大结局许飞、厉娜最终选择不和好，怎样看待她们的选择？",
+      "url": "https://www.zhihu.com/question/2119772894649775036",
       "hot_value": "",
       "index": 15
-    },
-    {
-      "title": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？",
-      "url": "https://www.zhihu.com/question/2119736836428002788",
-      "hot_value": "",
-      "index": 16
     },
     {
       "title": "男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？",
       "url": "https://www.zhihu.com/question/2117651947624850518",
       "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？",
+      "url": "https://www.zhihu.com/question/2119736836428002788",
+      "hot_value": "",
       "index": 17
     },
     {
-      "title": "中国大模型不再只靠便宜赢得世界，除价格外还有哪些核心竞争优势？",
-      "url": "https://www.zhihu.com/question/2119361979605439731",
+      "title": "RTS四天王：红警、星际、帝国、魔兽，你会把黄金时代最佳RTS颁给谁？",
+      "url": "https://www.zhihu.com/question/2119390845027738898",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "员工不适应 AI ，以「公司擅自修改绩效规则、恶意减少工作量」辞职，索赔十万元被法院驳回，如何解读？",
-      "url": "https://www.zhihu.com/question/2119460152025863357",
+      "title": "GPT6.3Astra的参数量可能是多少T？",
+      "url": "https://www.zhihu.com/question/2117901542691033525",
       "hot_value": "",
       "index": 19
     },

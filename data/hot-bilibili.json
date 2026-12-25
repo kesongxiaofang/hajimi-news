@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-25T14:58:57Z",
+  "update_time": "2026-12-25T20:27:53Z",
   "count": 30,
   "list": [
     {
-      "title": "蒲公英不屈",
-      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
-      "hot_value": "214301播放",
+      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
+      "hot_value": "759673播放",
       "index": 1
     },
     {
       "title": "和Links徒步三天，拍出了影视飓风最长的一期",
       "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-      "hot_value": "512608播放",
+      "hot_value": "784436播放",
       "index": 2
     },
     {
-      "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
-      "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
-      "hot_value": "1778751播放",
+      "title": "美国队长：宇宙毁灭怎么不找找自己问题",
+      "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
+      "hot_value": "1472608播放",
       "index": 3
     },
     {
       "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
       "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
-      "hot_value": "1142829播放",
+      "hot_value": "1289499播放",
       "index": 4
-    },
-    {
-      "title": "2027春晚小品《心病》- 烂梗篇",
-      "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-      "hot_value": "1873500播放",
-      "index": 5
-    },
-    {
-      "title": "树 ？！",
-      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-      "hot_value": "1306252播放",
-      "index": 6
-    },
-    {
-      "title": "且行丨燕云×袁娅维TIARAY周年曲——看风纵天地间，长歌流云上！",
-      "url": "https://www.bilibili.com/video/BV1p6S8zwEHz",
-      "hot_value": "1042995播放",
-      "index": 7
-    },
-    {
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-      "hot_value": "2965035播放",
-      "index": 8
-    },
-    {
-      "title": "美国队长：宇宙毁灭怎么不找找自己问题",
-      "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
-      "hot_value": "1016617播放",
-      "index": 9
-    },
-    {
-      "title": "史诗级农村大片！化形大妖大战农民！",
-      "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
-      "hot_value": "1281734播放",
-      "index": 10
     },
     {
       "title": "沈腾·斯内普与魁地奇比赛",
       "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-      "hot_value": "2918254播放",
-      "index": 11
+      "hot_value": "3369668播放",
+      "index": 5
     },
     {
-      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
-      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
-      "hot_value": "90779播放",
-      "index": 12
+      "title": "【Spirit CS】谢谢你，zont1x",
+      "url": "https://www.bilibili.com/video/BV1s6S3zEEo2",
+      "hot_value": "298293播放",
+      "index": 6
+    },
+    {
+      "title": "周围是浓雾，两边是悬崖，中间是大众",
+      "url": "https://www.bilibili.com/video/BV1CgUCzNEsh",
+      "hot_value": "1050596播放",
+      "index": 7
+    },
+    {
+      "title": "AI短片《冬泳怪鸽》最穷的顶流网红，冻死迎风站，饿死不弯腰",
+      "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
+      "hot_value": "3654289播放",
+      "index": 8
+    },
+    {
+      "title": "如果人生可以无限存档【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
+      "hot_value": "2524158播放",
+      "index": 9
+    },
+    {
+      "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
+      "url": "https://www.bilibili.com/video/BV1MzSsz4EbM",
+      "hot_value": "883342播放",
+      "index": 10
     },
     {
       "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
       "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
-      "hot_value": "213430播放",
+      "hot_value": "670785播放",
+      "index": 11
+    },
+    {
+      "title": "一个东北人为什么这么愿意来潮汕？",
+      "url": "https://www.bilibili.com/video/BV12sSxzdEEe",
+      "hot_value": "813461播放",
+      "index": 12
+    },
+    {
+      "title": "【原神】女皇变成两个了？！",
+      "url": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
+      "hot_value": "706968播放",
       "index": 13
     },
     {
       "title": "也就是说...",
       "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-      "hot_value": "1165289播放",
+      "hot_value": "1283816播放",
       "index": 14
-    },
-    {
-      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
-      "url": "https://www.bilibili.com/video/BV11tStzhEpv",
-      "hot_value": "1144450播放",
-      "index": 15
     },
     {
       "title": "史上最强青梅VS现代最强天降",
       "url": "https://www.bilibili.com/video/BV1QQSxzTEtU",
-      "hot_value": "493789播放",
-      "index": 16
-    },
-    {
-      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
-      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
-      "hot_value": "369293播放",
-      "index": 17
-    },
-    {
-      "title": "如果人生可以无限存档【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
-      "hot_value": "2226594播放",
-      "index": 18
-    },
-    {
-      "title": "微光原创寓言·古埃及系列｜替法老疼的人",
-      "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
-      "hot_value": "12103086播放",
-      "index": 19
-    },
-    {
-      "title": "“能不能喊我们几个一声爷们”",
-      "url": "https://www.bilibili.com/video/BV1B6SxzyEqi",
-      "hot_value": "868507播放",
-      "index": 20
-    },
-    {
-      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
-      "url": "https://www.bilibili.com/video/BV11PUXzcESH",
-      "hot_value": "370072播放",
-      "index": 21
-    },
-    {
-      "title": "微光原创寓言·古埃及系列｜学舌",
-      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
-      "hot_value": "762082播放",
-      "index": 22
-    },
-    {
-      "title": "“祖国会记得我们，亲人会感激我们！\"",
-      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
-      "hot_value": "620005播放",
-      "index": 23
-    },
-    {
-      "title": "《旋转の餐厅》",
-      "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
-      "hot_value": "435784播放",
-      "index": 24
-    },
-    {
-      "title": "女皇捡到了一只。。。",
-      "url": "https://www.bilibili.com/video/BV1ziSWz6EbG",
-      "hot_value": "640191播放",
-      "index": 25
-    },
-    {
-      "title": "【新宿决战】史上最菜 VS 现代最菜",
-      "url": "https://www.bilibili.com/video/BV1MiSszbEzE",
-      "hot_value": "1303272播放",
-      "index": 26
+      "hot_value": "619328播放",
+      "index": 15
     },
     {
       "title": "《我身上有一个可被随意战胜的夏天》",
       "url": "https://www.bilibili.com/video/BV1nJSbzdEaw",
-      "hot_value": "576547播放",
+      "hot_value": "744401播放",
+      "index": 16
+    },
+    {
+      "title": "树 ？！",
+      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
+      "hot_value": "1472603播放",
+      "index": 17
+    },
+    {
+      "title": "女皇捡到了一只。。。",
+      "url": "https://www.bilibili.com/video/BV1ziSWz6EbG",
+      "hot_value": "786338播放",
+      "index": 18
+    },
+    {
+      "title": "《旋转の餐厅》",
+      "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
+      "hot_value": "691589播放",
+      "index": 19
+    },
+    {
+      "title": "哇哦~你跳的真扎啤",
+      "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
+      "hot_value": "160158播放",
+      "index": 20
+    },
+    {
+      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
+      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
+      "hot_value": "128497播放",
+      "index": 21
+    },
+    {
+      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
+      "url": "https://www.bilibili.com/video/BV11PUXzcESH",
+      "hot_value": "461509播放",
+      "index": 22
+    },
+    {
+      "title": "微光原创寓言·古埃及系列｜学舌",
+      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
+      "hot_value": "880134播放",
+      "index": 23
+    },
+    {
+      "title": "你别叫，你有学分【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1B6SxzyEEL",
+      "hot_value": "937912播放",
+      "index": 24
+    },
+    {
+      "title": "这里是天堂吗",
+      "url": "https://www.bilibili.com/video/BV1bxSTzGE4n",
+      "hot_value": "392386播放",
+      "index": 25
+    },
+    {
+      "title": "“祖国会记得我们，亲人会感激我们！\"",
+      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
+      "hot_value": "859984播放",
+      "index": 26
+    },
+    {
+      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1hmUSzPEs2",
+      "hot_value": "1588400播放",
       "index": 27
     },
     {
-      "title": "《猫咪代码开源》",
-      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-      "hot_value": "4918683播放",
+      "title": "蒲公英不屈",
+      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
+      "hot_value": "363993播放",
       "index": 28
     },
     {
-      "title": "津 门 恐 怖 大 转 轮",
-      "url": "https://www.bilibili.com/video/BV1ptUQzdEL5",
-      "hot_value": "634853播放",
+      "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
+      "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
+      "hot_value": "2195809播放",
       "index": 29
     },
     {
-      "title": "《关于使用臀部减缓后坐力的研究》",
-      "url": "https://www.bilibili.com/video/BV1g1Ufz4EYQ",
-      "hot_value": "3054363播放",
+      "title": "雷神回应被毁灭博士反杀【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1mcSszpEFa",
+      "hot_value": "862801播放",
       "index": 30
     }
   ]
