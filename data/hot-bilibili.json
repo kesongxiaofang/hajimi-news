@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-25T00:32:20Z",
+  "update_time": "2026-12-25T07:20:18Z",
   "count": 30,
   "list": [
     {
       "title": "2027春晚小品《心病》- 烂梗篇",
       "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-      "hot_value": "652641播放",
+      "hot_value": "1305930播放",
       "index": 1
     },
     {
       "title": "沈腾·斯内普与魁地奇比赛",
       "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-      "hot_value": "826112播放",
+      "hot_value": "1976057播放",
       "index": 2
     },
     {
       "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
       "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-      "hot_value": "1383480播放",
+      "hot_value": "2002998播放",
       "index": 3
     },
     {
-      "title": "【纪录片】人生一串 第四季 08 扬名立万",
-      "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-      "hot_value": "1076275播放",
+      "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
+      "hot_value": "334478播放",
       "index": 4
     },
     {
-      "title": "「玲珑心愿」特别纪念PV",
-      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-      "hot_value": "2152146播放",
+      "title": "王者荣耀 x 林俊杰《江南》｜特别版MV首发",
+      "url": "https://www.bilibili.com/video/BV1cdS4zWEGk",
+      "hot_value": "322493播放",
       "index": 5
     },
     {
-      "title": "这个技艺不能失手，会它的只剩一个70岁老人",
-      "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
-      "hot_value": "826406播放",
+      "title": "也就是说...",
+      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
+      "hot_value": "677579播放",
       "index": 6
     },
     {
-      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
-      "url": "https://www.bilibili.com/video/BV1ypUSznEju",
-      "hot_value": "1940790播放",
+      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
+      "url": "https://www.bilibili.com/video/BV1ztSHzTEDM",
+      "hot_value": "953974播放",
       "index": 7
     },
     {
-      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-      "hot_value": "1502668播放",
+      "title": "“能不能喊我们几个一声爷们”",
+      "url": "https://www.bilibili.com/video/BV1B6SxzyEqi",
+      "hot_value": "528715播放",
       "index": 8
     },
     {
-      "title": "《权御天下》经典开唱，洛天依联动实机来袭！",
-      "url": "https://www.bilibili.com/video/BV1cSUDzQEcY",
-      "hot_value": "1749620播放",
+      "title": "《猫咪代码开源》",
+      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+      "hot_value": "4177533播放",
       "index": 9
     },
     {
       "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
       "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
-      "hot_value": "545143播放",
+      "hot_value": "628288播放",
       "index": 10
     },
     {
-      "title": "消失这么久我去复活仓鼠店了",
-      "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
-      "hot_value": "1312403播放",
+      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
+      "url": "https://www.bilibili.com/video/BV11tStzhEpv",
+      "hot_value": "470531播放",
       "index": 11
     },
     {
-      "title": "《猫咪代码开源》",
-      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-      "hot_value": "3345468播放",
+      "title": "且行丨燕云×袁娅维TIARAY周年曲——看风纵天地间，长歌流云上！",
+      "url": "https://www.bilibili.com/video/BV1p6S8zwEHz",
+      "hot_value": "314767播放",
       "index": 12
     },
     {
-      "title": "也就是说...",
-      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-      "hot_value": "318095播放",
+      "title": "雷神回应被毁灭博士反杀【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1mcSszpEFa",
+      "hot_value": "562083播放",
       "index": 13
-    },
-    {
-      "title": "【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1ZfUrz9EsW",
-      "hot_value": "1497709播放",
-      "index": 14
-    },
-    {
-      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
-      "url": "https://www.bilibili.com/video/BV1ztSHzTEDM",
-      "hot_value": "387449播放",
-      "index": 15
-    },
-    {
-      "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-      "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
-      "hot_value": "1376564播放",
-      "index": 16
-    },
-    {
-      "title": "【特效向】新宿·终鸡之战",
-      "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
-      "hot_value": "679098播放",
-      "index": 17
-    },
-    {
-      "title": "数万年来，善恶标准是如何被人类定义的？",
-      "url": "https://www.bilibili.com/video/BV14ZSWzsE48",
-      "hot_value": "286729播放",
-      "index": 18
-    },
-    {
-      "title": "周围是浓雾，两边是悬崖，中间是大众",
-      "url": "https://www.bilibili.com/video/BV1CgUCzNEsh",
-      "hot_value": "519642播放",
-      "index": 19
     },
     {
       "title": "树 ？！",
       "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-      "hot_value": "436055播放",
-      "index": 20
+      "hot_value": "682814播放",
+      "index": 14
     },
     {
-      "title": "微光原创寓言·古埃及系列｜学舌",
-      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
-      "hot_value": "236919播放",
-      "index": 21
+      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
+      "url": "https://www.bilibili.com/video/BV1ypUSznEju",
+      "hot_value": "2393791播放",
+      "index": 15
     },
     {
-      "title": "我好不容易打的连胜啊，竟然遇到外挂了",
-      "url": "https://www.bilibili.com/video/BV1D5UQzeEM5",
-      "hot_value": "877204播放",
-      "index": 22
+      "title": "这个技艺不能失手，会它的只剩一个70岁老人",
+      "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
+      "hot_value": "1399520播放",
+      "index": 16
     },
     {
-      "title": "你管这叫忍者模拟器？感受痛苦吧！",
-      "url": "https://www.bilibili.com/video/BV1pUUrzhEtx",
-      "hot_value": "452913播放",
-      "index": 23
+      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
+      "hot_value": "1875076播放",
+      "index": 17
     },
     {
-      "title": "不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
-      "url": "https://www.bilibili.com/video/BV1Y1USzvEz1",
-      "hot_value": "546770播放",
-      "index": 24
-    },
-    {
-      "title": "那个天生就不喜欢吵架的朋友：",
-      "url": "https://www.bilibili.com/video/BV1HGUXzRE5t",
-      "hot_value": "609970播放",
-      "index": 25
-    },
-    {
-      "title": "【新宿决战】史上最菜 VS 现代最菜",
-      "url": "https://www.bilibili.com/video/BV1MiSszbEzE",
-      "hot_value": "244229播放",
-      "index": 26
+      "title": "美国队长：宇宙毁灭怎么不找找自己问题",
+      "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
+      "hot_value": "314735播放",
+      "index": 18
     },
     {
       "title": "就你小子叫胖虎啊？【AI MV大赛】",
       "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
-      "hot_value": "2351762播放",
+      "hot_value": "2677452播放",
+      "index": 19
+    },
+    {
+      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1hmUSzPEs2",
+      "hot_value": "921656播放",
+      "index": 20
+    },
+    {
+      "title": "【新宿决战】史上最菜 VS 现代最菜",
+      "url": "https://www.bilibili.com/video/BV1MiSszbEzE",
+      "hot_value": "738124播放",
+      "index": 21
+    },
+    {
+      "title": "如果人生可以无限存档【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
+      "hot_value": "1453010播放",
+      "index": 22
+    },
+    {
+      "title": "《我身上有一个可被随意战胜的夏天》",
+      "url": "https://www.bilibili.com/video/BV1nJSbzdEaw",
+      "hot_value": "285527播放",
+      "index": 23
+    },
+    {
+      "title": "我的枕头是荞麦做的 砸进去的眼泪 会在早春发芽!",
+      "url": "https://www.bilibili.com/video/BV1LnSszzEtv",
+      "hot_value": "352349播放",
+      "index": 24
+    },
+    {
+      "title": "微光原创寓言·古埃及系列｜学舌",
+      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
+      "hot_value": "455998播放",
+      "index": 25
+    },
+    {
+      "title": "一针玻尿酸差点毁掉女生的视力！我却被PPT折磨疯了！！！",
+      "url": "https://www.bilibili.com/video/BV1sMS4zxEnd",
+      "hot_value": "168956播放",
+      "index": 26
+    },
+    {
+      "title": "数万年来，善恶标准是如何被人类定义的？",
+      "url": "https://www.bilibili.com/video/BV14ZSWzsE48",
+      "hot_value": "538771播放",
       "index": 27
     },
     {
-      "title": "蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么",
-      "url": "https://www.bilibili.com/video/BV1zZUDzjEPe",
-      "hot_value": "646777播放",
+      "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
+      "url": "https://www.bilibili.com/video/BV1MzSsz4EbM",
+      "hot_value": "348291播放",
       "index": 28
     },
     {
-      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-      "hot_value": "2960753播放",
+      "title": "那个天生就不喜欢吵架的朋友：",
+      "url": "https://www.bilibili.com/video/BV1HGUXzRE5t",
+      "hot_value": "859159播放",
       "index": 29
     },
     {
-      "title": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
-      "url": "https://www.bilibili.com/video/BV1fyU2zBEQC",
-      "hot_value": "807700播放",
+      "title": "女皇捡到了一只。。。",
+      "url": "https://www.bilibili.com/video/BV1ziSWz6EbG",
+      "hot_value": "422520播放",
       "index": 30
     }
   ]
