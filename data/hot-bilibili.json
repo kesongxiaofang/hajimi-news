@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-24T20:26:29Z",
+  "update_time": "2026-12-25T00:32:20Z",
   "count": 30,
   "list": [
     {
       "title": "2027春晚小品《心病》- 烂梗篇",
       "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
-      "hot_value": "487602播放",
+      "hot_value": "652641播放",
       "index": 1
     },
     {
       "title": "沈腾·斯内普与魁地奇比赛",
       "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
-      "hot_value": "519744播放",
+      "hot_value": "826112播放",
       "index": 2
     },
     {
       "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
       "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-      "hot_value": "1253147播放",
+      "hot_value": "1383480播放",
       "index": 3
     },
     {
       "title": "【纪录片】人生一串 第四季 08 扬名立万",
       "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-      "hot_value": "1051371播放",
+      "hot_value": "1076275播放",
       "index": 4
     },
     {
-      "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-      "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
-      "hot_value": "1248413播放",
+      "title": "「玲珑心愿」特别纪念PV",
+      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
+      "hot_value": "2152146播放",
       "index": 5
     },
     {
       "title": "这个技艺不能失手，会它的只剩一个70岁老人",
       "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
-      "hot_value": "647276播放",
+      "hot_value": "826406播放",
       "index": 6
+    },
+    {
+      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
+      "url": "https://www.bilibili.com/video/BV1ypUSznEju",
+      "hot_value": "1940790播放",
+      "index": 7
     },
     {
       "title": "搞政变为什么不能砍预算？【奇葩小国54】",
       "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-      "hot_value": "1404753播放",
-      "index": 7
-    },
-    {
-      "title": "「玲珑心愿」特别纪念PV",
-      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
-      "hot_value": "1959340播放",
+      "hot_value": "1502668播放",
       "index": 8
     },
     {
-      "title": "《猫咪代码开源》",
-      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-      "hot_value": "3144232播放",
+      "title": "《权御天下》经典开唱，洛天依联动实机来袭！",
+      "url": "https://www.bilibili.com/video/BV1cSUDzQEcY",
+      "hot_value": "1749620播放",
       "index": 9
     },
     {
       "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
       "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6",
-      "hot_value": "531716播放",
+      "hot_value": "545143播放",
       "index": 10
     },
     {
-      "title": "树 ？！",
-      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-      "hot_value": "384187播放",
+      "title": "消失这么久我去复活仓鼠店了",
+      "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
+      "hot_value": "1312403播放",
       "index": 11
     },
     {
-      "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
-      "url": "https://www.bilibili.com/video/BV1b2U1zEEWL",
-      "hot_value": "1162605播放",
+      "title": "《猫咪代码开源》",
+      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+      "hot_value": "3345468播放",
       "index": 12
     },
     {
       "title": "也就是说...",
       "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-      "hot_value": "251685播放",
+      "hot_value": "318095播放",
       "index": 13
     },
     {
       "title": "【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】",
       "url": "https://www.bilibili.com/video/BV1ZfUrz9EsW",
-      "hot_value": "1486443播放",
+      "hot_value": "1497709播放",
       "index": 14
     },
     {
-      "title": "消失这么久我去复活仓鼠店了",
-      "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
-      "hot_value": "1227210播放",
+      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
+      "url": "https://www.bilibili.com/video/BV1ztSHzTEDM",
+      "hot_value": "387449播放",
       "index": 15
     },
     {
-      "title": "不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
-      "url": "https://www.bilibili.com/video/BV1Y1USzvEz1",
-      "hot_value": "509966播放",
+      "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
+      "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
+      "hot_value": "1376564播放",
       "index": 16
     },
     {
       "title": "【特效向】新宿·终鸡之战",
       "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
-      "hot_value": "664998播放",
+      "hot_value": "679098播放",
       "index": 17
     },
     {
-      "title": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
-      "url": "https://www.bilibili.com/video/BV1fyU2zBEQC",
-      "hot_value": "771413播放",
+      "title": "数万年来，善恶标准是如何被人类定义的？",
+      "url": "https://www.bilibili.com/video/BV14ZSWzsE48",
+      "hot_value": "286729播放",
       "index": 18
+    },
+    {
+      "title": "周围是浓雾，两边是悬崖，中间是大众",
+      "url": "https://www.bilibili.com/video/BV1CgUCzNEsh",
+      "hot_value": "519642播放",
+      "index": 19
+    },
+    {
+      "title": "树 ？！",
+      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
+      "hot_value": "436055播放",
+      "index": 20
+    },
+    {
+      "title": "微光原创寓言·古埃及系列｜学舌",
+      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
+      "hot_value": "236919播放",
+      "index": 21
     },
     {
       "title": "我好不容易打的连胜啊，竟然遇到外挂了",
       "url": "https://www.bilibili.com/video/BV1D5UQzeEM5",
-      "hot_value": "842672播放",
-      "index": 19
+      "hot_value": "877204播放",
+      "index": 22
     },
     {
-      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
-      "hot_value": "2919946播放",
-      "index": 20
+      "title": "你管这叫忍者模拟器？感受痛苦吧！",
+      "url": "https://www.bilibili.com/video/BV1pUUrzhEtx",
+      "hot_value": "452913播放",
+      "index": 23
     },
     {
-      "title": "「白首共此约」PV公开——今缔良缘，两情不移。",
-      "url": "https://www.bilibili.com/video/BV1pTUDzHE55",
-      "hot_value": "868282播放",
-      "index": 21
+      "title": "不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
+      "url": "https://www.bilibili.com/video/BV1Y1USzvEz1",
+      "hot_value": "546770播放",
+      "index": 24
+    },
+    {
+      "title": "那个天生就不喜欢吵架的朋友：",
+      "url": "https://www.bilibili.com/video/BV1HGUXzRE5t",
+      "hot_value": "609970播放",
+      "index": 25
+    },
+    {
+      "title": "【新宿决战】史上最菜 VS 现代最菜",
+      "url": "https://www.bilibili.com/video/BV1MiSszbEzE",
+      "hot_value": "244229播放",
+      "index": 26
     },
     {
       "title": "就你小子叫胖虎啊？【AI MV大赛】",
       "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
-      "hot_value": "2304529播放",
-      "index": 22
-    },
-    {
-      "title": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
-      "url": "https://www.bilibili.com/video/BV12PUCzuE8C",
-      "hot_value": "1817897播放",
-      "index": 23
-    },
-    {
-      "title": "《 赛 博 朋 嘎  2077 》终极典藏版",
-      "url": "https://www.bilibili.com/video/BV1LkUSzBEP4",
-      "hot_value": "581246播放",
-      "index": 24
-    },
-    {
-      "title": "佩丽卡...不是败犬...",
-      "url": "https://www.bilibili.com/video/BV1RZUUzqEBY",
-      "hot_value": "806214播放",
-      "index": 25
-    },
-    {
-      "title": "【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！",
-      "url": "https://www.bilibili.com/video/BV1NUUrzaEFL",
-      "hot_value": "1307209播放",
-      "index": 26
-    },
-    {
-      "title": "【崩坏系列 IF｜致昨日的你·上】首版预告片",
-      "url": "https://www.bilibili.com/video/BV1mGUmzJEPr",
-      "hot_value": "605612播放",
+      "hot_value": "2351762播放",
       "index": 27
     },
     {
-      "title": "博人传-跨越生死的联军(第一集)",
-      "url": "https://www.bilibili.com/video/BV1VXUkzmEFP",
-      "hot_value": "1045163播放",
+      "title": "蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么",
+      "url": "https://www.bilibili.com/video/BV1zZUDzjEPe",
+      "hot_value": "646777播放",
       "index": 28
     },
     {
-      "title": "《反向入侵》第一集",
-      "url": "https://www.bilibili.com/video/BV1HQUrzbENj",
-      "hot_value": "1702061播放",
+      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
+      "hot_value": "2960753播放",
       "index": 29
     },
     {
-      "title": "雷神回应被毁灭博士反杀【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1mcSszpEFa",
-      "hot_value": "310694播放",
+      "title": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
+      "url": "https://www.bilibili.com/video/BV1fyU2zBEQC",
+      "hot_value": "807700播放",
       "index": 30
     }
   ]

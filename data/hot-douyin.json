@@ -1,7 +1,7 @@
 {
   "platform": "douyin",
   "name": "抖音热搜",
-  "update_time": "2026-12-24T20:26:29Z",
+  "update_time": "2026-12-25T00:32:20Z",
   "count": 20,
   "list": [
     {
@@ -11,8 +11,8 @@
       "index": 1
     },
     {
-      "title": "北民大四学生回应高速救火",
-      "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB?type=general",
+      "title": "俄乌节日停火正式启动",
+      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8?type=general",
       "hot_value": "",
       "index": 2
     },
@@ -23,8 +23,8 @@
       "index": 3
     },
     {
-      "title": "俄乌节日停火正式启动",
-      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8?type=general",
+      "title": "北民大四学生回应高速救火",
+      "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB?type=general",
       "hot_value": "",
       "index": 4
     },
@@ -41,38 +41,38 @@
       "index": 6
     },
     {
+      "title": "羽绒服怎么穿得体面又保暖",
+      "url": "https://www.douyin.com/search/%E7%BE%BD%E7%BB%92%E6%9C%8D%E6%80%8E%E4%B9%88%E7%A9%BF%E5%BE%97%E4%BD%93%E9%9D%A2%E5%8F%88%E4%BF%9D%E6%9A%96?type=general",
+      "hot_value": "",
+      "index": 7
+    },
+    {
       "title": "让AI给你写一封信",
       "url": "https://www.douyin.com/search/%E8%AE%A9AI%E7%BB%99%E4%BD%A0%E5%86%99%E4%B8%80%E5%B0%81%E4%BF%A1?type=general",
       "hot_value": "",
-      "index": 7
+      "index": 8
     },
     {
       "title": "我再也不愿见你在27年疲惫",
       "url": "https://www.douyin.com/search/%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB?type=general",
       "hot_value": "",
-      "index": 8
+      "index": 9
+    },
+    {
+      "title": "新加坡巴士连撞45车 司机被击毙",
+      "url": "https://www.douyin.com/search/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B7%B4%E5%A3%AB%E8%BF%9E%E6%92%9E45%E8%BD%A6%20%E5%8F%B8%E6%9C%BA%E8%A2%AB%E5%87%BB%E6%AF%99?type=general",
+      "hot_value": "",
+      "index": 10
     },
     {
       "title": "我的年度大小事",
       "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%B0%8F%E4%BA%8B?type=general",
       "hot_value": "",
-      "index": 9
+      "index": 11
     },
     {
       "title": "一颗赤子心去看更大的世界",
       "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C?type=general",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "新聊斋师徒默契直线升温",
-      "url": "https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%B8%88%E5%BE%92%E9%BB%98%E5%A5%91%E7%9B%B4%E7%BA%BF%E5%8D%87%E6%B8%A9?type=general",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "薛珍麒长文回顾2026",
-      "url": "https://www.douyin.com/search/%E8%96%9B%E7%8F%8D%E9%BA%92%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE2026?type=general",
       "hot_value": "",
       "index": 12
     },
@@ -89,8 +89,8 @@
       "index": 14
     },
     {
-      "title": "赵雷你在歌里加了什么",
-      "url": "https://www.douyin.com/search/%E8%B5%B5%E9%9B%B7%E4%BD%A0%E5%9C%A8%E6%AD%8C%E9%87%8C%E5%8A%A0%E4%BA%86%E4%BB%80%E4%B9%88?type=general",
+      "title": "美顺与长生千禧年婚礼",
+      "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%A9%9A%E7%A4%BC?type=general",
       "hot_value": "",
       "index": 15
     },
@@ -101,14 +101,14 @@
       "index": 16
     },
     {
-      "title": "刘浩存新剧为黄轩撑腰",
-      "url": "https://www.douyin.com/search/%E5%88%98%E6%B5%A9%E5%AD%98%E6%96%B0%E5%89%A7%E4%B8%BA%E9%BB%84%E8%BD%A9%E6%92%91%E8%85%B0?type=general",
+      "title": "小奶酪甜品节爽吃测评",
+      "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84?type=general",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "雪中动画老黄辞别徐凤年",
-      "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E8%80%81%E9%BB%84%E8%BE%9E%E5%88%AB%E5%BE%90%E5%87%A4%E5%B9%B4?type=general",
+      "title": "虞书欣用天赋告别云初",
+      "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D?type=general",
       "hot_value": "",
       "index": 18
     },
