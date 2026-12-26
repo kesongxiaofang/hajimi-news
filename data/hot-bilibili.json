@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-26T13:34:55Z",
+  "update_time": "2026-12-26T18:36:37Z",
   "count": 30,
   "list": [
     {
       "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
       "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
-      "hot_value": "3973350播放",
+      "hot_value": "4910631播放",
       "index": 1
     },
     {
       "title": "不该让奶奶看b站的",
       "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
-      "hot_value": "455287播放",
+      "hot_value": "964358播放",
       "index": 2
+    },
+    {
+      "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
+      "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
+      "hot_value": "552484播放",
+      "index": 3
+    },
+    {
+      "title": "粉丝投稿《雨爱》-司凤版 来啦～第一次录一分半的视频...中间有点小失误...希望投稿的粉丝不要太介意...一分半一镜到底真的燃尽啦...",
+      "url": "https://www.bilibili.com/video/BV1qyStzSEPD",
+      "hot_value": "994376播放",
+      "index": 4
+    },
+    {
+      "title": "这节体育课，咱们上体育！！！",
+      "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
+      "hot_value": "1737854播放",
+      "index": 5
     },
     {
       "title": "【终末地】管理员：“我平等地爱着所有人！！！”",
       "url": "https://www.bilibili.com/video/BV1RgSTzpEp2",
-      "hot_value": "826360播放",
-      "index": 3
-    },
-    {
-      "title": "诗仙VS诗鬼！谁才是唐诗想象力天花板？",
-      "url": "https://www.bilibili.com/video/BV188SFz4EVN",
-      "hot_value": "2416522播放",
-      "index": 4
-    },
-    {
-      "title": "侠客行",
-      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
-      "hot_value": "904513播放",
-      "index": 5
-    },
-    {
-      "title": "法官：法庭上禁止尬舞啊！！！《猫和脑鼠》",
-      "url": "https://www.bilibili.com/video/BV1izSWzqEK6",
-      "hot_value": "1829303播放",
+      "hot_value": "1402659播放",
       "index": 6
     },
     {
       "title": "赶海看看能抓到啥好东西",
       "url": "https://www.bilibili.com/video/BV19uStzCEC2",
-      "hot_value": "1215078播放",
+      "hot_value": "1604692播放",
       "index": 7
     },
     {
-      "title": "史诗级农村大片！化形大妖大战农民！",
-      "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
-      "hot_value": "2889221播放",
+      "title": "大夫，我有病。",
+      "url": "https://www.bilibili.com/video/BV1w7SMzBEk1",
+      "hot_value": "1002701播放",
       "index": 8
     },
     {
       "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
       "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
-      "hot_value": "500650播放",
+      "hot_value": "801653播放",
       "index": 9
     },
     {
       "title": "【纪录片】守护解放西·传承季 第6集 看不见的背后",
       "url": "https://www.bilibili.com/video/BV15zSYzbEEK",
-      "hot_value": "1878461播放",
+      "hot_value": "2220642播放",
       "index": 10
     },
     {
-      "title": "《能不能放过我啊》",
-      "url": "https://www.bilibili.com/video/BV1vHSVzuE6F",
-      "hot_value": "652780播放",
+      "title": "侠客行",
+      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
+      "hot_value": "1232373播放",
       "index": 11
-    },
-    {
-      "title": "大夫，我有病。",
-      "url": "https://www.bilibili.com/video/BV1w7SMzBEk1",
-      "hot_value": "615784播放",
-      "index": 12
-    },
-    {
-      "title": "这节体育课，咱们上体育！！！",
-      "url": "https://www.bilibili.com/video/BV1vfSazdEsD",
-      "hot_value": "1062455播放",
-      "index": 13
     },
     {
       "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
       "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
-      "hot_value": "553526播放",
+      "hot_value": "879245播放",
+      "index": 12
+    },
+    {
+      "title": "你好，要合租吗？",
+      "url": "https://www.bilibili.com/video/BV1ypSYzgEww",
+      "hot_value": "709216播放",
+      "index": 13
+    },
+    {
+      "title": "哇哦~你跳的真扎啤",
+      "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
+      "hot_value": "1229319播放",
       "index": 14
     },
     {
       "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
       "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
-      "hot_value": "1147460播放",
+      "hot_value": "1362234播放",
       "index": 15
     },
     {
-      "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
-      "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
-      "hot_value": "3459225播放",
+      "title": "【鸣潮4.0二创电影】度假？危机！新联邦！",
+      "url": "https://www.bilibili.com/video/BV1HBSTzPEes",
+      "hot_value": "222811播放",
       "index": 16
     },
     {
-      "title": "你好，要合租吗？",
-      "url": "https://www.bilibili.com/video/BV1ypSYzgEww",
-      "hot_value": "336744播放",
+      "title": "做题王，遇到不会做的题你会怎么办？",
+      "url": "https://www.bilibili.com/video/BV1HyS3z1Er6",
+      "hot_value": "391000播放",
       "index": 17
-    },
-    {
-      "title": "什么电脑最适合跑AI？Win还是Mac？",
-      "url": "https://www.bilibili.com/video/BV1c3Swz7Ewc",
-      "hot_value": "1056524播放",
-      "index": 18
-    },
-    {
-      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
-      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
-      "hot_value": "320780播放",
-      "index": 19
-    },
-    {
-      "title": "粉丝投稿《雨爱》-司凤版 来啦～第一次录一分半的视频...中间有点小失误...希望投稿的粉丝不要太介意...一分半一镜到底真的燃尽啦...",
-      "url": "https://www.bilibili.com/video/BV1qyStzSEPD",
-      "hot_value": "306145播放",
-      "index": 20
-    },
-    {
-      "title": "蒲公英不屈",
-      "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
-      "hot_value": "2369071播放",
-      "index": 21
-    },
-    {
-      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
-      "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
-      "hot_value": "1259466播放",
-      "index": 22
-    },
-    {
-      "title": "你是说必须削完这6万颗土豆才能走??",
-      "url": "https://www.bilibili.com/video/BV1CXSLzdEu5",
-      "hot_value": "269665播放",
-      "index": 23
     },
     {
       "title": "李白全新联动皮肤波风水门登场！",
       "url": "https://www.bilibili.com/video/BV1kiSTzvEna",
-      "hot_value": "910083播放",
+      "hot_value": "1136592播放",
+      "index": 18
+    },
+    {
+      "title": "我是Tim，买了2000元脆皮捏捏...",
+      "url": "https://www.bilibili.com/video/BV1DESEz2E9f",
+      "hot_value": "495878播放",
+      "index": 19
+    },
+    {
+      "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+      "url": "https://www.bilibili.com/video/BV1rLS4zDEDK",
+      "hot_value": "309021播放",
+      "index": 20
+    },
+    {
+      "title": "最新的1m高大雷霆龙卷风",
+      "url": "https://www.bilibili.com/video/BV1fAUHz8E4r",
+      "hot_value": "1553751播放",
+      "index": 21
+    },
+    {
+      "title": "你是说必须削完这6万颗土豆才能走??",
+      "url": "https://www.bilibili.com/video/BV1CXSLzdEu5",
+      "hot_value": "519734播放",
+      "index": 22
+    },
+    {
+      "title": "“祖国会记得我们，亲人会感激我们！\"",
+      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
+      "hot_value": "1889062播放",
+      "index": 23
+    },
+    {
+      "title": "10元到1000元！在中国到底能吃什么样自助餐？",
+      "url": "https://www.bilibili.com/video/BV12jSYz5Eis",
+      "hot_value": "1410111播放",
       "index": 24
     },
     {
       "title": "TES.369断开链接",
       "url": "https://www.bilibili.com/video/BV1oCSjzDEV5",
-      "hot_value": "561457播放",
+      "hot_value": "772384播放",
       "index": 25
-    },
-    {
-      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
-      "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
-      "hot_value": "3342704播放",
-      "index": 26
-    },
-    {
-      "title": "“祖国会记得我们，亲人会感激我们！\"",
-      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
-      "hot_value": "1590667播放",
-      "index": 27
     },
     {
       "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
       "url": "https://www.bilibili.com/video/BV1CrS3zmE94",
-      "hot_value": "879823播放",
+      "hot_value": "1142346播放",
+      "index": 26
+    },
+    {
+      "title": "猎哥说上了王权的我从不回头【三角洲动画】",
+      "url": "https://www.bilibili.com/video/BV12MS7zeEgu",
+      "hot_value": "185071播放",
+      "index": 27
+    },
+    {
+      "title": "灭霸平安夜许愿不挂科，结果古一挂床头了【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1zSSuzeEg1",
+      "hot_value": "1075893播放",
       "index": 28
     },
     {
-      "title": "10元到1000元！在中国到底能吃什么样自助餐？",
-      "url": "https://www.bilibili.com/video/BV12jSYz5Eis",
-      "hot_value": "991204播放",
+      "title": "大战开启！硬核拆解修仙战争！《凡人修仙传》206逐帧解析",
+      "url": "https://www.bilibili.com/video/BV1bkS7z3EEf",
+      "hot_value": "260568播放",
       "index": 29
     },
     {
-      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-      "hot_value": "2060984播放",
+      "title": "【自制音乐MV】万能青年旅店《大石碎胸口》 电灯熄灭 物换星移 泥牛入海 黑暗好像 一颗巨石 按在胸口",
+      "url": "https://www.bilibili.com/video/BV1QpUZzpEjQ",
+      "hot_value": "143177播放",
       "index": 30
     }
   ]

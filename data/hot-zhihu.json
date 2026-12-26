@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-26T13:34:55Z",
+  "update_time": "2026-12-26T18:36:37Z",
   "count": 20,
   "list": [
     {
@@ -11,14 +11,14 @@
       "index": 1
     },
     {
-      "title": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
-      "url": "https://www.zhihu.com/question/2119826990555517875",
+      "title": "怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
+      "url": "https://www.zhihu.com/question/2119983621339665916",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
-      "url": "https://www.zhihu.com/question/2119983621339665916",
+      "title": "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
+      "url": "https://www.zhihu.com/question/2119826990555517875",
       "hot_value": "",
       "index": 3
     },
@@ -29,44 +29,44 @@
       "index": 4
     },
     {
-      "title": "华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？",
-      "url": "https://www.zhihu.com/question/2119483626358300932",
+      "title": "在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦？",
+      "url": "https://www.zhihu.com/question/2095485091183063581",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗？",
-      "url": "https://www.zhihu.com/question/2119874670103222093",
+      "title": "怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？",
+      "url": "https://www.zhihu.com/question/2120161975770675166",
       "hot_value": "",
       "index": 6
-    },
-    {
-      "title": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？",
-      "url": "https://www.zhihu.com/question/2118334010631909682",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
-      "url": "https://www.zhihu.com/question/2119730504316490898",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "江波龙推出全新 LPDIMM 可插拔内存，性能更强功耗更低，普通用户值得等这类新品吗？",
-      "url": "https://www.zhihu.com/question/2119070385857681104",
-      "hot_value": "",
-      "index": 9
     },
     {
       "title": "每次都想对DeepSeek说谢谢是什么毛病？",
       "url": "https://www.zhihu.com/question/1954971259898159605",
       "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "黄健翔批评少儿足球直播乱象，董路回应「欲加之罪何患无辞」，双方核心争议是什么？",
+      "url": "https://www.zhihu.com/question/2118764293353166785",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "《红楼梦》袭人坚决支持薛宝钗，为何被嫁蒋玉菡？",
+      "url": "https://www.zhihu.com/question/564544904",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗？",
+      "url": "https://www.zhihu.com/question/2120196455315005775",
+      "hot_value": "",
       "index": 10
     },
     {
-      "title": "刘禅出生后，刘封的结局一定不会好吗？他有自保的办法吗？",
-      "url": "https://www.zhihu.com/question/1982865319140820919",
+      "title": "《柳叶刀》研究称奥司他韦对危重流感患者或增加死亡风险，普通患者还能吃吗？日常该如何安全使用奥司他韦？",
+      "url": "https://www.zhihu.com/question/2118334010631909682",
       "hot_value": "",
       "index": 11
     },
@@ -77,26 +77,26 @@
       "index": 12
     },
     {
-      "title": "追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗？",
-      "url": "https://www.zhihu.com/question/2120196455315005775",
+      "title": "米哈游要求 20 余家平台停止旗下游戏账号交易，该举措能遏制初始号黑灰产吗？",
+      "url": "https://www.zhihu.com/question/2119874670103222093",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "假如能带着无限额度的 GPT 6.3 Astra穿越回 2013 年，普通人能实现财富自由吗？",
-      "url": "https://www.zhihu.com/question/2118108867225834407",
+      "title": "早餐吃什么，是最省事但是又好吃的?",
+      "url": "https://www.zhihu.com/question/12643158597",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "华发股份完成向控股股东 110 亿元永续债权融资，为什么是永续债而不是注资？",
-      "url": "https://www.zhihu.com/question/2119738024972121589",
+      "title": "江波龙推出全新 LPDIMM 可插拔内存，性能更强功耗更低，普通用户值得等这类新品吗？",
+      "url": "https://www.zhihu.com/question/2119070385857681104",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "港中深毕业生坠楼离世，从带教不教、同事不接她买的咖啡等细节看，算是职场霸凌吗？职场中哪些做法是不妥的？",
-      "url": "https://www.zhihu.com/question/2120165244362421306",
+      "title": "关于《复仇者联盟 5》你最想吐槽的是什么？",
+      "url": "https://www.zhihu.com/question/2118805920406827852",
       "hot_value": "",
       "index": 16
     },
@@ -119,8 +119,8 @@
       "index": 19
     },
     {
-      "title": "关于《复仇者联盟 5》你最想吐槽的是什么？",
-      "url": "https://www.zhihu.com/question/2118805920406827852",
+      "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+      "url": "https://www.zhihu.com/question/2119730504316490898",
       "hot_value": "",
       "index": 20
     }
