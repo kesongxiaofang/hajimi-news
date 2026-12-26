@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-26T00:25:40Z",
+  "update_time": "2026-12-26T06:25:24Z",
   "count": 30,
   "list": [
     {
-      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
-      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
-      "hot_value": "800771播放",
+      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+      "url": "https://www.bilibili.com/video/BV1SDSGz8Emo",
+      "hot_value": "1428844播放",
       "index": 1
     },
     {
-      "title": "洗衣机驾驶证，我只考自动挡！｜鸿蒙智选 创维热泵洗烘一体机Pro",
-      "url": "https://www.bilibili.com/video/BV1hXUkz1E6Q",
-      "hot_value": "328137播放",
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "hot_value": "579959播放",
       "index": 2
-    },
-    {
-      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
-      "hot_value": "798343播放",
-      "index": 3
-    },
-    {
-      "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1p5SbzFEJP",
-      "hot_value": "1297490播放",
-      "index": 4
-    },
-    {
-      "title": "美国队长：宇宙毁灭怎么不找找自己问题",
-      "url": "https://www.bilibili.com/video/BV1Q7StzMEbS",
-      "hot_value": "1502889播放",
-      "index": 5
-    },
-    {
-      "title": "哇哦~你跳的真扎啤",
-      "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
-      "hot_value": "191917播放",
-      "index": 6
-    },
-    {
-      "title": "周围是浓雾，两边是悬崖，中间是大众",
-      "url": "https://www.bilibili.com/video/BV1CgUCzNEsh",
-      "hot_value": "1095627播放",
-      "index": 7
-    },
-    {
-      "title": "假如你和十万人一起剪头发【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1o6SxzyECU",
-      "hot_value": "247357播放",
-      "index": 8
-    },
-    {
-      "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
-      "url": "https://www.bilibili.com/video/BV1MzSsz4EbM",
-      "hot_value": "902810播放",
-      "index": 9
-    },
-    {
-      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
-      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
-      "hot_value": "131232播放",
-      "index": 10
-    },
-    {
-      "title": "也就是说...",
-      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj",
-      "hot_value": "1290064播放",
-      "index": 11
-    },
-    {
-      "title": "《我身上有一个可被随意战胜的夏天》",
-      "url": "https://www.bilibili.com/video/BV1nJSbzdEaw",
-      "hot_value": "752734播放",
-      "index": 12
-    },
-    {
-      "title": "树 ？！",
-      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
-      "hot_value": "1480784播放",
-      "index": 13
-    },
-    {
-      "title": "史上最强青梅VS现代最强天降",
-      "url": "https://www.bilibili.com/video/BV1QQSxzTEtU",
-      "hot_value": "628162播放",
-      "index": 14
-    },
-    {
-      "title": "【Spirit CS】谢谢你，zont1x",
-      "url": "https://www.bilibili.com/video/BV1s6S3zEEo2",
-      "hot_value": "324397播放",
-      "index": 15
-    },
-    {
-      "title": "“祖国会记得我们，亲人会感激我们！\"",
-      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
-      "hot_value": "871189播放",
-      "index": 16
-    },
-    {
-      "title": "女皇捡到了一只。。。",
-      "url": "https://www.bilibili.com/video/BV1ziSWz6EbG",
-      "hot_value": "794682播放",
-      "index": 17
-    },
-    {
-      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
-      "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
-      "hot_value": "675680播放",
-      "index": 18
-    },
-    {
-      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
-      "url": "https://www.bilibili.com/video/BV11PUXzcESH",
-      "hot_value": "466384播放",
-      "index": 19
     },
     {
       "title": "蒲公英不屈",
       "url": "https://www.bilibili.com/video/BV1WiSuzVESu",
-      "hot_value": "374129播放",
-      "index": 20
-    },
-    {
-      "title": "如果人生可以无限存档【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1AGSKzAECs",
-      "hot_value": "2536469播放",
-      "index": 21
+      "hot_value": "1272244播放",
+      "index": 3
     },
     {
       "title": "史诗级农村大片！化形大妖大战农民！",
       "url": "https://www.bilibili.com/video/BV1w7SMzqELw",
-      "hot_value": "1368003播放",
-      "index": 22
+      "hot_value": "1962219播放",
+      "index": 4
     },
     {
-      "title": "【M3|0.9x降调】“请再次震动那颗不服输的心脏！”",
-      "url": "https://www.bilibili.com/video/BV1wKSwzDErt",
-      "hot_value": "2203094播放",
-      "index": 23
+      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+      "url": "https://www.bilibili.com/video/BV1T8STz6Ecx",
+      "hot_value": "1808368播放",
+      "index": 5
     },
     {
-      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1hmUSzPEs2",
-      "hot_value": "1594474播放",
-      "index": 24
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "url": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "hot_value": "1223285播放",
+      "index": 6
     },
     {
-      "title": "在这个小镇，每个人出生自带稀有度",
-      "url": "https://www.bilibili.com/video/BV1EAStzUEA2",
-      "hot_value": "247904播放",
-      "index": 25
+      "title": "假如你和十万人一起剪头发【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1o6SxzyECU",
+      "hot_value": "846434播放",
+      "index": 7
     },
     {
-      "title": "【原神】女皇变成两个了？！",
-      "url": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
-      "hot_value": "728868播放",
-      "index": 26
-    },
-    {
-      "title": "AI短片《冬泳怪鸽》最穷的顶流网红，冻死迎风站，饿死不弯腰",
-      "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
-      "hot_value": "3677446播放",
-      "index": 27
+      "title": "“祖国会记得我们，亲人会感激我们！\"",
+      "url": "https://www.bilibili.com/video/BV1vBSHz8ELD",
+      "hot_value": "1166869播放",
+      "index": 8
     },
     {
       "title": "《旋转の餐厅》",
       "url": "https://www.bilibili.com/video/BV1eiSMzsEG8",
-      "hot_value": "705249播放",
-      "index": 28
+      "hot_value": "1229030播放",
+      "index": 9
+    },
+    {
+      "title": "在这个小镇，每个人出生自带稀有度",
+      "url": "https://www.bilibili.com/video/BV1EAStzUEA2",
+      "hot_value": "516367播放",
+      "index": 10
+    },
+    {
+      "title": "侠客行",
+      "url": "https://www.bilibili.com/video/BV1TZSYzjENX",
+      "hot_value": "227405播放",
+      "index": 11
+    },
+    {
+      "title": "当搜打撤遇上无畏契约手游，会发生什么？",
+      "url": "https://www.bilibili.com/video/BV1BBSAzmEQA",
+      "hot_value": "212798播放",
+      "index": 12
+    },
+    {
+      "title": "最新的1m高大雷霆龙卷风",
+      "url": "https://www.bilibili.com/video/BV1fAUHz8E4r",
+      "hot_value": "302942播放",
+      "index": 13
+    },
+    {
+      "title": "哇哦~你跳的真扎啤",
+      "url": "https://www.bilibili.com/video/BV1RZSaz4EJH",
+      "hot_value": "618424播放",
+      "index": 14
     },
     {
       "title": "这里是天堂吗",
       "url": "https://www.bilibili.com/video/BV1bxSTzGE4n",
-      "hot_value": "406275播放",
+      "hot_value": "862146播放",
+      "index": 15
+    },
+    {
+      "title": "信奉章鱼的邪教组织，竟然227名教徒集体死亡......",
+      "url": "https://www.bilibili.com/video/BV1LfS3zKE5W",
+      "hot_value": "68243播放",
+      "index": 16
+    },
+    {
+      "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
+      "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
+      "hot_value": "101313播放",
+      "index": 17
+    },
+    {
+      "title": "创造巴基斯坦（上）  英属印度·1940",
+      "url": "https://www.bilibili.com/video/BV1bWSTzCE4k",
+      "hot_value": "94140播放",
+      "index": 18
+    },
+    {
+      "title": "【HP】剧版《哈利波特》纯主观剧透点评！真的不错！",
+      "url": "https://www.bilibili.com/video/BV1CrS3zmE94",
+      "hot_value": "445942播放",
+      "index": 19
+    },
+    {
+      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
+      "hot_value": "1442424播放",
+      "index": 20
+    },
+    {
+      "title": "做题王，怎么听到时间的声音",
+      "url": "https://www.bilibili.com/video/BV1gJSTz7Ez4",
+      "hot_value": "393688播放",
+      "index": 21
+    },
+    {
+      "title": "消失这么久我去复活仓鼠店了",
+      "url": "https://www.bilibili.com/video/BV13YUXz3EQh",
+      "hot_value": "2285734播放",
+      "index": 22
+    },
+    {
+      "title": "【原神】女皇变成两个了？！",
+      "url": "https://www.bilibili.com/video/BV1o1Sxz3EwF",
+      "hot_value": "1244518播放",
+      "index": 23
+    },
+    {
+      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
+      "url": "https://www.bilibili.com/video/BV11PUXzcESH",
+      "hot_value": "686921播放",
+      "index": 24
+    },
+    {
+      "title": "树 ？！",
+      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b",
+      "hot_value": "1745275播放",
+      "index": 25
+    },
+    {
+      "title": "什么叫你拉着法国大使拍了个《大东北》？",
+      "url": "https://www.bilibili.com/video/BV15eSMzdEfh",
+      "hot_value": "356921播放",
+      "index": 26
+    },
+    {
+      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
+      "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
+      "hot_value": "850987播放",
+      "index": 27
+    },
+    {
+      "title": "【断网补全计划157】67，给xx添麻烦了，唐尼语录，毁灭大专，奶龙奶娃，春晚吉祥物，你那是没媳妇，抓大臭脚，ai动画打戏进步",
+      "url": "https://www.bilibili.com/video/BV1HzSTzYEft",
+      "hot_value": "410234播放",
+      "index": 28
+    },
+    {
+      "title": "『做题×滚木』“这是最后一道题了，做题王”",
+      "url": "https://www.bilibili.com/video/BV1kqS8zAEtn",
+      "hot_value": "232238播放",
       "index": 29
     },
     {
-      "title": "微光原创寓言·古埃及系列｜学舌",
-      "url": "https://www.bilibili.com/video/BV1xkSszsEmF",
-      "hot_value": "885801播放",
+      "title": "假如每过一天你家附近就会出现一只怪物超级无敌大合集",
+      "url": "https://www.bilibili.com/video/BV12XSMzkEyV",
+      "hot_value": "253154播放",
       "index": 30
     }
   ]
