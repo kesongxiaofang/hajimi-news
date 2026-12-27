@@ -1,12 +1,12 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-27T16:26:57Z",
+  "update_time": "2026-12-27T20:52:28Z",
   "count": 20,
   "list": [
     {
-      "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
-      "url": "https://www.zhihu.com/question/2120446047357101411",
+      "title": "蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？",
+      "url": "https://www.zhihu.com/question/2119785047297467594",
       "hot_value": "",
       "index": 1
     },
@@ -17,8 +17,8 @@
       "index": 2
     },
     {
-      "title": "蒙古国 79%国土被积雪覆盖遭遇白灾，为什么这次白灾这么严重？可采取哪些针对性减灾措施？",
-      "url": "https://www.zhihu.com/question/2119785047297467594",
+      "title": "上海警方通报 CP33 漫展伤人事件，一未成年因索要周边未果持刀砍摊主，涉事人将面临哪些处罚？",
+      "url": "https://www.zhihu.com/question/2120614204596151377",
       "hot_value": "",
       "index": 3
     },
@@ -29,68 +29,68 @@
       "index": 4
     },
     {
-      "title": "网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？",
-      "url": "https://www.zhihu.com/question/2119562842533795017",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "湖北一超市将纯猪肉冒充卤牛腱子，以39.9元一斤出售，猪肉冒充牛肉为何屡禁不止？消费者如何避免被误导？",
-      "url": "https://www.zhihu.com/question/2120421279887127865",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？",
-      "url": "https://www.zhihu.com/question/2120468740366262283",
-      "hot_value": "",
-      "index": 7
-    },
-    {
       "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
       "url": "https://www.zhihu.com/question/2120417386193089719",
       "hot_value": "",
-      "index": 8
+      "index": 5
     },
     {
       "title": "人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？",
       "url": "https://www.zhihu.com/question/14159370972",
       "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？",
+      "url": "https://www.zhihu.com/question/2119562842533795017",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "湖北一超市将纯猪肉冒充卤牛腱子，以39.9元一斤出售，猪肉冒充牛肉为何屡禁不止？消费者如何避免被误导？",
+      "url": "https://www.zhihu.com/question/2120421279887127865",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
+      "url": "https://www.zhihu.com/question/2120446047357101411",
+      "hot_value": "",
       "index": 9
-    },
-    {
-      "title": "灭霸看似没有超能力, 为什么能吊打复仇者联盟?",
-      "url": "https://www.zhihu.com/question/343875515",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？",
-      "url": "https://www.zhihu.com/question/2120539458550358185",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "95 后女生担心被哥嫂「吃绝户」立遗嘱赠财产给好友，这类遗赠需要注意哪些关键事项？",
-      "url": "https://www.zhihu.com/question/2119953542249199166",
-      "hot_value": "",
-      "index": 12
     },
     {
       "title": "DeepSeek Harness 0.4.0首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？",
       "url": "https://www.zhihu.com/question/2120502745593671812",
       "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "95 后女生担心被哥嫂「吃绝户」立遗嘱赠财产给好友，这类遗赠需要注意哪些关键事项？",
+      "url": "https://www.zhihu.com/question/2119953542249199166",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？",
+      "url": "https://www.zhihu.com/question/2119496449226569316",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？",
+      "url": "https://www.zhihu.com/question/2118297083073582385",
+      "hot_value": "",
       "index": 13
     },
     {
-      "title": "TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？",
-      "url": "https://www.zhihu.com/question/2120501725870167058",
+      "title": "尊界S800高速行驶途中前挡板疑似因风阻脱落，前挡板主要起什么作用？外饰件脱落有哪些安全隐患？",
+      "url": "https://www.zhihu.com/question/2119926643947066064",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "如何评价《海贼王》第1203话？",
-      "url": "https://www.zhihu.com/question/2119526183142438004",
+      "title": "灭霸看似没有超能力, 为什么能吊打复仇者联盟?",
+      "url": "https://www.zhihu.com/question/343875515",
       "hot_value": "",
       "index": 15
     },
@@ -101,26 +101,26 @@
       "index": 16
     },
     {
-      "title": "如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？",
-      "url": "https://www.zhihu.com/question/2119496449226569316",
+      "title": "TES 官宣 Jackeylove 离队，如何评价他在队的七年生涯？未来他还会继续征战赛场吗？",
+      "url": "https://www.zhihu.com/question/2120501725870167058",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "尊界S800高速行驶途中前挡板疑似因风阻脱落，前挡板主要起什么作用？外饰件脱落有哪些安全隐患？",
-      "url": "https://www.zhihu.com/question/2119926643947066064",
+      "title": "爱奇艺自制综艺《一年一度笑声大会》，叫板腾讯《喜人奇妙夜3》，你觉得谁会赢？",
+      "url": "https://www.zhihu.com/question/2113993657217033749",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "如何看待张雪悬赏 1000 万约孙继海与董路踢一场？口头承诺「喝麻了但算数」具备法律效力吗？",
-      "url": "https://www.zhihu.com/question/2118297083073582385",
+      "title": "如何评价《海贼王》第1203话？",
+      "url": "https://www.zhihu.com/question/2119526183142438004",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "现在纯电动公交车这么晕车，那为什么公交公司却不肯买CNG公交车？难道说烧天然气的公交车也晕车吗？",
-      "url": "https://www.zhihu.com/question/2000371688727138393",
+      "title": "美军军舰被拍到出现在古巴近海，距离海滩约12公里，释放了什么信号？美古发生军事冲突的可能性有多大？",
+      "url": "https://www.zhihu.com/question/2120283015544955853",
       "hot_value": "",
       "index": 20
     }

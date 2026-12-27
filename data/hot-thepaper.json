@@ -1,30 +1,30 @@
 {
   "platform": "thepaper",
   "name": "澎湃新闻",
-  "update_time": "2026-12-27T16:26:57Z",
+  "update_time": "2026-12-27T20:52:28Z",
   "count": 20,
   "list": [
+    {
+      "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34796747",
+      "hot_value": "",
+      "index": 1
+    },
     {
       "title": "澎湃评论年终策划︱笨拙如草木，也能穿越“功利”的泥沼",
       "url": "https://www.thepaper.cn/newsDetail_forward_34791490",
       "hot_value": "",
-      "index": 1
+      "index": 2
     },
     {
       "title": "陕西一校回应“强制办饭卡每月余额清零”：餐费据实结算，退费留痕",
       "url": "https://www.thepaper.cn/newsDetail_forward_34796475",
       "hot_value": "",
-      "index": 2
+      "index": 3
     },
     {
       "title": "捐给秋霞圃公园的祖传瓷器不见了？官方通报：会同相关部门开展联合调查",
       "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
-      "hot_value": "",
-      "index": 3
-    },
-    {
-      "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34796747",
       "hot_value": "",
       "index": 4
     },
@@ -77,50 +77,50 @@
       "index": 12
     },
     {
+      "title": "被忽视的战场2026｜美以伊战争隐秘战线：伊拉克最年轻总理“出刀”",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34777403",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "上海书评周刊",
+      "url": "https://html.thepaper.cn/collection/shanghaishuping261227",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "江西省委原常委、原常务副省长任珠峰被查",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34798190",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "沪市主板本周超60家公司释放积极信号，29份“提质增效重回报”2.0方案出炉",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34797732",
+      "hot_value": "",
+      "index": 16
+    },
+    {
       "title": "上海今晨气温创今年新低：市区-1.7℃，崇明-6.9℃",
       "url": "https://www.thepaper.cn/newsDetail_forward_34796468",
       "hot_value": "",
-      "index": 13
+      "index": 17
     },
     {
       "title": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
       "url": "https://www.thepaper.cn/newsDetail_forward_34730185",
       "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34796711",
-      "hot_value": "",
-      "index": 15
+      "index": 18
     },
     {
       "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
       "url": "https://www.thepaper.cn/newsDetail_forward_34797541",
       "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34794608",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "塞尔维亚举行总统选举：投票于27日7时开始，将于20时结束",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34797032",
-      "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34797405",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "江西省委原常委、原常务副省长任珠峰被查",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34798190",
+      "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34796711",
       "hot_value": "",
       "index": 20
     }
