@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-28T00:31:15Z",
+  "update_time": "2026-12-28T07:40:35Z",
   "count": 30,
   "list": [
     {
       "title": "复联5这么拍！影院炸了我都夸它响！",
       "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-      "hot_value": "778048播放",
+      "hot_value": "2343756播放",
       "index": 1
+    },
+    {
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+      "hot_value": "391181播放",
+      "index": 2
+    },
+    {
+      "title": "【亚某爆料时间】喜羊羊与灰太狼联动史诗限定嫦娥美羊羊爆料",
+      "url": "https://www.bilibili.com/video/BV1Rv2WzbEXD",
+      "hot_value": "528648播放",
+      "index": 3
     },
     {
       "title": "贝利亚奥特曼：第一集",
       "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-      "hot_value": "287322播放",
-      "index": 2
+      "hot_value": "982390播放",
+      "index": 4
+    },
+    {
+      "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
+      "url": "https://www.bilibili.com/video/BV1PZ2WzyEU8",
+      "hot_value": "779774播放",
+      "index": 5
+    },
+    {
+      "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
+      "hot_value": "1071473播放",
+      "index": 6
+    },
+    {
+      "title": "高市早苗这下玩大了",
+      "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
+      "hot_value": "347888播放",
+      "index": 7
     },
     {
       "title": "普通人防呆指南",
       "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-      "hot_value": "1411891播放",
-      "index": 3
+      "hot_value": "1876317播放",
+      "index": 8
     },
     {
-      "title": "【纪录片】守护大三巴 01 共处之城",
-      "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
-      "hot_value": "4448786播放",
-      "index": 4
+      "title": "走到哪吃到哪，今天来尝尝价值六七万的蓝鳍金枪鱼，口感怎么样～",
+      "url": "https://www.bilibili.com/video/BV1512jzzEEQ",
+      "hot_value": "781365播放",
+      "index": 9
     },
     {
-      "title": "千万人看过的动画短片《一对儿》，拉片视频",
-      "url": "https://www.bilibili.com/video/BV1fvU6znEGX",
-      "hot_value": "514196播放",
-      "index": 5
-    },
-    {
-      "title": "鲸 叫 合 集 1-11",
-      "url": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
-      "hot_value": "642243播放",
-      "index": 6
+      "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
+      "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
+      "hot_value": "213101播放",
+      "index": 10
     },
     {
       "title": "一口气了解2026全球经济",
       "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-      "hot_value": "509452播放",
-      "index": 7
-    },
-    {
-      "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-      "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
-      "hot_value": "1388038播放",
-      "index": 8
-    },
-    {
-      "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
-      "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
-      "hot_value": "444083播放",
-      "index": 9
-    },
-    {
-      "title": "【独家】牧神记 第115集 率性所行",
-      "url": "https://www.bilibili.com/video/BV1jCSjzQE1w",
-      "hot_value": "1748607播放",
-      "index": 10
-    },
-    {
-      "title": "偷名状",
-      "url": "https://www.bilibili.com/video/BV1oj2LzzEXg",
-      "hot_value": "514155播放",
+      "hot_value": "812963播放",
       "index": 11
     },
     {
-      "title": "压个纯裸配3-7倍镜M14（50W感谢 也附带装箱～）",
-      "url": "https://www.bilibili.com/video/BV1uNSJzLEr1",
-      "hot_value": "869586播放",
+      "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1p42jzQEK7",
+      "hot_value": "463120播放",
       "index": 12
     },
     {
-      "title": "泰罗 VS EX泰兰特   版权归属圆谷官方所有 内容仅供娱乐",
-      "url": "https://www.bilibili.com/video/BV1m3SJzgEPg",
-      "hot_value": "673606播放",
+      "title": "手绘785张！跑起来吧鸣人！",
+      "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
+      "hot_value": "1341192播放",
       "index": 13
     },
     {
-      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
-      "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
-      "hot_value": "1876824播放",
+      "title": "「极」将沸腾！极限战场二测实机公开",
+      "url": "https://www.bilibili.com/video/BV1YfSuztEdt",
+      "hot_value": "2987874播放",
       "index": 14
-    },
-    {
-      "title": "勇气自心而生，怀着守护的信念抵达神通境界！",
-      "url": "https://www.bilibili.com/video/BV17B2jz5ERN",
-      "hot_value": "667361播放",
-      "index": 15
-    },
-    {
-      "title": "假如玛奇玛是电次养大的？【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1MWSEzVEdY",
-      "hot_value": "661116播放",
-      "index": 16
-    },
-    {
-      "title": "假如蹦跶 vs 扒手，谁才是最区的？",
-      "url": "https://www.bilibili.com/video/BV1vy2jzgEfK",
-      "hot_value": "276785播放",
-      "index": 17
-    },
-    {
-      "title": "【导剪完整版】灭建国，一起去吃午饭！！！",
-      "url": "https://www.bilibili.com/video/BV1BUSuzNE1j",
-      "hot_value": "564231播放",
-      "index": 18
-    },
-    {
-      "title": "花费上万！我做的b站最强网页奥特曼格斗游戏大升级！不限设备还能联机！【B站AI创造公开赛】",
-      "url": "https://www.bilibili.com/video/BV1rWSJzwEc6",
-      "hot_value": "233359播放",
-      "index": 19
-    },
-    {
-      "title": "科学不存在了？和毕导一起找出AI视频！",
-      "url": "https://www.bilibili.com/video/BV148SEzuEBj",
-      "hot_value": "832081播放",
-      "index": 20
-    },
-    {
-      "title": "这是我见过最有趣的苹果甜品！新年快乐～🍎",
-      "url": "https://www.bilibili.com/video/BV1zWS7zWEwj",
-      "hot_value": "574109播放",
-      "index": 21
     },
     {
       "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
       "url": "https://www.bilibili.com/video/BV1x92GzmE4A",
-      "hot_value": "185233播放",
+      "hot_value": "287425播放",
+      "index": 15
+    },
+    {
+      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
+      "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
+      "hot_value": "2263463播放",
+      "index": 16
+    },
+    {
+      "title": "史密斯先生在退学",
+      "url": "https://www.bilibili.com/video/BV1nN2VzgEH7",
+      "hot_value": "608897播放",
+      "index": 17
+    },
+    {
+      "title": "⚡️骁龙完全体⚡️爆降10℃！8EE6能效暴力改造计划",
+      "url": "https://www.bilibili.com/video/BV1xp2jzsEt7",
+      "hot_value": "431736播放",
+      "index": 18
+    },
+    {
+      "title": "她不需要变成谁，她只需要被看见",
+      "url": "https://www.bilibili.com/video/BV1g5UkzCEyh",
+      "hot_value": "141177播放",
+      "index": 19
+    },
+    {
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "hot_value": "211211播放",
+      "index": 20
+    },
+    {
+      "title": "【导剪完整版】灭建国，一起去吃午饭！！！",
+      "url": "https://www.bilibili.com/video/BV1BUSuzNE1j",
+      "hot_value": "672914播放",
+      "index": 21
+    },
+    {
+      "title": "舌尖上的中庭【亚隆蒂兰人篇】【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1RtS4zkEhG",
+      "hot_value": "1032966播放",
       "index": 22
     },
     {
-      "title": "【MJ微电影】灭霸钢铁侠误入十万人宿舍，大受震撼但回不去了...(上)   【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1SKSgzDEwk",
-      "hot_value": "901112播放",
+      "title": "隋坡的年度top10？！",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+      "hot_value": "189669播放",
       "index": 23
     },
     {
-      "title": "【原神】最细！反主已被■■■！双子完整时间线梳理！顶级解析编剧最直白的伏笔！ 血亲/原神7.3/坎瑞亚/降临者/蒂莱尔/海洛塔帝/冰之女皇/博士/天空岛/天理",
-      "url": "https://www.bilibili.com/video/BV1biSVzfEDk",
-      "hot_value": "809185播放",
+      "title": "2026最强收官爽文！从楚门的世界全身而退 复盘许飞的【鸿门宴】之旅",
+      "url": "https://www.bilibili.com/video/BV1JNSnzPEHx",
+      "hot_value": "376652播放",
       "index": 24
     },
     {
-      "title": "【试炼之塔】第2集  同床异梦",
-      "url": "https://www.bilibili.com/video/BV1jXSuzaE1D",
-      "hot_value": "663444播放",
+      "title": "四分钟认识15种唱法技术",
+      "url": "https://www.bilibili.com/video/BV1RSUkzUEte",
+      "hot_value": "474557播放",
       "index": 25
     },
     {
-      "title": "津 门 恐 怖 大 转 轮",
-      "url": "https://www.bilibili.com/video/BV1ptUQzdEL5",
-      "hot_value": "2103791播放",
+      "title": "《医闹失败》",
+      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "hot_value": "143350播放",
       "index": 26
     },
     {
-      "title": "这些高端食材为啥满大街都是？背后有你不知道的农业逻辑！【主播说三农】",
-      "url": "https://www.bilibili.com/video/BV1mDSJzCE8c",
-      "hot_value": "933517播放",
+      "title": "【STN快报第8.5季32】身为一个音乐制作人，身上带扳手也是很合理的事吧",
+      "url": "https://www.bilibili.com/video/BV1TF27zFEas",
+      "hot_value": "490815播放",
       "index": 27
     },
     {
-      "title": "电子乐居然是苏联人发明的？",
-      "url": "https://www.bilibili.com/video/BV12tSEz6Ebn",
-      "hot_value": "550020播放",
+      "title": "底子很好，但是不会打扮的小哥哥，稍微打扮一下能有多帅",
+      "url": "https://www.bilibili.com/video/BV1vxSLz5EVr",
+      "hot_value": "860072播放",
       "index": 28
     },
     {
-      "title": "bro以为自己开的是火箭（最帅的一集",
-      "url": "https://www.bilibili.com/video/BV1r1SFzLEEH",
-      "hot_value": "763661播放",
+      "title": "偷名状",
+      "url": "https://www.bilibili.com/video/BV1oj2LzzEXg",
+      "hot_value": "686637播放",
       "index": 29
     },
     {
-      "title": "假如《电锯人》圣诞特辑大放送！！圣诞快乐",
-      "url": "https://www.bilibili.com/video/BV1T8SuzEEqG",
-      "hot_value": "728398播放",
+      "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
+      "hot_value": "1565049播放",
       "index": 30
     }
   ]
