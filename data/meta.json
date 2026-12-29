@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-29T09:50:25Z",
+  "update_time": "2026-12-29T17:40:32Z",
   "platforms": [
     {
       "type": "weibo",
@@ -9,8 +9,7 @@
     {
       "type": "zhihu",
       "name": "知乎热榜",
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "count": 20
     },
     {
       "type": "douyin",
