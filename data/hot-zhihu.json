@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-29T17:40:32Z",
+  "update_time": "2026-12-29T23:00:23Z",
   "count": 20,
   "list": [
     {
@@ -11,8 +11,8 @@
       "index": 1
     },
     {
-      "title": "怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?",
-      "url": "https://www.zhihu.com/question/2120952702813352894",
+      "title": "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+      "url": "https://www.zhihu.com/question/2121362846495930335",
       "hot_value": "",
       "index": 2
     },
@@ -23,38 +23,38 @@
       "index": 3
     },
     {
-      "title": "王传福给比亚迪高管立规矩，「不能评价同行和竞品，一定要说就去夸同行」，对此你怎么看？落地执行难度大吗？",
-      "url": "https://www.zhihu.com/question/2120944728942434234",
+      "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
+      "url": "https://www.zhihu.com/question/2120557990348592710",
       "hot_value": "",
       "index": 4
-    },
-    {
-      "title": "美国为什么要这个时间打击古巴？能从古巴获得什么收益？",
-      "url": "https://www.zhihu.com/question/2120904139660195776",
-      "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "如何看待摩尔线程发布新消费级显卡 S180 ，国产通用 GPU 的产业路线会如何发展？",
-      "url": "https://www.zhihu.com/question/2121200531624544102",
-      "hot_value": "",
-      "index": 6
     },
     {
       "title": "如果让AI参加高考（满分750），AI可以取得多少分？",
       "url": "https://www.zhihu.com/question/2106001267780863616",
       "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "美国为什么要这个时间打击古巴？能从古巴获得什么收益？",
+      "url": "https://www.zhihu.com/question/2120904139660195776",
+      "hot_value": "",
+      "index": 6
+    },
+    {
+      "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？",
+      "url": "https://www.zhihu.com/question/2121230058362893197",
+      "hot_value": "",
       "index": 7
     },
     {
-      "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
-      "url": "https://www.zhihu.com/question/2120557990348592710",
+      "title": "如何评价《明日方舟：终末地》2.0版本「苍白的终结者」版本前瞻特别节目？",
+      "url": "https://www.zhihu.com/question/2121354064147633299",
       "hot_value": "",
       "index": 8
     },
     {
-      "title": "校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？",
-      "url": "https://www.zhihu.com/question/2121224237600068192",
+      "title": "怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?",
+      "url": "https://www.zhihu.com/question/2120952702813352894",
       "hot_value": "",
       "index": 9
     },
@@ -65,56 +65,56 @@
       "index": 10
     },
     {
-      "title": "普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任？",
-      "url": "https://www.zhihu.com/question/2121162524976603849",
-      "hot_value": "",
-      "index": 11
-    },
-    {
       "title": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
       "url": "https://www.zhihu.com/question/2120977077507847315",
       "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "“10万元随便花”和“1亿元但只能花一次”，你选哪个？",
-      "url": "https://www.zhihu.com/question/2119545611817112444",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
-      "url": "https://www.zhihu.com/question/2121362846495930335",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "专家们怎么知道断臂维纳斯雕像是维纳斯而不是其他女神，甚至连创作者都知道？",
-      "url": "https://www.zhihu.com/question/527213458",
-      "hot_value": "",
-      "index": 15
+      "index": 11
     },
     {
       "title": "7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？",
       "url": "https://www.zhihu.com/question/2120851035371717731",
       "hot_value": "",
-      "index": 16
+      "index": 12
     },
     {
-      "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？",
-      "url": "https://www.zhihu.com/question/2121230058362893197",
+      "title": "普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任？",
+      "url": "https://www.zhihu.com/question/2121162524976603849",
       "hot_value": "",
-      "index": 17
+      "index": 13
     },
     {
       "title": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
       "url": "https://www.zhihu.com/question/2120922892573660117",
       "hot_value": "",
-      "index": 18
+      "index": 14
     },
     {
       "title": "芬兰如果坚决进攻，二战会如何演变？",
       "url": "https://www.zhihu.com/question/2119024411412058299",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "杜姆为什么要杀索尔，而不是收藏他？",
+      "url": "https://www.zhihu.com/question/2116752908205176192",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "如果每天给你60000块，代价是一辈子要去学校上学，你愿意吗？",
+      "url": "https://www.zhihu.com/question/2115755952972493576",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？",
+      "url": "https://www.zhihu.com/question/2120299048884293645",
+      "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "你有哪些值得长期坚持下去的好习惯呢？",
+      "url": "https://www.zhihu.com/question/406471781",
       "hot_value": "",
       "index": 19
     },

@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-29T17:40:32Z",
+  "update_time": "2026-12-29T23:00:23Z",
   "count": 30,
   "list": [
     {
-      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
-      "url": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
-      "hot_value": "1514437播放",
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+      "hot_value": "1640293播放",
       "index": 1
     },
     {
-      "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
-      "url": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
-      "hot_value": "297242播放",
+      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
+      "url": "https://www.bilibili.com/video/BV1wD2KzxEMY",
+      "hot_value": "885584播放",
       "index": 2
     },
     {
       "title": "Молчание",
       "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-      "hot_value": "2055676播放",
+      "hot_value": "2172331播放",
       "index": 3
-    },
-    {
-      "title": "《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV",
-      "url": "https://www.bilibili.com/video/BV1F92KzWEZ3",
-      "hot_value": "509465播放",
-      "index": 4
-    },
-    {
-      "title": "《明日方舟：终末地》x 电影《流浪地球3》联动前瞻预告",
-      "url": "https://www.bilibili.com/video/BV13v2Mz5EMR",
-      "hot_value": "765327播放",
-      "index": 5
-    },
-    {
-      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-      "hot_value": "1559121播放",
-      "index": 6
-    },
-    {
-      "title": "童年国漫大乱斗【年度动画巡礼】",
-      "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
-      "hot_value": "494035播放",
-      "index": 7
-    },
-    {
-      "title": "2026,你会如何描述这一年？",
-      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-      "hot_value": "396860播放",
-      "index": 8
     },
     {
       "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
       "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
-      "hot_value": "397243播放",
-      "index": 9
-    },
-    {
-      "title": "《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目回顾",
-      "url": "https://www.bilibili.com/video/BV1Xa2MzjEvH",
-      "hot_value": "242018播放",
-      "index": 10
-    },
-    {
-      "title": "利维坦：一场跨越十四年的深海重逢",
-      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
-      "hot_value": "2655995播放",
-      "index": 11
-    },
-    {
-      "title": "影视飓风2026相机颁奖！",
-      "url": "https://www.bilibili.com/video/BV1DG2NzaECJ",
-      "hot_value": "440477播放",
-      "index": 12
-    },
-    {
-      "title": "揭秘童年疯狂小人乱斗!还有隐藏角色和结局?！",
-      "url": "https://www.bilibili.com/video/BV1U62KzAEre",
-      "hot_value": "255222播放",
-      "index": 13
+      "hot_value": "504744播放",
+      "index": 4
     },
     {
       "title": "暖心小故事..",
       "url": "https://www.bilibili.com/video/BV1j9UUz3Ed2",
-      "hot_value": "382322播放",
-      "index": 14
+      "hot_value": "483148播放",
+      "index": 5
+    },
+    {
+      "title": "2026,你会如何描述这一年？",
+      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+      "hot_value": "445964播放",
+      "index": 6
+    },
+    {
+      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
+      "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
+      "hot_value": "907999播放",
+      "index": 7
+    },
+    {
+      "title": "我是王八",
+      "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
+      "hot_value": "1043430播放",
+      "index": 8
+    },
+    {
+      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+      "hot_value": "1118856播放",
+      "index": 9
+    },
+    {
+      "title": "童年国漫大乱斗【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+      "hot_value": "540813播放",
+      "index": 10
+    },
+    {
+      "title": "影视飓风2026相机颁奖！",
+      "url": "https://www.bilibili.com/video/BV1DG2NzaECJ",
+      "hot_value": "506310播放",
+      "index": 11
     },
     {
       "title": "洛圣都七星大佬完美复刻游戏里的神级操作",
       "url": "https://www.bilibili.com/video/BV14b2pzyE9z",
-      "hot_value": "541132播放",
+      "hot_value": "632907播放",
+      "index": 12
+    },
+    {
+      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
+      "url": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
+      "hot_value": "1572422播放",
+      "index": 13
+    },
+    {
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+      "hot_value": "479760播放",
+      "index": 14
+    },
+    {
+      "title": "抽象新闻：12月人类迷惑行为大赏（中）",
+      "url": "https://www.bilibili.com/video/BV1pe1ZzNE7b",
+      "hot_value": "1287496播放",
       "index": 15
     },
     {
-      "title": "【大鸣王潮1566】欢迎来新联邦",
-      "url": "https://www.bilibili.com/video/BV1Yq2gzDEjP",
-      "hot_value": "137351播放",
+      "title": "假如孔乙己是2026年的程序员",
+      "url": "https://www.bilibili.com/video/BV1Xa27zTEh9",
+      "hot_value": "720813播放",
       "index": 16
     },
     {
-      "title": "今天体验：天天喊你大哥的小弟是你未来的岳父",
-      "url": "https://www.bilibili.com/video/BV11E25zJEsA",
-      "hot_value": "820179播放",
+      "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
+      "url": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
+      "hot_value": "327335播放",
       "index": 17
     },
     {
       "title": "我能做的虽然有限但这个世界上 还有千千万万个我",
       "url": "https://www.bilibili.com/video/BV1t82Fz1EEY",
-      "hot_value": "473740播放",
+      "hot_value": "496717播放",
       "index": 18
     },
     {
       "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
       "url": "https://www.bilibili.com/video/BV19oSEzSEM2",
-      "hot_value": "2154344播放",
+      "hot_value": "2210330播放",
       "index": 19
     },
     {
-      "title": "我是王八",
-      "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
-      "hot_value": "963425播放",
+      "title": "异世界万族风情录-绯角魔族·下【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1sF2PzQEf2",
+      "hot_value": "258104播放",
       "index": 20
-    },
-    {
-      "title": "当我跳入北大西洋，和虎鲸一起游泳",
-      "url": "https://www.bilibili.com/video/BV12L2AzQEDa",
-      "hot_value": "246151播放",
-      "index": 21
-    },
-    {
-      "title": "逆天小游戏2442",
-      "url": "https://www.bilibili.com/video/BV1wCSuzzEsw",
-      "hot_value": "1271825播放",
-      "index": 22
-    },
-    {
-      "title": "假如孔乙己是2026年的程序员",
-      "url": "https://www.bilibili.com/video/BV1Xa27zTEh9",
-      "hot_value": "696492播放",
-      "index": 23
-    },
-    {
-      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-      "hot_value": "1079673播放",
-      "index": 24
-    },
-    {
-      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-      "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-      "hot_value": "876305播放",
-      "index": 25
     },
     {
       "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
       "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
-      "hot_value": "865406播放",
+      "hot_value": "901340播放",
+      "index": 21
+    },
+    {
+      "title": "致 成 为 神 人 的 你",
+      "url": "https://www.bilibili.com/video/BV11u1fzgE7j",
+      "hot_value": "666350播放",
+      "index": 22
+    },
+    {
+      "title": "【模组预告】什么叫万丈高楼平地起？！！",
+      "url": "https://www.bilibili.com/video/BV1rHSJzYE16",
+      "hot_value": "728726播放",
+      "index": 23
+    },
+    {
+      "title": "当我跳入冰海，虎鲸向我游来...",
+      "url": "https://www.bilibili.com/video/BV12L2AzQEDa",
+      "hot_value": "274252播放",
+      "index": 24
+    },
+    {
+      "title": "假如耄耋每次哈气智力翻倍",
+      "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
+      "hot_value": "1480594播放",
+      "index": 25
+    },
+    {
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+      "hot_value": "2776818播放",
       "index": 26
     },
     {
-      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
-      "hot_value": "413834播放",
+      "title": "今天体验：天天喊你大哥的小弟是你未来的岳父",
+      "url": "https://www.bilibili.com/video/BV11E25zJEsA",
+      "hot_value": "860880播放",
       "index": 27
     },
     {
-      "title": "夜露Fake训练｜夜露十招练成顶级骗术大师！",
-      "url": "https://www.bilibili.com/video/BV1J92Pz1EoU",
-      "hot_value": "145483播放",
+      "title": "给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV18G2jzwEEb",
+      "hot_value": "1628767播放",
       "index": 28
     },
     {
-      "title": "「挂逼再次挑战抢铃铛」 #火影 #可灵",
-      "url": "https://www.bilibili.com/video/BV1UH2nzrE6c",
-      "hot_value": "608442播放",
+      "title": "我把千问大小姐做到了MC里",
+      "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+      "hot_value": "2535557播放",
       "index": 29
     },
     {
-      "title": "原来卡芙卡是这么捡到流萤的？！【崩铁二创】",
-      "url": "https://www.bilibili.com/video/BV1gE1ZzLEV5",
-      "hot_value": "252014播放",
+      "title": "小克我能分期吗",
+      "url": "https://www.bilibili.com/video/BV1Bz2TzQEw2",
+      "hot_value": "375339播放",
       "index": 30
     }
   ]
