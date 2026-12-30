@@ -1,12 +1,12 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-29T23:00:23Z",
+  "update_time": "2026-12-30T03:36:09Z",
   "count": 20,
   "list": [
     {
-      "title": "网传「南大碎尸案」疑告破，91岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？",
-      "url": "https://www.zhihu.com/question/2121283716538557485",
+      "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？",
+      "url": "https://www.zhihu.com/question/2121323967889928382",
       "hot_value": "",
       "index": 1
     },
@@ -17,110 +17,110 @@
       "index": 2
     },
     {
-      "title": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
-      "url": "https://www.zhihu.com/question/2121281641649922051",
+      "title": "如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？",
+      "url": "https://www.zhihu.com/question/2120573827080115328",
       "hot_value": "",
       "index": 3
     },
     {
-      "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
-      "url": "https://www.zhihu.com/question/2120557990348592710",
+      "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
+      "url": "https://www.zhihu.com/question/2121381224530850139",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "如果让AI参加高考（满分750），AI可以取得多少分？",
-      "url": "https://www.zhihu.com/question/2106001267780863616",
+      "title": "鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？",
+      "url": "https://www.zhihu.com/question/267314352",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "美国为什么要这个时间打击古巴？能从古巴获得什么收益？",
-      "url": "https://www.zhihu.com/question/2120904139660195776",
+      "title": "95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？",
+      "url": "https://www.zhihu.com/question/2121374384489358798",
       "hot_value": "",
       "index": 6
+    },
+    {
+      "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+      "url": "https://www.zhihu.com/question/2121011224519374399",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "勇士用追梦格林、波尔津吉斯、穆迪换奇才安东尼戴维斯，如何评价这笔交易？",
+      "url": "https://www.zhihu.com/question/2121435111182948041",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
+      "url": "https://www.zhihu.com/question/2121358134929273312",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "高三了，要不要和孩子沟通，戒断手机和电脑一年，全力冲刺？",
+      "url": "https://www.zhihu.com/question/2119864086221567135",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？",
+      "url": "https://www.zhihu.com/question/2121252336429548157",
+      "hot_value": "",
+      "index": 11
     },
     {
       "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？",
       "url": "https://www.zhihu.com/question/2121230058362893197",
       "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "如何评价《明日方舟：终末地》2.0版本「苍白的终结者」版本前瞻特别节目？",
-      "url": "https://www.zhihu.com/question/2121354064147633299",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?",
-      "url": "https://www.zhihu.com/question/2120952702813352894",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "清末又没报纸广播，鸦片甲午等战争败了为啥清廷不封锁消息？",
-      "url": "https://www.zhihu.com/question/2118403658647978784",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
-      "url": "https://www.zhihu.com/question/2120977077507847315",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？",
-      "url": "https://www.zhihu.com/question/2120851035371717731",
-      "hot_value": "",
       "index": 12
     },
     {
-      "title": "普京承认俄制导弹因技术故障偏离航线、进入芬兰领空，可能引发哪些安全风险？相关国家应承担怎样的责任？",
-      "url": "https://www.zhihu.com/question/2121162524976603849",
+      "title": "为什么动物是雄孔雀开屏雄狮有鬃毛，人类却是女性跳孔雀舞留长发？",
+      "url": "https://www.zhihu.com/question/654150202",
       "hot_value": "",
       "index": 13
     },
     {
-      "title": "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
-      "url": "https://www.zhihu.com/question/2120922892573660117",
+      "title": "「最快女教师」韦洁婷福州马拉松再次击败张水华，如何评价本场比赛二人的表现？",
+      "url": "https://www.zhihu.com/question/2120525179017246596",
       "hot_value": "",
       "index": 14
     },
     {
-      "title": "芬兰如果坚决进攻，二战会如何演变？",
-      "url": "https://www.zhihu.com/question/2119024411412058299",
+      "title": "美军打击古巴并没有直接针对古巴领导层，为何选择有限军事打击？背后有哪些政治和战略考量？",
+      "url": "https://www.zhihu.com/question/2121244743275509424",
       "hot_value": "",
       "index": 15
     },
     {
-      "title": "杜姆为什么要杀索尔，而不是收藏他？",
-      "url": "https://www.zhihu.com/question/2116752908205176192",
+      "title": "怎么看金融时报曝 OpenAI 单季烧钱超 Anthropic 成立以来累计经营亏损，估值支撑不足？",
+      "url": "https://www.zhihu.com/question/2121190329999155538",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "如果每天给你60000块，代价是一辈子要去学校上学，你愿意吗？",
-      "url": "https://www.zhihu.com/question/2115755952972493576",
+      "title": "如果你是西游记中的一个角色，包括漫天神佛，取经团队，一路妖魔，你最想成为哪个角色？",
+      "url": "https://www.zhihu.com/question/1991897614501835055",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "老公没和我商量就给他爸买个新手机，还跟他爸说是我让买的，让我博个好名声，我该怎么看待和处理这件事？",
-      "url": "https://www.zhihu.com/question/2120299048884293645",
+      "title": "笑傲江湖中，岳不群的老婆为什么要自尽？",
+      "url": "https://www.zhihu.com/question/1939249129164370697",
       "hot_value": "",
       "index": 18
     },
     {
-      "title": "你有哪些值得长期坚持下去的好习惯呢？",
-      "url": "https://www.zhihu.com/question/406471781",
+      "title": "消息称中国大银行明年拟增加网络安全支出，工农建将提高约 10-15%，这笔投入能解决安全问题吗？",
+      "url": "https://www.zhihu.com/question/2120984940494037844",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "如何评价比亚迪在闪充速度排行榜中排名垫底？",
-      "url": "https://www.zhihu.com/question/2120555393281803480",
+      "title": "为何不铸一个赵构的铁像，和秦桧夫妇一道，跪在岳飞祠前?",
+      "url": "https://www.zhihu.com/question/2054292511603135615",
       "hot_value": "",
       "index": 20
     }
