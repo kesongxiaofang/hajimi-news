@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-30T03:36:09Z",
+  "update_time": "2026-12-30T11:30:09Z",
   "count": 20,
   "list": [
     {
@@ -11,116 +11,116 @@
       "index": 1
     },
     {
-      "title": "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
-      "url": "https://www.zhihu.com/question/2121362846495930335",
+      "title": "李阳街头下跪致敬环卫工人，网友质疑其博流量，为啥这件事会引起争议？这种 「致敬」算不算消费劳动者？",
+      "url": "https://www.zhihu.com/question/2121570204727645984",
       "hot_value": "",
       "index": 2
     },
     {
-      "title": "如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？",
-      "url": "https://www.zhihu.com/question/2120573827080115328",
+      "title": "当上领导之后，你们是不是也逐渐会发现，必须得去为难员工才可以？",
+      "url": "https://www.zhihu.com/question/2120135802193823565",
       "hot_value": "",
       "index": 3
     },
     {
-      "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
-      "url": "https://www.zhihu.com/question/2121381224530850139",
+      "title": "大疆前员工跳槽拓竹引发竞业纠纷，拓竹称承担违约金，这笔账双方是怎么算的？新东家替员工付违约金常见吗？",
+      "url": "https://www.zhihu.com/question/2121021731863319542",
       "hot_value": "",
       "index": 4
     },
     {
-      "title": "鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？",
-      "url": "https://www.zhihu.com/question/267314352",
+      "title": "如何看待浙大 × 腾讯混元 ECCV 论文 Stream3D-VLM 被指数据造假，作者承认并撤稿？",
+      "url": "https://www.zhihu.com/question/2120932934983197789",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？",
-      "url": "https://www.zhihu.com/question/2121374384489358798",
+      "title": "人民日报评《复联 5》称「作品沦为自言自语，技术沦为机械表演」，你的观感一致吗？",
+      "url": "https://www.zhihu.com/question/2121208133477590513",
       "hot_value": "",
       "index": 6
+    },
+    {
+      "title": "英伟达 RTX50 系列上市首年 Steam 占比破 10%，为何普及速度远超前三代？",
+      "url": "https://www.zhihu.com/question/2117786674180665762",
+      "hot_value": "",
+      "index": 7
+    },
+    {
+      "title": "离职快两年了，原单位喊你回去，要不要回去?",
+      "url": "https://www.zhihu.com/question/2048355421212106760",
+      "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么？",
+      "url": "https://www.zhihu.com/question/2120921583426590427",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "中公教育四连跌停，公司提示退市风险，何以至此？",
+      "url": "https://www.zhihu.com/question/2121185778281870462",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "贾冰最新做饭视频提及午餐肉，为什么会被网友解读为力挺王楚然，隔空回应金晨？《现发4》现在到底啥情况？",
+      "url": "https://www.zhihu.com/question/2121554923108295825",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "怎么看《纽约时报》曝 Meta 首席 AI 官闭门录音，称人类太蠢了，AI 连创业者都能取代？",
+      "url": "https://www.zhihu.com/question/2121516307178861154",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "如何看待小明剑魔起诉前房管荔花猫一审判决被驳回全部请求，法院认定「明狗」与「炫狗」均属玩梗调侃？",
+      "url": "https://www.zhihu.com/question/2121179904939258085",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "台球厅里以赌球为生的人台球技术有多好？",
+      "url": "https://www.zhihu.com/question/51635339",
+      "hot_value": "",
+      "index": 14
     },
     {
       "title": "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
       "url": "https://www.zhihu.com/question/2121011224519374399",
       "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "勇士用追梦格林、波尔津吉斯、穆迪换奇才安东尼戴维斯，如何评价这笔交易？",
-      "url": "https://www.zhihu.com/question/2121435111182948041",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
-      "url": "https://www.zhihu.com/question/2121358134929273312",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "高三了，要不要和孩子沟通，戒断手机和电脑一年，全力冲刺？",
-      "url": "https://www.zhihu.com/question/2119864086221567135",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？",
-      "url": "https://www.zhihu.com/question/2121252336429548157",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "网友称《后会友期》中的嘉宾本来只是不来往，经过调解之后变成了仇人，真是这样吗？调解为何弄巧成拙了？",
-      "url": "https://www.zhihu.com/question/2121230058362893197",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "为什么动物是雄孔雀开屏雄狮有鬃毛，人类却是女性跳孔雀舞留长发？",
-      "url": "https://www.zhihu.com/question/654150202",
-      "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "「最快女教师」韦洁婷福州马拉松再次击败张水华，如何评价本场比赛二人的表现？",
-      "url": "https://www.zhihu.com/question/2120525179017246596",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "美军打击古巴并没有直接针对古巴领导层，为何选择有限军事打击？背后有哪些政治和战略考量？",
-      "url": "https://www.zhihu.com/question/2121244743275509424",
-      "hot_value": "",
       "index": 15
     },
     {
-      "title": "怎么看金融时报曝 OpenAI 单季烧钱超 Anthropic 成立以来累计经营亏损，估值支撑不足？",
-      "url": "https://www.zhihu.com/question/2121190329999155538",
+      "title": "95岁劳尔·卡斯特罗放话宁死不被美军俘虏，他为何此时作出强硬表态？古巴正面临怎样的内外部压力？",
+      "url": "https://www.zhihu.com/question/2121374384489358798",
       "hot_value": "",
       "index": 16
+    },
+    {
+      "title": "勇士交易4冠功臣格林换浓眉戴维斯，是不是有些不近人情？",
+      "url": "https://www.zhihu.com/question/2121559761779009372",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "为何不铸一个赵构的铁像，和秦桧夫妇一道，跪在岳飞祠前?",
+      "url": "https://www.zhihu.com/question/2054292511603135615",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "如果你是西游记中的一个角色，包括漫天神佛，取经团队，一路妖魔，你最想成为哪个角色？",
       "url": "https://www.zhihu.com/question/1991897614501835055",
       "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "笑傲江湖中，岳不群的老婆为什么要自尽？",
-      "url": "https://www.zhihu.com/question/1939249129164370697",
-      "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "消息称中国大银行明年拟增加网络安全支出，工农建将提高约 10-15%，这笔投入能解决安全问题吗？",
-      "url": "https://www.zhihu.com/question/2120984940494037844",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "为何不铸一个赵构的铁像，和秦桧夫妇一道，跪在岳飞祠前?",
-      "url": "https://www.zhihu.com/question/2054292511603135615",
+      "title": "如何看待GTA6 演员称\"成年人玩游戏浪费时间\"，自己戏里用三年敬业演活反派、戏外坦言自己从不玩游戏？",
+      "url": "https://www.zhihu.com/question/2120932030812796463",
       "hot_value": "",
       "index": 20
     }
