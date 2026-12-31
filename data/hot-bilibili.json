@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2026-12-31T15:34:33Z",
+  "update_time": "2026-12-31T21:41:04Z",
   "count": 30,
   "list": [
     {
-      "title": "《猫咪代码详解》",
-      "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
-      "hot_value": "2147722播放",
-      "index": 1
-    },
-    {
-      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
-      "url": "https://www.bilibili.com/video/BV1s52gziE71",
-      "hot_value": "2110003播放",
-      "index": 2
-    },
-    {
-      "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
-      "hot_value": "636469播放",
-      "index": 3
-    },
-    {
       "title": "“出生那年，我80岁”——《如果人生反着过》",
       "url": "https://www.bilibili.com/video/BV1rv2rzpEYd",
-      "hot_value": "773154播放",
-      "index": 4
-    },
-    {
-      "title": "【4K 60帧】殿堂级视听盛宴！周深一人分饰多角高燃演绎《Satisfied》【2026B站跨年晚会单品】",
-      "url": "https://www.bilibili.com/video/BV13m22zSEJ1",
-      "hot_value": "87721播放",
-      "index": 5
-    },
-    {
-      "title": "在你首页上躺一会",
-      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
-      "hot_value": "3621968播放",
-      "index": 6
+      "hot_value": "1272963播放",
+      "index": 1
     },
     {
       "title": "《绝区零》世界观PV | 旧都重建计划",
       "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
-      "hot_value": "1931107播放",
-      "index": 7
+      "hot_value": "2288446播放",
+      "index": 2
     },
     {
-      "title": "第三代回合《代号：齐天》首曝PV｜三界风起，人人皆可齐天",
-      "url": "https://www.bilibili.com/video/BV1XgSxzNE1H",
-      "hot_value": "720694播放",
-      "index": 8
+      "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
+      "url": "https://www.bilibili.com/video/BV1752mzwE7u",
+      "hot_value": "1092416播放",
+      "index": 3
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1Xu2TzGEWv",
+      "hot_value": "706051播放",
+      "index": 4
+    },
+    {
+      "title": "爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？",
+      "url": "https://www.bilibili.com/video/BV1qb1fz4EvQ",
+      "hot_value": "2469166播放",
+      "index": 5
     },
     {
       "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
       "url": "https://www.bilibili.com/video/BV1w621ziEeM",
-      "hot_value": "1134867播放",
+      "hot_value": "1321260播放",
+      "index": 6
+    },
+    {
+      "title": "《猫咪代码详解》",
+      "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
+      "hot_value": "2882034播放",
+      "index": 7
+    },
+    {
+      "title": "震撼首发！世界上第一个三角形涟漪！！",
+      "url": "https://www.bilibili.com/video/BV15A2xzFEeF",
+      "hot_value": "466088播放",
+      "index": 8
+    },
+    {
+      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+      "hot_value": "768775播放",
       "index": 9
     },
     {
-      "title": "百人协力的大型团片！这次我们都做好了燃烧的准备！",
-      "url": "https://www.bilibili.com/video/BV1Le2gzXENo",
-      "hot_value": "759030播放",
+      "title": "细品一下最近的评论区，完全绷不住",
+      "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
+      "hot_value": "3044698播放",
       "index": 10
     },
     {
-      "title": "地球其实是蛋糕做的",
-      "url": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
-      "hot_value": "2012795播放",
+      "title": "为什么早熟的人通常都晚熟？",
+      "url": "https://www.bilibili.com/video/BV1Vo2pzxEqf",
+      "hot_value": "783328播放",
       "index": 11
     },
     {
-      "title": "🔔他予回声StarToU |「PH:X」实机舞台",
-      "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
-      "hot_value": "2061948播放",
+      "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
+      "url": "https://www.bilibili.com/video/BV1hA22zSEsG",
+      "hot_value": "592654播放",
       "index": 12
     },
     {
-      "title": "真正的埃及人怎么看《替法老疼的人》",
-      "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
-      "hot_value": "4725069播放",
+      "title": "【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】",
+      "url": "https://www.bilibili.com/video/BV1Af2yzeEkc",
+      "hot_value": "442666播放",
       "index": 13
     },
     {
       "title": "[UT]在这个世界上，不是杀人，就是被杀！Opus5.6",
       "url": "https://www.bilibili.com/video/BV1iy2TzEERg",
-      "hot_value": "697107播放",
+      "hot_value": "742968播放",
       "index": 14
-    },
-    {
-      "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
-      "url": "https://www.bilibili.com/video/BV1eX2CzUEUu",
-      "hot_value": "1211260播放",
-      "index": 15
-    },
-    {
-      "title": "《蓝色星原：旅谣》1.1版本PV | 吹向未来的风",
-      "url": "https://www.bilibili.com/video/BV1hA22zSEsG",
-      "hot_value": "278453播放",
-      "index": 16
-    },
-    {
-      "title": "刚听还是2024 在听就快2027了 提前祝大家新年快乐！",
-      "url": "https://www.bilibili.com/video/BV1NV2yzKEuD",
-      "hot_value": "748463播放",
-      "index": 17
-    },
-    {
-      "title": "第一篇章完结：往前走，别回头",
-      "url": "https://www.bilibili.com/video/BV1wV2QzEEKm",
-      "hot_value": "497571播放",
-      "index": 18
-    },
-    {
-      "title": "在这个小镇上，每个人都必须串康神",
-      "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
-      "hot_value": "2283427播放",
-      "index": 19
-    },
-    {
-      "title": "《Fix you》",
-      "url": "https://www.bilibili.com/video/BV1DG2zz8Euw",
-      "hot_value": "787513播放",
-      "index": 20
-    },
-    {
-      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
-      "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
-      "hot_value": "657979播放",
-      "index": 21
-    },
-    {
-      "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
-      "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
-      "hot_value": "66641播放",
-      "index": 22
-    },
-    {
-      "title": "【4K 60帧】童年英雄大集结！全系列铠甲勇士首次舞台合体，《铠甲召唤！星夜初临？》重燃童年英雄梦【2026B站跨年晚会单品】",
-      "url": "https://www.bilibili.com/video/BV1o921zdEd3",
-      "hot_value": "204457播放",
-      "index": 23
     },
     {
       "title": "这又是谁的高考对手",
       "url": "https://www.bilibili.com/video/BV1yV2yzNEbe",
-      "hot_value": "1505339播放",
-      "index": 24
+      "hot_value": "1767034播放",
+      "index": 15
     },
     {
-      "title": "我的第一个视频",
-      "url": "https://www.bilibili.com/video/BV13H21zUESU",
-      "hot_value": "1333652播放",
-      "index": 25
+      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "url": "https://www.bilibili.com/video/BV1s52gziE71",
+      "hot_value": "2485842播放",
+      "index": 16
+    },
+    {
+      "title": "地球其实是蛋糕做的",
+      "url": "https://www.bilibili.com/video/BV1pJ2yzcEjX",
+      "hot_value": "2249704播放",
+      "index": 17
     },
     {
       "title": "春晚小品《美队与钢铁侠》-复联5 加长篇",
       "url": "https://www.bilibili.com/video/BV1E72BzMEK1",
-      "hot_value": "1727103播放",
+      "hot_value": "1931954播放",
+      "index": 18
+    },
+    {
+      "title": "《Fix you》",
+      "url": "https://www.bilibili.com/video/BV1DG2zz8Euw",
+      "hot_value": "916912播放",
+      "index": 19
+    },
+    {
+      "title": "我的第一个视频",
+      "url": "https://www.bilibili.com/video/BV13H21zUESU",
+      "hot_value": "1486673播放",
+      "index": 20
+    },
+    {
+      "title": "异世界万族风情录-第十年·上",
+      "url": "https://www.bilibili.com/video/BV1NM2QzQELp",
+      "hot_value": "329691播放",
+      "index": 21
+    },
+    {
+      "title": "第一篇章完结：往前走，别回头",
+      "url": "https://www.bilibili.com/video/BV1wV2QzEEKm",
+      "hot_value": "669231播放",
+      "index": 22
+    },
+    {
+      "title": "新赛季第一把就输了，到了羊年是时候发动羊符咒了",
+      "url": "https://www.bilibili.com/video/BV1WW2xz1ECX",
+      "hot_value": "244000播放",
+      "index": 23
+    },
+    {
+      "title": "2026年度最令人讨厌歌曲TOP10！",
+      "url": "https://www.bilibili.com/video/BV1k12szrExA",
+      "hot_value": "290854播放",
+      "index": 24
+    },
+    {
+      "title": "“少年不识愁滋味，为赋新词强说愁”",
+      "url": "https://www.bilibili.com/video/BV1Bb2czNEme",
+      "hot_value": "1441526播放",
+      "index": 25
+    },
+    {
+      "title": "【4K 60帧】殿堂级视听盛宴！周深一人分饰多角高燃演绎《Satisfied》【2026B站跨年晚会单品】",
+      "url": "https://www.bilibili.com/video/BV13m22zSEJ1",
+      "hot_value": "209662播放",
       "index": 26
     },
     {
-      "title": "【4K 60帧】经典洗脑神曲来袭！周深花式开唱《YiLiLi！一起干杯》，魔性旋律太上头了！【2026B站跨年晚会单品】",
-      "url": "https://www.bilibili.com/video/BV1EP2CzpE9p",
-      "hot_value": "67201播放",
+      "title": "真正的埃及人怎么看《替法老疼的人》",
+      "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
+      "hot_value": "5036897播放",
       "index": 27
     },
     {
-      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-      "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
-      "hot_value": "2357221播放",
+      "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV18h24zfEUV",
+      "hot_value": "62177播放",
       "index": 28
     },
     {
-      "title": "【邓肯】“南大碎尸案”破了？关于近期传言的汇总和分析",
-      "url": "https://www.bilibili.com/video/BV1752mzwE7u",
-      "hot_value": "892134播放",
+      "title": "元旦快乐",
+      "url": "https://www.bilibili.com/video/BV1r92SzGEbi",
+      "hot_value": "377750播放",
       "index": 29
     },
     {
-      "title": "东北天然脆皮捏捏，可戴耳机观看，哇噻",
-      "url": "https://www.bilibili.com/video/BV1cD2PzmEVZ",
-      "hot_value": "1014446播放",
+      "title": "伊利携周深独家共创歌曲《Yilili！一起干杯》",
+      "url": "https://www.bilibili.com/video/BV15N2tziEib",
+      "hot_value": "871644播放",
       "index": 30
     }
   ]

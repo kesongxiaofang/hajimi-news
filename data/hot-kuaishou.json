@@ -1,7 +1,7 @@
 {
   "platform": "kuaishou",
   "name": "快手热搜",
-  "update_time": "2026-12-31T15:34:33Z",
+  "update_time": "2026-12-31T21:41:04Z",
   "count": 20,
   "list": [
     {
@@ -29,14 +29,14 @@
       "index": 4
     },
     {
-      "title": "2026年最后一天",
-      "url": "https://www.kuaishou.com/short-video/3xmtyz4gmcmj5ps",
+      "title": "新年快乐",
+      "url": "https://www.kuaishou.com/short-video/3x8ypeyxw2ittuq",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "再见2026你好2027",
-      "url": "https://www.kuaishou.com/short-video/3xg263jzr7ictzq",
+      "title": "2027年第一天",
+      "url": "https://www.kuaishou.com/short-video/3x8vkvmkvfhdb82",
       "hot_value": "",
       "index": 6
     },
@@ -47,8 +47,8 @@
       "index": 7
     },
     {
-      "title": "全快手最会写文案的人都在这了",
-      "url": "https://www.kuaishou.com/short-video/3x8jxgr3ck7a3uw",
+      "title": "热烈欢迎2027",
+      "url": "https://www.kuaishou.com/short-video/3xgasthfewy2eyc",
       "hot_value": "",
       "index": 8
     },
@@ -59,8 +59,8 @@
       "index": 9
     },
     {
-      "title": "央视跨年晚会",
-      "url": "https://www.kuaishou.com/short-video/3x24qqgyq6y79g9",
+      "title": "全快手最会写文案的人都在这了",
+      "url": "https://www.kuaishou.com/short-video/3x8jxgr3ck7a3uw",
       "hot_value": "",
       "index": 10
     },
@@ -71,56 +71,56 @@
       "index": 11
     },
     {
-      "title": "浙江卫视跨年晚会",
-      "url": "https://www.kuaishou.com/short-video/3xwt9xu8ddnxazu",
+      "title": "新年启新程 开篇先清朗",
+      "url": "https://www.kuaishou.com/short-video/3xxystwy8a5s8ee",
       "hot_value": "",
       "index": 12
     },
     {
-      "title": "湖南卫视跨年晚会",
-      "url": "https://www.kuaishou.com/short-video/3xaxh5p88mmaeym",
+      "title": "元旦妆造大赏",
+      "url": "https://www.kuaishou.com/short-video/3xhjh8n5bathc2i",
       "hot_value": "",
       "index": 13
+    },
+    {
+      "title": "接2027第一份好运",
+      "url": "https://www.kuaishou.com/short-video/3xizt9ympm6ai89",
+      "hot_value": "",
+      "index": 14
     },
     {
       "title": "2027第一个梗",
       "url": "https://www.kuaishou.com/short-video/3x3ixva4hfwvuqq",
       "hot_value": "",
-      "index": 14
+      "index": 15
     },
     {
       "title": "跨年音乐",
       "url": "https://www.kuaishou.com/short-video/3x8fq5ivxrn3j3e",
       "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "2027年元旦放假安排来了",
-      "url": "https://www.kuaishou.com/short-video/3x242nwwb46rcvg",
-      "hot_value": "",
       "index": 16
-    },
-    {
-      "title": "江苏卫视跨年晚会",
-      "url": "https://www.kuaishou.com/short-video/3xq5h5g9s35q4h4",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "直击重庆解放碑跨年夜",
-      "url": "https://www.kuaishou.com/short-video/3xua95n99bew9cm",
-      "hot_value": "",
-      "index": 18
     },
     {
       "title": "直击各地跨年现场",
       "url": "https://www.kuaishou.com/short-video/3xkd33brturzq82",
       "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "北京永乐大钟108响辞旧迎新",
+      "url": "https://www.kuaishou.com/short-video/3xnjead9u4p7gtu",
+      "hot_value": "",
+      "index": 18
+    },
+    {
+      "title": "直击重庆解放碑跨年夜",
+      "url": "https://www.kuaishou.com/short-video/3xfbib5q2qqvrra",
+      "hot_value": "",
       "index": 19
     },
     {
-      "title": "北京卫视跨年晚会",
-      "url": "https://www.kuaishou.com/short-video/3xhjem2ssvyiygu",
+      "title": "2027我要这样过",
+      "url": "https://www.kuaishou.com/short-video/3xpd3f3qyhz4dgy",
       "hot_value": "",
       "index": 20
     }

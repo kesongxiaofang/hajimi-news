@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-31T15:34:33Z",
+  "update_time": "2026-12-31T21:41:04Z",
   "count": 20,
   "list": [
     {
@@ -41,8 +41,8 @@
       "index": 6
     },
     {
-      "title": "2026年马上要结束了，你今年的目标完成了吗？2027年又有什么计划呢？",
-      "url": "https://www.zhihu.com/question/2118360719045423555",
+      "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？",
+      "url": "https://www.zhihu.com/question/2121532272096580261",
       "hot_value": "",
       "index": 7
     },
@@ -95,20 +95,20 @@
       "index": 15
     },
     {
-      "title": "网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情况呢？",
-      "url": "https://www.zhihu.com/question/2120855278413537638",
+      "title": "校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？",
+      "url": "https://www.zhihu.com/question/2030227440241467818",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？",
-      "url": "https://www.zhihu.com/question/2030227440241467818",
+      "title": "电影《沙丘 3》中有哪些不易察觉的细节？",
+      "url": "https://www.zhihu.com/question/2121787677464850589",
       "hot_value": "",
       "index": 17
     },
     {
-      "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？",
-      "url": "https://www.zhihu.com/question/2121532272096580261",
+      "title": "电视剧《凡人修仙传 2》官宣原班人马回归，你期待吗？第二部的故事可能如何展开？",
+      "url": "https://www.zhihu.com/question/2121611103541261110",
       "hot_value": "",
       "index": 18
     },
@@ -119,8 +119,8 @@
       "index": 19
     },
     {
-      "title": "在亲密关系里，被理解和被坚定地选择，哪一个更接近被爱？",
-      "url": "https://www.zhihu.com/question/2111433639468722083",
+      "title": "DeepSeek 比Kimi 好在哪里？",
+      "url": "https://www.zhihu.com/question/1885121338173289950",
       "hot_value": "",
       "index": 20
     }
