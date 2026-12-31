@@ -1,126 +1,126 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2026-12-31T00:17:07Z",
+  "update_time": "2026-12-31T07:00:50Z",
   "count": 20,
   "list": [
     {
-      "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？",
-      "url": "https://www.zhihu.com/question/2121637234361364601",
+      "title": "小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？",
+      "url": "https://www.zhihu.com/question/2121887157921118014",
       "hot_value": "",
       "index": 1
     },
     {
-      "title": "广东男子在漠河零下 36℃室外露营过夜被民警劝阻，嘴硬称自己能负责，极寒户外露营该注意什么？",
-      "url": "https://www.zhihu.com/question/2119929023124001914",
+      "title": "如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？",
+      "url": "https://www.zhihu.com/question/2121661885879788240",
       "hot_value": "",
       "index": 2
-    },
-    {
-      "title": "如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？",
-      "url": "https://www.zhihu.com/question/2121402981476198076",
-      "hot_value": "",
-      "index": 3
     },
     {
       "title": "动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？",
       "url": "https://www.zhihu.com/question/2121610130521453293",
       "hot_value": "",
+      "index": 3
+    },
+    {
+      "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
+      "url": "https://www.zhihu.com/question/2121886807457521907",
+      "hot_value": "",
       "index": 4
     },
     {
-      "title": "99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？",
-      "url": "https://www.zhihu.com/question/2120909305524253963",
+      "title": "美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？",
+      "url": "https://www.zhihu.com/question/2121588134894950310",
       "hot_value": "",
       "index": 5
     },
     {
-      "title": "冒充警察殴打少年案一审宣判，涉事三人分别获刑一年、九个月和八个月，均宣告缓刑，如何从法律角度解读？",
-      "url": "https://www.zhihu.com/question/2121718826803000185",
+      "title": "《美顺与长生》原著被指美化「未成年女性远嫁傻子」情节？这类创作的合理边界该如何界定？",
+      "url": "https://www.zhihu.com/question/2120830475438666610",
       "hot_value": "",
       "index": 6
     },
     {
-      "title": "台球厅里以赌球为生的人台球技术有多好？",
-      "url": "https://www.zhihu.com/question/51635339",
+      "title": "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
+      "url": "https://www.zhihu.com/question/2121698745054262896",
       "hot_value": "",
       "index": 7
-    },
-    {
-      "title": "港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？",
-      "url": "https://www.zhihu.com/question/2121631586970101131",
-      "hot_value": "",
-      "index": 8
-    },
-    {
-      "title": "打假网红「铁头」敲诈勒索案二审维持原判获刑八年，该判罚的依据是什么？",
-      "url": "https://www.zhihu.com/question/2120921583426590427",
-      "hot_value": "",
-      "index": 9
-    },
-    {
-      "title": "老版《西游记》好在哪里？为什么现在技术进步了反而拍不出经典来了？",
-      "url": "https://www.zhihu.com/question/20527350",
-      "hot_value": "",
-      "index": 10
-    },
-    {
-      "title": "如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？",
-      "url": "https://www.zhihu.com/question/2121673702240805917",
-      "hot_value": "",
-      "index": 11
-    },
-    {
-      "title": "GTA6发售后当地汽车盗窃报警降33%，同期抢劫降一半，游戏真能压住现实犯罪吗？",
-      "url": "https://www.zhihu.com/question/2113236654504808839",
-      "hot_value": "",
-      "index": 12
-    },
-    {
-      "title": "2026 年 1-11 月中国汽车出口 1092 万辆增 49%，后续增长空间有多大？",
-      "url": "https://www.zhihu.com/question/2119951116012106119",
-      "hot_value": "",
-      "index": 13
     },
     {
       "title": "如何看待「大查理论」趋势？你认为对科研来说是好事还是坏事？",
       "url": "https://www.zhihu.com/question/2121248663334938543",
       "hot_value": "",
+      "index": 8
+    },
+    {
+      "title": "《战锤 40k》动画《阿斯塔特 2》口碑不一，部分粉丝认为未达预期，你如何评价这部作品？",
+      "url": "https://www.zhihu.com/question/2121416132905152959",
+      "hot_value": "",
+      "index": 9
+    },
+    {
+      "title": "一对新人在海底捞办40桌婚宴只花2.2万元，酒店20桌就要16万元，年轻人的选择会改变婚宴行业吗？",
+      "url": "https://www.zhihu.com/question/2121530899040827200",
+      "hot_value": "",
+      "index": 10
+    },
+    {
+      "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是随机数？",
+      "url": "https://www.zhihu.com/question/2121637234361364601",
+      "hot_value": "",
+      "index": 11
+    },
+    {
+      "title": "深圳跑山赛第一名因没带充电宝的充电线被取消成绩，充电宝在比赛中起什么作用？不带数码配件取消成绩合理吗？",
+      "url": "https://www.zhihu.com/question/2121213885915198966",
+      "hot_value": "",
+      "index": 12
+    },
+    {
+      "title": "美国为什么突然袭击古巴？",
+      "url": "https://www.zhihu.com/question/2121171939406500672",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "员工未签劳动合同，微信谈月薪两万实到手一万多，法院判决公司支付差额，为啥这样判？微信记录能充当依据吗？",
+      "url": "https://www.zhihu.com/question/2121283909363225320",
+      "hot_value": "",
       "index": 14
     },
     {
-      "title": "勇士四换一拿下浓眉，对争冠帮助多大？浓眉戴维斯适合勇士体系吗？",
-      "url": "https://www.zhihu.com/question/2121516235225679370",
+      "title": "英特尔 NovaLake-S 桌面核显大幅缩水，反而升级移动版核显，是出于什么考量？",
+      "url": "https://www.zhihu.com/question/2111584522873614519",
       "hot_value": "",
       "index": 15
+    },
+    {
+      "title": "水贝商户称几个月巨亏 300 万，劝大家勿加杠杆炒黄金，如何看待黄金投资的风险？",
+      "url": "https://www.zhihu.com/question/2121548571434672224",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？",
+      "url": "https://www.zhihu.com/question/2121631586970101131",
+      "hot_value": "",
+      "index": 17
     },
     {
       "title": "上海虹桥站打车排队上千人，不少人想叫货拉拉载人走，平台明确禁止无货载人，抓到会有什么处罚？",
       "url": "https://www.zhihu.com/question/2120839097128428556",
       "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "如何看待GTA6 演员称\"成年人玩游戏浪费时间\"，自己戏里用三年敬业演活反派、戏外坦言自己从不玩游戏？",
-      "url": "https://www.zhihu.com/question/2120932030812796463",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "网友称妈妈在中日友好医院就诊后被大数据筛查出胰腺疾病风险，为什么 AI 能从胸部 CT 发现胰腺问题？",
-      "url": "https://www.zhihu.com/question/2121202620434084998",
-      "hot_value": "",
       "index": 18
     },
     {
-      "title": "怎么看「后千禧年数学难题」首题提出仅4天，匿名者上传1816万行代码，已通过MIT四项验证？",
-      "url": "https://www.zhihu.com/question/2121370976994776664",
+      "title": "影视作品中为何鲜有智商情商都很高的主角？",
+      "url": "https://www.zhihu.com/question/281003644",
       "hot_value": "",
       "index": 19
     },
     {
-      "title": "班主任用戒尺打伤学生眉部致其缝针，教育局已责令涉事教师道歉，将该生调到其他班，如何评价这一处理结果？",
-      "url": "https://www.zhihu.com/question/2121657114259215167",
+      "title": "网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情况呢？",
+      "url": "https://www.zhihu.com/question/2120855278413537638",
       "hot_value": "",
       "index": 20
     }

@@ -1,10 +1,11 @@
 {
-  "update_time": "2026-12-31T00:17:07Z",
+  "update_time": "2026-12-31T07:00:50Z",
   "platforms": [
     {
       "type": "weibo",
       "name": "weibo热搜",
-      "count": 20
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "type": "zhihu",
