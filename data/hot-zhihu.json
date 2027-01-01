@@ -1,7 +1,7 @@
 {
   "platform": "zhihu",
   "name": "知乎热榜",
-  "update_time": "2027-01-01T18:03:43Z",
+  "update_time": "2027-01-01T23:56:07Z",
   "count": 20,
   "list": [
     {
@@ -23,44 +23,44 @@
       "index": 3
     },
     {
+      "title": "你无意间做过哪些好事？",
+      "url": "https://www.zhihu.com/question/291727586",
+      "hot_value": "",
+      "index": 4
+    },
+    {
+      "title": "比亚迪2026年销量460.57万压线超过去年，如何看待这一成绩？",
+      "url": "https://www.zhihu.com/question/2122391027189400041",
+      "hot_value": "",
+      "index": 5
+    },
+    {
+      "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+      "url": "https://www.zhihu.com/question/2122291834911208614",
+      "hot_value": "",
+      "index": 6
+    },
+    {
       "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
       "url": "https://www.zhihu.com/question/2120554339207073927",
       "hot_value": "",
-      "index": 4
+      "index": 7
     },
     {
       "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
       "url": "https://www.zhihu.com/question/2121268018382628385",
       "hot_value": "",
-      "index": 5
-    },
-    {
-      "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
-      "url": "https://www.zhihu.com/question/2119180341357442103",
-      "hot_value": "",
-      "index": 6
-    },
-    {
-      "title": "如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？",
-      "url": "https://www.zhihu.com/question/2121998380222248170",
-      "hot_value": "",
-      "index": 7
-    },
-    {
-      "title": "二游里，为什么「嫌弃脸」这种充满鄙夷嘲讽的表情反而会有人喜欢?",
-      "url": "https://www.zhihu.com/question/2122065753067221968",
-      "hot_value": "",
       "index": 8
     },
     {
-      "title": "为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？",
-      "url": "https://www.zhihu.com/question/2118652093133354391",
+      "title": "如何评价库洛新游《不完全燃烧》长文表示自己不是MMO是AMO？",
+      "url": "https://www.zhihu.com/question/2122072007445575045",
       "hot_value": "",
       "index": 9
     },
     {
-      "title": "为什么穿越剧几乎没看到造无线电这么重要的物件的？",
-      "url": "https://www.zhihu.com/question/2120181886567956652",
+      "title": "为什么很多真品瓷器上印有“大明康熙年制“？",
+      "url": "https://www.zhihu.com/question/2111840311697790693",
       "hot_value": "",
       "index": 10
     },
@@ -71,56 +71,56 @@
       "index": 11
     },
     {
-      "title": "2026年的心愿清单，完成了几个？是否有遗憾，是否有惊喜？",
-      "url": "https://www.zhihu.com/question/2116565089423734455",
+      "title": "如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？",
+      "url": "https://www.zhihu.com/question/2121998380222248170",
       "hot_value": "",
       "index": 12
+    },
+    {
+      "title": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+      "url": "https://www.zhihu.com/question/2122456834690832045",
+      "hot_value": "",
+      "index": 13
+    },
+    {
+      "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+      "url": "https://www.zhihu.com/question/2118745710321522460",
+      "hot_value": "",
+      "index": 14
     },
     {
       "title": "我们看到的星星是几百万年前发出的光吗？",
       "url": "https://www.zhihu.com/question/2084697058473259480",
       "hot_value": "",
-      "index": 13
-    },
-    {
-      "title": "福建一男子为讨吉利在新房点燃烟花，如果出事后果将多严重？为啥明知室内燃放烟花存在危险，仍抱着侥幸心理？",
-      "url": "https://www.zhihu.com/question/2120831706395698183",
-      "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "老师是如何一眼看出学生的作业是在抄答案？",
-      "url": "https://www.zhihu.com/question/446221874",
-      "hot_value": "",
       "index": 15
     },
     {
-      "title": "古代中国走向大一统是必然事件还是偶然事件？",
-      "url": "https://www.zhihu.com/question/1927615010739327072",
+      "title": "鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？",
+      "url": "https://www.zhihu.com/question/2120575641338880747",
       "hot_value": "",
       "index": 16
     },
     {
-      "title": "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
-      "url": "https://www.zhihu.com/question/2122245020744996650",
+      "title": "华为智选车产品总监回应尚界将退出鸿蒙智行，称是造谣，这类传言为何会出现？",
+      "url": "https://www.zhihu.com/question/2117973823526008374",
       "hot_value": "",
       "index": 17
+    },
+    {
+      "title": "二游里，为什么「嫌弃脸」这种充满鄙夷嘲讽的表情反而会有人喜欢?",
+      "url": "https://www.zhihu.com/question/2122065753067221968",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "如果地球直径增大到原来的10倍，人类体型应该变为多大才合适？",
       "url": "https://www.zhihu.com/question/2086155357366251668",
       "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "如何评价2026年小米汽车全年交付量超过43万台？",
-      "url": "https://www.zhihu.com/question/2122254853355354037",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "如何评价罗振宇「2027 时间的朋友」跨年演讲？",
-      "url": "https://www.zhihu.com/question/2122242049357488696",
+      "title": "AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？",
+      "url": "https://www.zhihu.com/question/2118843883635470379",
       "hot_value": "",
       "index": 20
     }

@@ -1,7 +1,7 @@
 {
   "platform": "kuaishou",
   "name": "快手热搜",
-  "update_time": "2027-01-01T18:03:43Z",
+  "update_time": "2027-01-01T23:56:07Z",
   "count": 20,
   "list": [
     {
@@ -29,8 +29,8 @@
       "index": 4
     },
     {
-      "title": "2027年元旦宝宝来了",
-      "url": "https://www.kuaishou.com/short-video/3xtnpicpjri3qii",
+      "title": "美国对伊朗发动大规模空袭",
+      "url": "https://www.kuaishou.com/short-video/3xf8p8t86uq86vk",
       "hot_value": "",
       "index": 5
     },
@@ -77,50 +77,50 @@
       "index": 12
     },
     {
-      "title": "三国总统致电古巴问能帮什么",
-      "url": "https://www.kuaishou.com/short-video/3xxrudsvb6xkfvq",
+      "title": "以色列试图刺杀伊朗最高领袖",
+      "url": "https://www.kuaishou.com/short-video/3xmqyptpzfc84eq",
       "hot_value": "",
       "index": 13
+    },
+    {
+      "title": "2027年元旦宝宝来了",
+      "url": "https://www.kuaishou.com/short-video/3xtnpicpjri3qii",
+      "hot_value": "",
+      "index": 14
+    },
+    {
+      "title": "公积金使用范围持续扩大",
+      "url": "https://www.kuaishou.com/short-video/3xrw8e9cnpgaxei",
+      "hot_value": "",
+      "index": 15
+    },
+    {
+      "title": "伊朗德黑兰凌晨传出爆炸声",
+      "url": "https://www.kuaishou.com/short-video/3xxwyfypz3wvzjy",
+      "hot_value": "",
+      "index": 16
+    },
+    {
+      "title": "耶路撒冷响起防空警报",
+      "url": "https://www.kuaishou.com/short-video/3xnaub4jr2qnbvk",
+      "hot_value": "",
+      "index": 17
+    },
+    {
+      "title": "苏联炭疽泄漏致68人丧生",
+      "url": "https://www.kuaishou.com/short-video/3xequfmtdzdkwxw",
+      "hot_value": "",
+      "index": 18
     },
     {
       "title": "三亚10万元套房全年同价",
       "url": "https://www.kuaishou.com/short-video/3xxzsxphc9wnxgc",
       "hot_value": "",
-      "index": 14
-    },
-    {
-      "title": "香港高院驳回丁玉梅夏海钧申请",
-      "url": "https://www.kuaishou.com/short-video/3xndhb69dqty6ey",
-      "hot_value": "",
-      "index": 15
-    },
-    {
-      "title": "中国援古巴85兆瓦光伏并网",
-      "url": "https://www.kuaishou.com/short-video/3xipnndc9cgnqk9",
-      "hot_value": "",
-      "index": 16
-    },
-    {
-      "title": "特朗普海湖庄园办跨年晚宴",
-      "url": "https://www.kuaishou.com/short-video/3xhtxxrzv22uyt2",
-      "hot_value": "",
-      "index": 17
-    },
-    {
-      "title": "一个婧努力撑起一个家",
-      "url": "https://www.kuaishou.com/short-video/3xqw3bebjb5gzp2",
-      "hot_value": "",
-      "index": 18
-    },
-    {
-      "title": "新年快乐",
-      "url": "https://www.kuaishou.com/short-video/3x8ypeyxw2ittuq",
-      "hot_value": "",
       "index": 19
     },
     {
-      "title": "KSG零封深圳DYG",
-      "url": "https://www.kuaishou.com/short-video/3x5zdzzjy8u7q5k",
+      "title": "中俄边境城市黑河绽放璀璨烟花",
+      "url": "https://www.kuaishou.com/short-video/3xytmwdmidxtvrs",
       "hot_value": "",
       "index": 20
     }
