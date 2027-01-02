@@ -1,187 +1,187 @@
 {
   "platform": "bilibili",
   "name": "B站热搜",
-  "update_time": "2027-01-02T04:55:03Z",
+  "update_time": "2027-01-02T11:55:58Z",
   "count": 30,
   "list": [
     {
-      "title": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1rW2vzqEMp",
-      "hot_value": "624373播放",
+      "title": "《真正の信息位》",
+      "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
+      "hot_value": "2527620播放",
       "index": 1
     },
     {
-      "title": "“姑娘你爸出轨了 为了你我没离婚”",
-      "url": "https://www.bilibili.com/video/BV1ok2tzgE5k",
-      "hot_value": "975828播放",
+      "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+      "url": "https://www.bilibili.com/video/BV1hC2vzXEWT",
+      "hot_value": "852138播放",
       "index": 2
     },
     {
-      "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
-      "url": "https://www.bilibili.com/video/BV1fU2ez8E3r",
-      "hot_value": "563427播放",
+      "title": "为什么今年很有年味呢，因为这些全都是我们00后的童年【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1Kr2Pz9EKu",
+      "hot_value": "2600298播放",
       "index": 3
     },
     {
       "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
       "url": "https://www.bilibili.com/video/BV1pA2BzmED6",
-      "hot_value": "1284992播放",
+      "hot_value": "3291675播放",
       "index": 4
-    },
-    {
-      "title": "我有一个超能力，按住这本书，我的声音就会变成字",
-      "url": "https://www.bilibili.com/video/BV1fk2azdENe",
-      "hot_value": "1029954播放",
-      "index": 5
     },
     {
       "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
       "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
-      "hot_value": "466530播放",
+      "hot_value": "1037231播放",
+      "index": 5
+    },
+    {
+      "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
+      "url": "https://www.bilibili.com/video/BV1fU2ez8E3r",
+      "hot_value": "991734播放",
       "index": 6
     },
     {
-      "title": "在这个世界，继承遗产全靠爆率",
-      "url": "https://www.bilibili.com/video/BV1Ea2xzgE7B",
-      "hot_value": "573887播放",
+      "title": "🐔替宗主\"你干嘛\"的坤🐔【鬼畜星探】",
+      "url": "https://www.bilibili.com/video/BV1on2bz5Es2",
+      "hot_value": "1005740播放",
       "index": 7
     },
     {
-      "title": "替奶蛙唐的人【鬼畜星探】",
-      "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
-      "hot_value": "1974247播放",
+      "title": "我们在长白山下，分享人生芭乐...｜声格CreSound",
+      "url": "https://www.bilibili.com/video/BV1sk24zHEZG",
+      "hot_value": "405859播放",
       "index": 8
     },
     {
-      "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
-      "url": "https://www.bilibili.com/video/BV1xn2xzmEG8",
-      "hot_value": "562727播放",
+      "title": "第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？",
+      "url": "https://www.bilibili.com/video/BV1iV2szYEvN",
+      "hot_value": "648786播放",
       "index": 9
     },
     {
-      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-      "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
-      "hot_value": "2012806播放",
+      "title": "嫉妒是自卑的外化",
+      "url": "https://www.bilibili.com/video/BV1nN2izBEJm",
+      "hot_value": "353265播放",
       "index": 10
-    },
-    {
-      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
-      "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
-      "hot_value": "2555985播放",
-      "index": 11
-    },
-    {
-      "title": "《请勿折叠》",
-      "url": "https://www.bilibili.com/video/BV17W2kzSEWj",
-      "hot_value": "414857播放",
-      "index": 12
-    },
-    {
-      "title": "普通人生活存档指南",
-      "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
-      "hot_value": "1918538播放",
-      "index": 13
-    },
-    {
-      "title": "《真正の信息位》",
-      "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
-      "hot_value": "1391570播放",
-      "index": 14
-    },
-    {
-      "title": "千夏与哲的雪天奔现？？？",
-      "url": "https://www.bilibili.com/video/BV1Qt2mzHEiT",
-      "hot_value": "1854297播放",
-      "index": 15
-    },
-    {
-      "title": "【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】",
-      "url": "https://www.bilibili.com/video/BV1mq2mzLEW6",
-      "hot_value": "2576523播放",
-      "index": 16
     },
     {
       "title": "【4K 60帧】高燃BGM预警！梦龙乐队首登B站跨晚，一首《Believer》点燃跨年夜【2026B站跨年晚会单品】",
       "url": "https://www.bilibili.com/video/BV11v2CzwELh",
-      "hot_value": "1800795播放",
+      "hot_value": "2506641播放",
+      "index": 11
+    },
+    {
+      "title": "喂！靓女，愣着干嘛接着写啊！！！！！",
+      "url": "https://www.bilibili.com/video/BV1nm2szgEJw",
+      "hot_value": "2272445播放",
+      "index": 12
+    },
+    {
+      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+      "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+      "hot_value": "3812384播放",
+      "index": 13
+    },
+    {
+      "title": "普通人生活存档指南",
+      "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
+      "hot_value": "2529588播放",
+      "index": 14
+    },
+    {
+      "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+      "url": "https://www.bilibili.com/video/BV1xn2xzmEG8",
+      "hot_value": "977161播放",
+      "index": 15
+    },
+    {
+      "title": "乘坐本趟航班免费，但下飞机要钱！",
+      "url": "https://www.bilibili.com/video/BV1W42tzHEdy",
+      "hot_value": "1046571播放",
+      "index": 16
+    },
+    {
+      "title": "《请勿折叠》",
+      "url": "https://www.bilibili.com/video/BV17W2kzSEWj",
+      "hot_value": "649976播放",
       "index": 17
     },
     {
-      "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
-      "hot_value": "2821590播放",
+      "title": "“姑娘你爸出轨了 为了你我没离婚”",
+      "url": "https://www.bilibili.com/video/BV1ok2tzgE5k",
+      "hot_value": "1495728播放",
       "index": 18
     },
     {
       "title": "【纪录片】守护解放西·传承季 第7集  非典型迷局",
       "url": "https://www.bilibili.com/video/BV15F2xzwEs6",
-      "hot_value": "928698播放",
+      "hot_value": "1160800播放",
       "index": 19
     },
     {
-      "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
-      "hot_value": "1073108播放",
+      "title": "替奶蛙唐的人【鬼畜星探】",
+      "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
+      "hot_value": "2566966播放",
       "index": 20
     },
     {
-      "title": "我有一个超能力，可以身体互换90秒",
-      "url": "https://www.bilibili.com/video/BV1cZ2kz4ErQ",
-      "hot_value": "994549播放",
+      "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+      "url": "https://www.bilibili.com/video/BV1fk2azdENe",
+      "hot_value": "1595169播放",
       "index": 21
     },
     {
-      "title": "第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？",
-      "url": "https://www.bilibili.com/video/BV1iV2szYEvN",
-      "hot_value": "325711播放",
+      "title": "假如《复仇者联盟》是一部国产古装剧",
+      "url": "https://www.bilibili.com/video/BV1qx2Yz4EZE",
+      "hot_value": "464814播放",
       "index": 22
     },
     {
-      "title": "羿气风发啊，溪",
-      "url": "https://www.bilibili.com/video/BV1mQ2YzzEKF",
-      "hot_value": "569135播放",
+      "title": "一个情侣博主的真心话",
+      "url": "https://www.bilibili.com/video/BV1z42vzeETo",
+      "hot_value": "589533播放",
       "index": 23
     },
     {
-      "title": "跟B友汇报下，小漠已经上线了！",
-      "url": "https://www.bilibili.com/video/BV1uM2vzmEDz",
-      "hot_value": "451069播放",
+      "title": "几种解压又硬核的生产过程",
+      "url": "https://www.bilibili.com/video/BV1MB2SzWETX",
+      "hot_value": "572854播放",
       "index": 24
     },
     {
       "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
       "url": "https://www.bilibili.com/video/BV1332tzaELy",
-      "hot_value": "758447播放",
+      "hot_value": "952667播放",
       "index": 25
     },
     {
-      "title": "循环歌单|【寂寞烟火】|“【众志成城の小曲】”",
-      "url": "https://www.bilibili.com/video/BV1UB2SzpErD",
-      "hot_value": "1820288播放",
+      "title": "羿气风发啊，溪",
+      "url": "https://www.bilibili.com/video/BV1mQ2YzzEKF",
+      "hot_value": "829308播放",
       "index": 26
     },
     {
-      "title": "一个情侣博主的真心话",
-      "url": "https://www.bilibili.com/video/BV1z42vzeETo",
-      "hot_value": "359242播放",
+      "title": "我有一个超能力，可以身体互换90秒",
+      "url": "https://www.bilibili.com/video/BV1cZ2kz4ErQ",
+      "hot_value": "1234046播放",
       "index": 27
     },
     {
-      "title": "【水浒】打死过老虎的武松，一条手巾，学了一整个冬天",
-      "url": "https://www.bilibili.com/video/BV1rk2CzxEue",
-      "hot_value": "1702945播放",
+      "title": "我做了一个刑期没有上限的法官模拟器！",
+      "url": "https://www.bilibili.com/video/BV1bk2Yz1EZQ",
+      "hot_value": "479308播放",
       "index": 28
     },
     {
-      "title": "新年有喜",
-      "url": "https://www.bilibili.com/video/BV1Nb2aziEtW",
-      "hot_value": "855113播放",
+      "title": "[读评论] 16岁，3个月涨粉70万，我是怎么做到的？",
+      "url": "https://www.bilibili.com/video/BV1iYmTzSEnE",
+      "hot_value": "71010播放",
       "index": 29
     },
     {
-      "title": "一万个梗的2026！越到后面越夸张！",
-      "url": "https://www.bilibili.com/video/BV1mh21zrE4i",
-      "hot_value": "1754784播放",
+      "title": "一口气看完貔柴解说的《人民的名义》（这一口气其实也不短）",
+      "url": "https://www.bilibili.com/video/BV1dw2NzuEDp",
+      "hot_value": "2424371播放",
       "index": 30
     }
   ]
